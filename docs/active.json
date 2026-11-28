@@ -1,5 +1,5 @@
 {
- "at": "2026-11-28T18:05:01.901416Z",
+ "at": "2026-11-28T20:52:46.872902Z",
  "tracked": [
   {
    "city": "NYC",
@@ -13,11 +13,19 @@
    "already_cleared": true,
    "guide": 51,
    "pop": 3,
-   "no_ask": 0.46,
-   "local_hour": 13,
+   "no_ask": 0.1,
+   "local_hour": 15,
    "obs_trace": [
     {
-     "ts": "2026-11-28T17:51:00Z",
+     "ts": "2026-11-28T19:51:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-11-28T18:51:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-11-28T17:51:00+00:00",
      "f": null
     },
     {
@@ -47,31 +55,23 @@
     {
      "ts": "2026-11-28T10:51:00+00:00",
      "f": null
-    },
-    {
-     "ts": "2026-11-28T09:51:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-11-28T08:51:00Z",
-     "f": null
     }
    ],
    "remaining_climb": {
-    "q10": 0.1,
-    "q50": 2.0,
-    "q90": 4.9
+    "q10": -0.0,
+    "q50": 1.0,
+    "q90": 2.1
    },
    "projected_max": {
-    "q10": 51.2,
-    "q50": 53.1,
-    "q90": 56.0
+    "q10": 51.1,
+    "q50": 52.1,
+    "q90": 53.2
    },
    "p_exceed_empirical": 1.0,
    "emp_n": null,
    "convergence_hour": 15,
-   "past_convergence": false,
-   "note": "still unresolved -- climb window open"
+   "past_convergence": true,
+   "note": "day effectively decided"
   }
  ],
  "note": "Projection is the EMPIRICAL remaining-climb range at this station and local hour, added to the running max. q10/q50/q90, not a point forecast. NO pays only if the max EXCEEDS the ceiling."
