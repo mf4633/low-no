@@ -1,13 +1,13 @@
 {
- "at": "2026-11-28T16:09:43.596432Z",
+ "at": "2026-11-28T17:06:43.724337Z",
  "traps": [
   {
    "city": "NYC",
    "ceiling": 51,
-   "price": 52,
-   "p_model": 0.7872,
-   "p_market": 0.52,
-   "edge_pts": 26.7,
+   "price": 46,
+   "p_model": 0.8281,
+   "p_market": 0.46,
+   "edge_pts": 36.8,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,11 +16,11 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 27 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 37 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "GRAVEYARD",
-     "why": "52c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "46c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   },
@@ -28,18 +28,14 @@
    "city": "SFO",
    "ceiling": 63,
    "price": 68,
-   "p_model": 0.8763,
+   "p_model": 0.829,
    "p_market": 0.68,
-   "edge_pts": 19.6,
+   "edge_pts": 14.9,
    "size_lcb": 0.0,
    "signals": [
     {
      "code": "BOUNDARY",
      "why": "G=3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
-    },
-    {
-     "code": "DIVERGENCE",
-     "why": "model and market differ by 20 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "UNFIT_DIST",
@@ -48,6 +44,25 @@
     {
      "code": "GRAVEYARD",
      "why": "68c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+    }
+   ]
+  },
+  {
+   "city": "BOS",
+   "ceiling": 50,
+   "price": 74,
+   "p_model": 0.8136,
+   "p_market": 0.74,
+   "edge_pts": 7.4,
+   "size_lcb": 0.0215,
+   "signals": [
+    {
+     "code": "BOUNDARY",
+     "why": "G=1F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+    },
+    {
+     "code": "GRAVEYARD",
+     "why": "74c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   }
