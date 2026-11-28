@@ -1,13 +1,13 @@
 {
- "at": "2026-11-28T22:46:44.668925Z",
+ "at": "2026-11-28T22:48:45.768151Z",
  "traps": [
   {
    "city": "NYC",
    "ceiling": 51,
-   "price": 5,
+   "price": 6,
    "p_model": 1.0,
-   "p_market": 0.05,
-   "edge_pts": 95.0,
+   "p_market": 0.06,
+   "edge_pts": 94.0,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,7 +16,7 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 95 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 94 pts. In this ledger the market won 7 of 8 such disputes."
     }
    ]
   },
@@ -46,11 +46,11 @@
   {
    "city": "LAS",
    "ceiling": 66,
-   "price": 22,
+   "price": 20,
    "p_model": 0.3162,
-   "p_market": 0.22,
-   "edge_pts": 9.6,
-   "size_lcb": 0.0473,
+   "p_market": 0.2,
+   "edge_pts": 11.6,
+   "size_lcb": 0.0586,
    "signals": [
     {
      "code": "BOUNDARY",
@@ -58,7 +58,7 @@
     },
     {
      "code": "GRAVEYARD",
-     "why": "22c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "20c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   },
