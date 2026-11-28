@@ -1,5 +1,78 @@
 {
- "at": "2026-11-28T17:06:43.726813Z",
- "tracked": [],
+ "at": "2026-11-28T18:05:01.901416Z",
+ "tracked": [
+  {
+   "city": "NYC",
+   "station": "KNYC",
+   "ticker": "KXHIGHNY-26NOV28-T52",
+   "verdict": "DEAD_SCAVENGE",
+   "qualified": true,
+   "ceiling": 51,
+   "run_max": 51.08,
+   "gap_to_clear": -0.1,
+   "already_cleared": true,
+   "guide": 51,
+   "pop": 3,
+   "no_ask": 0.46,
+   "local_hour": 13,
+   "obs_trace": [
+    {
+     "ts": "2026-11-28T17:51:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-11-28T16:51:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-11-28T15:51:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-11-28T14:51:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-11-28T13:51:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-11-28T12:51:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-11-28T11:51:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-11-28T10:51:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-11-28T09:51:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-11-28T08:51:00Z",
+     "f": null
+    }
+   ],
+   "remaining_climb": {
+    "q10": 0.1,
+    "q50": 2.0,
+    "q90": 4.9
+   },
+   "projected_max": {
+    "q10": 51.2,
+    "q50": 53.1,
+    "q90": 56.0
+   },
+   "p_exceed_empirical": 1.0,
+   "emp_n": null,
+   "convergence_hour": 15,
+   "past_convergence": false,
+   "note": "still unresolved -- climb window open"
+  }
+ ],
  "note": "Projection is the EMPIRICAL remaining-climb range at this station and local hour, added to the running max. q10/q50/q90, not a point forecast. NO pays only if the max EXCEEDS the ceiling."
 }
