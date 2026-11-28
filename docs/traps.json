@@ -1,13 +1,13 @@
 {
- "at": "2026-11-28T13:13:58.220365Z",
+ "at": "2026-11-28T14:10:36.487171Z",
  "traps": [
   {
    "city": "NYC",
    "ceiling": 51,
-   "price": 18,
-   "p_model": 0.6671,
-   "p_market": 0.18,
-   "edge_pts": 48.7,
+   "price": 17,
+   "p_model": 0.7337,
+   "p_market": 0.17,
+   "edge_pts": 56.4,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,17 +16,17 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 49 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 56 pts. In this ledger the market won 7 of 8 such disputes."
     }
    ]
   },
   {
    "city": "SFO",
    "ceiling": 63,
-   "price": 73,
-   "p_model": 0.8354,
-   "p_market": 0.73,
-   "edge_pts": 10.5,
+   "price": 68,
+   "p_model": 0.8721,
+   "p_market": 0.68,
+   "edge_pts": 19.2,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -34,12 +34,35 @@
      "why": "G=3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
     },
     {
+     "code": "DIVERGENCE",
+     "why": "model and market differ by 19 pts. In this ledger the market won 7 of 8 such disputes."
+    },
+    {
      "code": "UNFIT_DIST",
      "why": "marine-layer station: bimodal burn-off, a Gaussian cannot price it. Every loss in this ledger has been one of these."
     },
     {
      "code": "GRAVEYARD",
-     "why": "73c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "68c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+    }
+   ]
+  },
+  {
+   "city": "TTN",
+   "ceiling": 50,
+   "price": 77,
+   "p_model": 0.8924,
+   "p_market": 0.77,
+   "edge_pts": 12.2,
+   "size_lcb": 0.156,
+   "signals": [
+    {
+     "code": "BOUNDARY",
+     "why": "G=2F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+    },
+    {
+     "code": "GRAVEYARD",
+     "why": "77c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   },
@@ -47,9 +70,9 @@
    "city": "EWR",
    "ceiling": 51,
    "price": 82,
-   "p_model": 0.8258,
+   "p_model": 0.8471,
    "p_market": 0.82,
-   "edge_pts": 0.6,
+   "edge_pts": 2.7,
    "size_lcb": 0.0,
    "signals": [
     {
