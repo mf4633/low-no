@@ -1,13 +1,13 @@
 {
- "at": "2026-11-28T15:10:03.435758Z",
+ "at": "2026-11-28T16:09:43.596432Z",
  "traps": [
   {
    "city": "NYC",
    "ceiling": 51,
-   "price": 29,
-   "p_model": 0.7421,
-   "p_market": 0.29,
-   "edge_pts": 45.2,
+   "price": 52,
+   "p_model": 0.7872,
+   "p_market": 0.52,
+   "edge_pts": 26.7,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,21 +16,21 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 45 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 27 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "GRAVEYARD",
-     "why": "29c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "52c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   },
   {
    "city": "SFO",
    "ceiling": 63,
-   "price": 72,
-   "p_model": 0.8873,
-   "p_market": 0.72,
-   "edge_pts": 16.7,
+   "price": 68,
+   "p_model": 0.8763,
+   "p_market": 0.68,
+   "edge_pts": 19.6,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -39,7 +39,7 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 17 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 20 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "UNFIT_DIST",
@@ -47,7 +47,7 @@
     },
     {
      "code": "GRAVEYARD",
-     "why": "72c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "68c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   }
