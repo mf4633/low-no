@@ -1,13 +1,13 @@
 {
- "at": "2026-11-29T21:17:55.234761Z",
+ "at": "2026-11-29T22:14:32.395955Z",
  "traps": [
   {
    "city": "LAS",
    "ceiling": 63,
-   "price": 47,
-   "p_model": 0.9164,
-   "p_market": 0.47,
-   "edge_pts": 44.6,
+   "price": 30,
+   "p_model": 0.764,
+   "p_market": 0.3,
+   "edge_pts": 46.4,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,11 +16,34 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 45 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 46 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "GRAVEYARD",
-     "why": "47c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "30c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+    }
+   ]
+  },
+  {
+   "city": "ATL",
+   "ceiling": 62,
+   "price": 1,
+   "p_model": 0.024,
+   "p_market": 0.01,
+   "edge_pts": 1.4,
+   "size_lcb": 0.0,
+   "signals": [
+    {
+     "code": "BOUNDARY",
+     "why": "G=1F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+    },
+    {
+     "code": "UNFIT_DIST",
+     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
+    },
+    {
+     "code": "PAST_PEAK",
+     "why": "local hour 17:00 is past this station's measured convergence hour (15:00) with the running max still 4.8F short. The climb window has closed."
     }
    ]
   }
