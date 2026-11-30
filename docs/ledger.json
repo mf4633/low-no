@@ -47646,10 +47646,507 @@
   },
   {
    "date": "2026-11-30",
-   "flags": []
+   "flags": [
+    {
+     "date": "2026-11-30",
+     "city": "LAX",
+     "station": "KLAX",
+     "verdict": "DEAD_SCAVENGE",
+     "detail": {
+      "ticker": "KXHIGHLAX-26NOV30-T67",
+      "ceiling": 66,
+      "no_ask": 0.98,
+      "quote_src": "native",
+      "yes_bid": 2,
+      "run_max": 66.2,
+      "guide": 70,
+      "pop": 66,
+      "upstream": {
+       "city": "LAX",
+       "status": "ok",
+       "upwind_bearing": 70,
+       "target_temp_f": 64.4,
+       "target_dew_f": 60.8,
+       "wind_mps": 7.416,
+       "upstream": [
+        {
+         "station": "STFC1",
+         "ts": "2026-11-30T15:57:00+00:00",
+         "temp_f": 60.0,
+         "dew_f": 58.9,
+         "wind_dir": 72,
+         "wind_mps": 4.824,
+         "km": 47.1,
+         "bearing": 64.2,
+         "name": "SANTA FE DAM"
+        },
+        {
+         "station": "WTHC1",
+         "ts": "2026-11-30T15:57:00+00:00",
+         "temp_f": 59.0,
+         "dew_f": 59.0,
+         "wind_dir": 86,
+         "wind_mps": 9.648,
+         "km": 37.1,
+         "bearing": 82.7,
+         "name": "WHITTIER HILLS"
+        }
+       ],
+       "max_upstream_temp_f": 60.0,
+       "advection_potential_f": -4.4,
+       "dew_differential_f": -1.8,
+       "note": "advection_potential is headroom IF the air arrived unmodified. At light wind, transport over 100km takes many hours -- read this as a regional airmass ceiling, not a forecast. A POSITIVE dew_differential means the incoming air is MOISTER, which lowers the wet-bulb ceiling regardless of how warm it is."
+      },
+      "stall": null,
+      "sky": {
+       "cover": "BKN",
+       "base_ft": 900,
+       "layers": [
+        {
+         "amount": "BKN",
+         "base_ft": 900
+        },
+        {
+         "amount": "BKN",
+         "base_ft": 1500
+        }
+       ],
+       "note": "obscuring cover only matters at BKN/OVC; FEW/SCT trims little insolation. High BKN (>20000ft) is cirrus -- a modest trim, not a cap."
+      },
+      "obs_feed": null,
+      "run_max_detail": {
+       "run_max": 66.2,
+       "source": "fivemin",
+       "n_metar": 16,
+       "n_obs": 54
+      },
+      "sst": {
+       "buoy": "46221",
+       "sst_f": 72.5,
+       "obs_utc": "2026-11-30T16:56"
+      },
+      "forecasts": {
+       "nws_grid": 70.0,
+       "om_best": 67.4,
+       "om_ecmwf": 68.8,
+       "om_gfs": 67.4,
+       "om_icon": 66.5,
+       "om_metno": 68.3
+      },
+      "airmass": {
+       "t850_max_f": 48.7,
+       "z500_max_m": 5753,
+       "soil_m3m3": 0.268,
+       "curve": {
+        "0": 63.7,
+        "1": 65.2,
+        "2": 63.5,
+        "3": 62.7,
+        "4": 62.2,
+        "5": 62.3,
+        "6": 62.4,
+        "7": 62.2,
+        "8": 62.8,
+        "9": 63.6,
+        "10": 64.9,
+        "11": 66.3,
+        "12": 66.6,
+        "13": 65.7,
+        "14": 67.4,
+        "15": 65.9,
+        "16": 65.1,
+        "17": 64.1,
+        "18": 63.4,
+        "19": 62.7,
+        "20": 63.2,
+        "21": 62.5,
+        "22": 62.7,
+        "23": 62.4
+       },
+       "curve_max_f": 67.4
+      },
+      "temp_now": 64.4,
+      "curve_pred_now": 63.6,
+      "curve_dev": 0.8,
+      "depth": {
+       "src": "from_yes_bids",
+       "best_no_ask": 98,
+       "depth_at_best": 108,
+       "depth_le_max": 108,
+       "notional_le_max": 105.84,
+       "levels": [
+        [
+         98,
+         108
+        ]
+       ],
+       "yes_best_ask": 3,
+       "yes_ctr_le_10c": 1558,
+       "yes_usd_le_10c": 105.32
+      },
+      "evidence": {
+       "obs_tail": [
+        {
+         "ts": "2026-11-30T16:55:00+00:00",
+         "tC": 18
+        },
+        {
+         "ts": "2026-11-30T16:30:00+00:00",
+         "tC": 18
+        },
+        {
+         "ts": "2026-11-30T16:25:00+00:00",
+         "tC": 17
+        },
+        {
+         "ts": "2026-11-30T16:15:00+00:00",
+         "tC": 17
+        },
+        {
+         "ts": "2026-11-30T16:10:00+00:00",
+         "tC": 17.2
+        },
+        {
+         "ts": "2026-11-30T16:05:00+00:00",
+         "tC": 17
+        },
+        {
+         "ts": "2026-11-30T16:00:00+00:00",
+         "tC": 17
+        },
+        {
+         "ts": "2026-11-30T15:59:00+00:00",
+         "tC": 17.2
+        },
+        {
+         "ts": "2026-11-30T15:50:00+00:00",
+         "tC": 17
+        },
+        {
+         "ts": "2026-11-30T15:45:00+00:00",
+         "tC": 17
+        }
+       ],
+       "ladder": [
+        {
+         "ticker": "KXHIGHLAX-26NOV30-T74",
+         "cap": null,
+         "floor": 75,
+         "no_ask": 100,
+         "yes_bid": null
+        },
+        {
+         "ticker": "KXHIGHLAX-26NOV30-T67",
+         "cap": 66,
+         "floor": null,
+         "no_ask": 98,
+         "yes_bid": 2
+        },
+        {
+         "ticker": "KXHIGHLAX-26NOV30-B73.5",
+         "cap": 74,
+         "floor": 73,
+         "no_ask": 100,
+         "yes_bid": null
+        },
+        {
+         "ticker": "KXHIGHLAX-26NOV30-B71.5",
+         "cap": 72,
+         "floor": 71,
+         "no_ask": 97,
+         "yes_bid": 3
+        },
+        {
+         "ticker": "KXHIGHLAX-26NOV30-B69.5",
+         "cap": 70,
+         "floor": 69,
+         "no_ask": 55,
+         "yes_bid": 45
+        },
+        {
+         "ticker": "KXHIGHLAX-26NOV30-B67.5",
+         "cap": 68,
+         "floor": 67,
+         "no_ask": 52,
+         "yes_bid": 48
+        }
+       ],
+       "wx": "Mostly Cloudy"
+      },
+      "model": {
+       "p_exceed_cap": 1.0,
+       "p_source": "blend(w_emp=0.0)",
+       "p_empirical": 1.0,
+       "emp_n": null,
+       "sigma": 2.85,
+       "size_frac": 0.05
+      }
+     },
+     "advisor": {
+      "verdict": "OVERRIDE_TO_PASS",
+      "confidence": 0.92,
+      "p_exceed": 0.12,
+      "reasoning": "LAX is suppressed hard: BKN 900/1500ft ceiling, light rain/fog/mist at 16:10Z, temp pinned at 17-18\u00b0C (62.6-64.4\u00b0F), dew spread near zero (16\u00b0C dew), easterly onshore flow 7-13 m/s. Run_max 66.2\u00b0F already exceeds the 66\u00b0F cap by 0.2\u00b0F, but the ceiling is <67\u00b0F settlement threshold. Actual current temp 64.4\u00b0F with marine layer firmly established \u2014 classic sea-breeze trap with moist advection (dew_differential -1.8\u00b0F, advection_potential -4.4\u00b0F). No mechanism to clear the deck. Guidance at 70\u00b0F is irrelevant given the active marine layer. This NO position needs max >66\u00b0F, but the marine layer locks temps well below that. PASS.",
+      "watch": "Cloud base rising above 3000ft AGL with temp jumping above 66\u00b0F on 5-min feed"
+     },
+     "settle": null,
+     "attribution": "UNGRADED"
+    },
+    {
+     "date": "2026-11-30",
+     "city": "SAN",
+     "station": "KSAN",
+     "verdict": "DEAD_SCAVENGE",
+     "detail": {
+      "ticker": "KXHIGHTSAN-26NOV30-T70",
+      "ceiling": 69,
+      "no_ask": 0.79,
+      "quote_src": "native",
+      "yes_bid": 21,
+      "run_max": 69.8,
+      "guide": 71,
+      "pop": 65,
+      "upstream": {
+       "city": "SAN",
+       "status": "no_upstream_obs",
+       "upwind_bearing": 190
+      },
+      "stall": null,
+      "sky": {
+       "cover": "OVC",
+       "base_ft": 4700,
+       "layers": [
+        {
+         "amount": "FEW",
+         "base_ft": 1900
+        },
+        {
+         "amount": "BKN",
+         "base_ft": 2700
+        },
+        {
+         "amount": "OVC",
+         "base_ft": 4700
+        }
+       ],
+       "note": "obscuring cover only matters at BKN/OVC; FEW/SCT trims little insolation. High BKN (>20000ft) is cirrus -- a modest trim, not a cap."
+      },
+      "obs_feed": {
+       "nws_latest": "2026-11-30T19:15:00+00:00",
+       "awc_latest": "2026-11-30T18:51:00Z",
+       "used": "2026-11-30T19:15:00+00:00",
+       "used_src": "nws"
+      },
+      "run_max_detail": {
+       "run_max": 69.8,
+       "source": "fivemin",
+       "n_metar": 13,
+       "n_obs": 60
+      },
+      "sst": {
+       "buoy": "46232",
+       "sst_f": 72.9,
+       "obs_utc": "2026-11-30T18:56"
+      },
+      "forecasts": {
+       "nws_grid": 71.0,
+       "om_best": 69.8,
+       "om_ecmwf": 71.9,
+       "om_gfs": 69.8,
+       "om_icon": 70.0,
+       "om_metno": 70.0
+      },
+      "airmass": {
+       "t850_max_f": 50.0,
+       "z500_max_m": 5782,
+       "soil_m3m3": 0.245,
+       "curve": {
+        "0": 64.7,
+        "1": 64.2,
+        "2": 64.5,
+        "3": 63.0,
+        "4": 64.1,
+        "5": 63.4,
+        "6": 63.7,
+        "7": 64.4,
+        "8": 66.2,
+        "9": 67.5,
+        "10": 67.9,
+        "11": 66.5,
+        "12": 67.5,
+        "13": 68.9,
+        "14": 69.0,
+        "15": 69.8,
+        "16": 69.4,
+        "17": 68.1,
+        "18": 65.1,
+        "19": 65.4,
+        "20": 65.3,
+        "21": 65.2,
+        "22": 65.4,
+        "23": 63.2
+       },
+       "curve_max_f": 69.8
+      },
+      "temp_now": 66.2,
+      "curve_pred_now": 66.5,
+      "curve_dev": -0.3,
+      "depth": {
+       "src": "from_yes_bids",
+       "best_no_ask": 79,
+       "depth_at_best": 15,
+       "depth_le_max": 131,
+       "notional_le_max": 118.4,
+       "levels": [
+        [
+         79,
+         15
+        ],
+        [
+         80,
+         16
+        ],
+        [
+         85,
+         3
+        ],
+        [
+         86,
+         17
+        ],
+        [
+         87,
+         1
+        ],
+        [
+         89,
+         1
+        ],
+        [
+         90,
+         6
+        ],
+        [
+         95,
+         19
+        ]
+       ],
+       "yes_best_ask": 49,
+       "yes_ctr_le_10c": 0,
+       "yes_usd_le_10c": 0.0
+      },
+      "evidence": {
+       "obs_tail": [
+        {
+         "ts": "2026-11-30T19:15:00+00:00",
+         "tC": 19
+        },
+        {
+         "ts": "2026-11-30T19:10:00+00:00",
+         "tC": 19
+        },
+        {
+         "ts": "2026-11-30T19:05:00+00:00",
+         "tC": 19
+        },
+        {
+         "ts": "2026-11-30T19:00:00+00:00",
+         "tC": 19
+        },
+        {
+         "ts": "2026-11-30T18:55:00+00:00",
+         "tC": 19
+        },
+        {
+         "ts": "2026-11-30T18:51:00+00:00",
+         "tC": 20
+        },
+        {
+         "ts": "2026-11-30T18:50:00+00:00",
+         "tC": 20
+        },
+        {
+         "ts": "2026-11-30T18:20:00+00:00",
+         "tC": 20
+        },
+        {
+         "ts": "2026-11-30T18:15:00+00:00",
+         "tC": 21
+        },
+        {
+         "ts": "2026-11-30T18:06:00+00:00",
+         "tC": 20.6
+        }
+       ],
+       "ladder": [
+        {
+         "ticker": "KXHIGHTSAN-26NOV30-T77",
+         "cap": null,
+         "floor": 78,
+         "no_ask": 100,
+         "yes_bid": null
+        },
+        {
+         "ticker": "KXHIGHTSAN-26NOV30-T70",
+         "cap": 69,
+         "floor": null,
+         "no_ask": 79,
+         "yes_bid": 21
+        },
+        {
+         "ticker": "KXHIGHTSAN-26NOV30-B76.5",
+         "cap": 77,
+         "floor": 76,
+         "no_ask": 100,
+         "yes_bid": null
+        },
+        {
+         "ticker": "KXHIGHTSAN-26NOV30-B74.5",
+         "cap": 75,
+         "floor": 74,
+         "no_ask": 100,
+         "yes_bid": null
+        },
+        {
+         "ticker": "KXHIGHTSAN-26NOV30-B72.5",
+         "cap": 73,
+         "floor": 72,
+         "no_ask": 95,
+         "yes_bid": 5
+        },
+        {
+         "ticker": "KXHIGHTSAN-26NOV30-B70.5",
+         "cap": 71,
+         "floor": 70,
+         "no_ask": 44,
+         "yes_bid": 56
+        }
+       ],
+       "wx": "Fog/Mist"
+      },
+      "model": {
+       "p_exceed_cap": 1.0,
+       "p_source": "blend(w_emp=0.0)",
+       "p_empirical": 1.0,
+       "emp_n": null,
+       "sigma": 2.35,
+       "size_frac": 0.05
+      }
+     },
+     "advisor": {
+      "verdict": "OVERRIDE_TO_PASS",
+      "confidence": 0.85,
+      "p_exceed": 0.18,
+      "reasoning": "SAN is under active rain/fog with OVC deck at 1900-4700ft, sustained S/SW onshore flow 7-13kt, visibility 3mi. Temp has FALLEN from 21\u00b0C at 18:15Z to 19\u00b0C at 19:15Z \u2014 the daily peak of 69.8\u00b0F (run_max) is already banked under heavy marine lid. No solar insolation pathway remains. Ladder confirms: B70.5 YES bid at 56\u00a2 implies market sees max near 70-71F, but current trajectory with OVC+rain points to max staying at or near run_max=69.8\u00b0F which rounds to 69\u00b0F at the cap. WIN requires >69\u00b0F daily max; rain-suppressed cooling trend argues strongly against clearing the cap. This position bets on heat; conditions favor suppression.",
+      "watch": "OVC bases rising above 2700m with cessation of rain and temp recovering above 20\u00b0C before 22Z"
+     },
+     "settle": null,
+     "attribution": "UNGRADED"
+    }
+   ]
   }
  ],
- "generated": "2026-11-30T16:11:16.262640Z",
+ "generated": "2026-11-30T20:15:39.146281Z",
  "advisor_version": 2,
  "advisor_v2_since": "2026-08-11",
  "cap_fix_since": "2026-08-24",

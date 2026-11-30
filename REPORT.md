@@ -8,5 +8,7 @@ attribution codes:
   DATA_GAP       obs/guidance unverifiable at scan time -- should have been PASS
   UNGRADED       no CLI found yet
 
+- **LAX** DEAD_SCAVENGE @ 0.98 ceil 66 guide 70 -> CLI None :: **UNGRADED**  _sea-breeze pin; surge onset W>=12kt sustained. deg-C quantized feed. Offshore days rare (terrain)._
+- **SAN** DEAD_SCAVENGE @ 0.79 ceil 69 guide 71 -> CLI None :: **UNGRADED**
 
 no qualified flags today -- a complete and acceptable outcome
