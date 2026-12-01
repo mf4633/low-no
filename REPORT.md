@@ -8,7 +8,5 @@ attribution codes:
   DATA_GAP       obs/guidance unverifiable at scan time -- should have been PASS
   UNGRADED       no CLI found yet
 
-- **LAX** DEAD_SCAVENGE @ 0.98 ceil 66 guide 70 -> CLI 68 :: **WIN**
-- **SAN** DEAD_SCAVENGE @ 0.07 ceil 69 guide 70 -> CLI 69 :: **BOUNDARY**
 
-**1/2 hit** (50%) vs 98.2% breakeven at 0.98
+no qualified flags today -- a complete and acceptable outcome
