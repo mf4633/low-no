@@ -1,4 +1,4 @@
-# low-no scorecard -- 2026-11-30
+# low-no scorecard -- 2026-12-01
 
 attribution codes:
   WIN            settled above ceiling; gate did its job
@@ -8,7 +8,7 @@ attribution codes:
   DATA_GAP       obs/guidance unverifiable at scan time -- should have been PASS
   UNGRADED       no CLI found yet
 
-- **LAX** DEAD_SCAVENGE @ 0.98 ceil 66 guide 70 -> CLI None :: **UNGRADED**  _sea-breeze pin; surge onset W>=12kt sustained. deg-C quantized feed. Offshore days rare (terrain)._
-- **SAN** DEAD_SCAVENGE @ 0.79 ceil 69 guide 71 -> CLI None :: **UNGRADED**
+- **LAX** DEAD_SCAVENGE @ 0.98 ceil 66 guide 70 -> CLI 68 :: **WIN**
+- **SAN** DEAD_SCAVENGE @ 0.07 ceil 69 guide 70 -> CLI 69 :: **BOUNDARY**
 
-no qualified flags today -- a complete and acceptable outcome
+**1/2 hit** (50%) vs 98.2% breakeven at 0.98

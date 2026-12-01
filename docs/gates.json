@@ -4,16 +4,16 @@
   "ready": true,
   "passed": false,
   "n": 9027,
-  "brier_base": 0.1252,
-  "brier_shape": 0.1255,
-  "improvement_pct": -0.27
+  "brier_base": 0.1251,
+  "brier_shape": 0.1253,
+  "improvement_pct": -0.17
  },
  "H4b": {
   "id": "H4b",
   "ready": true,
   "passed": false,
-  "events": 2029,
-  "days": 94,
+  "events": 2050,
+  "days": 95,
   "lag_corr": 0.006,
   "lag_ci": [
    -0.038,
@@ -34,17 +34,17 @@
  },
  "H7": {
   "id": "H7",
-  "pooled_n": 7821,
+  "pooled_n": 7917,
   "hourly": {
    "n": 540,
-   "brier_base": 0.1528,
-   "brier_shape": 0.1571,
+   "brier_base": 0.1537,
+   "brier_shape": 0.1579,
    "improved": false
   },
   "control": {
-   "n": 7281,
-   "brier_base": 0.1204,
-   "brier_shape": 0.1203,
+   "n": 7377,
+   "brier_base": 0.1208,
+   "brier_shape": 0.1206,
    "improved": true
   },
   "ready": true,
@@ -55,10 +55,10 @@
   "ready": false,
   "passed": false,
   "counts": {
-   "stalled_on": 2259,
-   "stalled_off": 1400,
-   "climbing_on": 2259,
-   "climbing_off": 144
+   "stalled_on": 2283,
+   "stalled_off": 1419,
+   "climbing_on": 2282,
+   "climbing_off": 145
   },
   "need_per_group": 150,
   "reason": "data bar not met (four groups, 150 each)"
@@ -68,44 +68,44 @@
   "ready": true,
   "passed": false,
   "boundary": {
-   "n": 908,
-   "mean": 0.0008,
+   "n": 918,
+   "mean": -2e-05,
    "ci": [
-    -0.00219,
-    0.00379
+    -0.00335,
+    0.00332
    ]
   },
   "tail": {
-   "n": 1767,
-   "mean": -0.0026,
+   "n": 1779,
+   "mean": -0.00015,
    "ci": [
-    -0.00409,
-    -0.00111
+    -0.00182,
+    0.00152
    ]
   }
  },
  "H16": {
   "id": "H16",
-  "units": 307,
+  "units": 314,
   "need_units": 60,
-  "days": 48,
+  "days": 49,
   "need_days": 20,
-  "pending": 7,
+  "pending": 3,
   "cities": {
    "ATL": 10,
-   "AUS": 12,
+   "AUS": 13,
    "BOS": 14,
    "CHI": 8,
-   "DAL": 15,
-   "DC": 6,
-   "DEN": 15,
+   "DAL": 16,
+   "DC": 7,
+   "DEN": 16,
    "EWR": 12,
    "HOU": 22,
-   "LAS": 26,
+   "LAS": 27,
    "LAX": 10,
-   "MIA": 12,
+   "MIA": 13,
    "MSP": 13,
-   "MSY": 8,
+   "MSY": 9,
    "NYC": 13,
    "OKC": 16,
    "PHL": 9,
@@ -132,24 +132,24 @@
   },
   "context": {
    "current": {
-    "n": 307,
-    "mean_pnl_c": -0.35,
-    "lcb_c": -4.64,
-    "ucb_c": 3.94
+    "n": 314,
+    "mean_pnl_c": -0.03,
+    "lcb_c": -4.25,
+    "ucb_c": 4.19
    },
-   "hit": 0.29,
-   "mean_price": 27.8,
+   "hit": 0.296,
+   "mean_price": 28.1,
    "not_mode": {
-    "n": 219,
-    "mean_pnl_c": 0.5,
-    "lcb_c": -3.97,
-    "ucb_c": 4.97
+    "n": 222,
+    "mean_pnl_c": 0.38,
+    "lcb_c": -4.04,
+    "ucb_c": 4.79
    },
    "control_no_carry": {
-    "n": 306,
-    "mean_pnl_c": -6.28,
-    "lcb_c": -10.67,
-    "ucb_c": -1.9
+    "n": 313,
+    "mean_pnl_c": -6.32,
+    "lcb_c": -10.65,
+    "ucb_c": -1.99
    }
   }
  },
@@ -167,9 +167,9 @@
  },
  "H17": {
   "id": "H17",
-  "units": 37,
+  "units": 39,
   "need_units": 60,
-  "days": 18,
+  "days": 19,
   "need_days": 20,
   "ready": false,
   "passed": false,
@@ -177,11 +177,11 @@
  },
  "H18": {
   "id": "H18",
-  "units": 94,
+  "units": 100,
   "need_units": 60,
-  "days": 32,
+  "days": 33,
   "need_days": 20,
-  "pending": 6,
+  "pending": 1,
   "ready": true,
   "passed": false,
   "frozen": {
@@ -199,15 +199,15 @@
   },
   "context": {
    "current": {
-    "n": 94,
-    "days": 32,
-    "mean_pnl_c": 3.03,
-    "lcb_c": -4.39,
-    "ucb_c": 10.45
+    "n": 100,
+    "days": 33,
+    "mean_pnl_c": 3.34,
+    "lcb_c": -3.67,
+    "ucb_c": 10.35
    },
-   "hit": 0.479,
-   "mean_price": 43.2,
-   "settle_minus_proj": 0.29,
+   "hit": 0.48,
+   "mean_price": 43.0,
+   "settle_minus_proj": 0.21,
    "adjacent_15_45": {
     "n": 24,
     "days": 16,
@@ -219,9 +219,9 @@
  },
  "H19": {
   "id": "H19",
-  "units": 185,
+  "units": 187,
   "need_units": 60,
-  "days": 32,
+  "days": 33,
   "need_days": 20,
   "pending": 0,
   "ready": true,
@@ -241,36 +241,36 @@
   },
   "context": {
    "current": {
-    "n": 185,
-    "days": 32,
-    "mean_pnl_c": -11.97,
-    "lcb_c": -20.73,
-    "ucb_c": -3.22
+    "n": 187,
+    "days": 33,
+    "mean_pnl_c": -11.82,
+    "lcb_c": -20.49,
+    "ucb_c": -3.16
    },
    "leg_A": {
-    "n": 104,
-    "days": 31,
-    "mean_pnl_c": -12.43,
-    "lcb_c": -20.24,
-    "ucb_c": -4.63
+    "n": 105,
+    "days": 32,
+    "mean_pnl_c": -12.29,
+    "lcb_c": -20.02,
+    "ucb_c": -4.55
    },
    "leg_B": {
-    "n": 81,
-    "days": 31,
-    "mean_pnl_c": -11.38,
-    "lcb_c": -22.05,
-    "ucb_c": -0.71
+    "n": 82,
+    "days": 32,
+    "mean_pnl_c": -11.23,
+    "lcb_c": -21.77,
+    "ucb_c": -0.69
    },
    "exact_fee": {
-    "n": 185,
-    "days": 32,
-    "mean_pnl_c": -11.51,
-    "lcb_c": -20.26,
-    "ucb_c": -2.76
+    "n": 187,
+    "days": 33,
+    "mean_pnl_c": -11.36,
+    "lcb_c": -20.01,
+    "ucb_c": -2.7
    },
-   "hit": 0.762,
-   "mean_price": 87.0
+   "hit": 0.765,
+   "mean_price": 87.1
   }
  },
- "generated": "2026-11-30T20:23:00.758821Z"
+ "generated": "2026-12-01T19:10:18.279228Z"
 }
