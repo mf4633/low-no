@@ -1,13 +1,28 @@
 {
- "at": "2026-12-02T17:39:28.861954Z",
+ "at": "2026-12-02T18:37:31.674300Z",
  "traps": [
+  {
+   "city": "MSY",
+   "ceiling": 66,
+   "price": 95,
+   "p_model": 1.0,
+   "p_market": 0.95,
+   "edge_pts": 5.0,
+   "size_lcb": 0.0,
+   "signals": [
+    {
+     "code": "BOUNDARY",
+     "why": "G=1F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+    }
+   ]
+  },
   {
    "city": "LAX",
    "ceiling": 66,
-   "price": 96,
-   "p_model": 0.9736,
-   "p_market": 0.96,
-   "edge_pts": 1.4,
+   "price": 99,
+   "p_model": 1.0,
+   "p_market": 0.99,
+   "edge_pts": 1.0,
    "size_lcb": 0.0,
    "signals": [
     {
