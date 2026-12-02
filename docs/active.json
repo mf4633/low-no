@@ -1,5 +1,78 @@
 {
- "at": "2026-12-02T16:41:47.573316Z",
- "tracked": [],
+ "at": "2026-12-02T17:39:30.833749Z",
+ "tracked": [
+  {
+   "city": "DEN",
+   "station": "KDEN",
+   "ticker": "KXHIGHDEN-26DEC02-T52",
+   "verdict": "QUALIFIED",
+   "qualified": true,
+   "ceiling": 51,
+   "run_max": 44.6,
+   "gap_to_clear": 6.4,
+   "already_cleared": false,
+   "guide": 57,
+   "pop": 13,
+   "no_ask": 0.95,
+   "local_hour": 10,
+   "obs_trace": [
+    {
+     "ts": "2026-12-02T16:55:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-02T16:53:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-12-02T16:00:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-02T15:55:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-02T15:53:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-12-02T15:50:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-02T15:45:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-02T14:53:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-02T14:50:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-02T13:53:00Z",
+     "f": null
+    }
+   ],
+   "remaining_climb": {
+    "q10": 5.0,
+    "q50": 11.1,
+    "q90": 18.6
+   },
+   "projected_max": {
+    "q10": 49.6,
+    "q50": 55.7,
+    "q90": 63.2
+   },
+   "p_exceed_empirical": 0.8521,
+   "emp_n": 255,
+   "convergence_hour": 15,
+   "past_convergence": false,
+   "note": "still unresolved -- climb window open"
+  }
+ ],
  "note": "Projection is the EMPIRICAL remaining-climb range at this station and local hour, added to the running max. q10/q50/q90, not a point forecast. NO pays only if the max EXCEEDS the ceiling."
 }
