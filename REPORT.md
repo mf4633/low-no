@@ -1,4 +1,4 @@
-# low-no scorecard -- 2026-12-01
+# low-no scorecard -- 2026-12-02
 
 attribution codes:
   WIN            settled above ceiling; gate did its job
