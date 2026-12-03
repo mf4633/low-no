@@ -1,4 +1,4 @@
-# low-no scorecard -- 2026-12-02
+# low-no scorecard -- 2026-12-03
 
 attribution codes:
   WIN            settled above ceiling; gate did its job
@@ -8,5 +8,7 @@ attribution codes:
   DATA_GAP       obs/guidance unverifiable at scan time -- should have been PASS
   UNGRADED       no CLI found yet
 
+- **DEN** QUALIFIED @ 0.95 ceil 51 guide 57 -> CLI 55 :: **WIN**
+- **MSY** DEAD_SCAVENGE @ 0.95 ceil 66 guide 67 -> CLI None :: **UNGRADED**
 
-no qualified flags today -- a complete and acceptable outcome
+**1/1 hit** (100%) vs 98.2% breakeven at 0.98
