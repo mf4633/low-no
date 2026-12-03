@@ -1,32 +1,13 @@
 {
- "at": "2026-12-03T17:12:40.393551Z",
+ "at": "2026-12-03T18:10:47.475317Z",
  "traps": [
-  {
-   "city": "DAL",
-   "ceiling": 70,
-   "price": 10,
-   "p_model": 0.8882,
-   "p_market": 0.1,
-   "edge_pts": 78.8,
-   "size_lcb": 0.0,
-   "signals": [
-    {
-     "code": "DIVERGENCE",
-     "why": "model and market differ by 79 pts. In this ledger the market won 7 of 8 such disputes."
-    },
-    {
-     "code": "UNFIT_DIST",
-     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
-    }
-   ]
-  },
   {
    "city": "OKC",
    "ceiling": 65,
-   "price": 30,
-   "p_model": 0.9097,
-   "p_market": 0.3,
-   "edge_pts": 61.0,
+   "price": 12,
+   "p_model": 0.6517,
+   "p_market": 0.12,
+   "edge_pts": 53.2,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -35,34 +16,30 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 61 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 53 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "UNFIT_DIST",
      "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
-    },
-    {
-     "code": "GRAVEYARD",
-     "why": "30c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   },
   {
-   "city": "MSP",
-   "ceiling": 47,
-   "price": 67,
-   "p_model": 0.7824,
-   "p_market": 0.67,
-   "edge_pts": 11.2,
-   "size_lcb": 0.0974,
+   "city": "DAL",
+   "ceiling": 70,
+   "price": 4,
+   "p_model": 0.4579,
+   "p_market": 0.04,
+   "edge_pts": 41.8,
+   "size_lcb": 0.0,
    "signals": [
     {
-     "code": "BOUNDARY",
-     "why": "G=1F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+     "code": "DIVERGENCE",
+     "why": "model and market differ by 42 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
-     "code": "GRAVEYARD",
-     "why": "67c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "code": "UNFIT_DIST",
+     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
     }
    ]
   }
