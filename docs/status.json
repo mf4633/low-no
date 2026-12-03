@@ -1,6 +1,6 @@
 {
  "schema": "lowno.status/1",
- "generated": "2026-12-03T04:22:39.584039Z",
+ "generated": "2026-12-03T09:09:45.697143Z",
  "repo": "mf4633/low-no",
  "constitution": {
   "paper_only": true,
@@ -11,11 +11,11 @@
   "interlock_line_printed": true
  },
  "data": {
-  "logged_days": 117,
+  "logged_days": 118,
   "first_day": "2026-08-07",
-  "last_day": "2026-12-01",
-  "rung_observations": 176132,
-  "independent_units": 2631,
+  "last_day": "2026-12-02",
+  "rung_observations": 177644,
+  "independent_units": 2653,
   "stations_us": 23,
   "stations_world_listed": 20,
   "stations_world_live": 0,
@@ -143,8 +143,8 @@
  },
  "integrity": {
   "cli_window_days": 7,
-  "settlements_cached": 2570,
-  "settlements_verified": 2390,
+  "settlements_cached": 2591,
+  "settlements_verified": 2411,
   "settlements_unconfirmable": 180,
   "note": "unconfirmable = older than the CLI window; cannot be re-derived"
  },
@@ -189,7 +189,7 @@
     "unit": "scored (control)",
     "ready": true,
     "also": {
-     "have": 540,
+     "have": 573,
      "need": 50,
      "unit": "scored (hourly)"
     }
@@ -201,7 +201,7 @@
    "name": "run_max/temp_now gap (H4a x H7)",
    "status": "open",
    "bar": {
-    "have": 145,
+    "have": 146,
     "need": 150,
     "unit": "samples in 'climbing_off'",
     "ready": false
@@ -213,12 +213,12 @@
    "name": "morning off-curve bucket underpriced",
    "status": "open",
    "bar": {
-    "have": 317,
+    "have": 329,
     "need": 60,
     "unit": "graded city-day units",
     "ready": true,
     "also": {
-     "have": 50,
+     "have": 51,
      "need": 20,
      "unit": "distinct days"
     }
@@ -235,7 +235,7 @@
     "unit": "distinct LAX marine-stratum days with a book",
     "ready": false,
     "also": {
-     "have": 37,
+     "have": 38,
      "need": 10,
      "unit": "NO_STRATUS control days with a book"
     }
@@ -247,12 +247,12 @@
    "name": "LAX temp-anchored marine regime beats the price",
    "status": "open",
    "bar": {
-    "have": 39,
+    "have": 41,
     "need": 60,
     "unit": "graded trades (model P - ask >= .15)",
     "ready": false,
     "also": {
-     "have": 19,
+     "have": 20,
      "need": 20,
      "unit": "distinct days"
     }
@@ -264,12 +264,12 @@
    "name": "growing warm overshoot bucket underpriced",
    "status": "open",
    "bar": {
-    "have": 101,
+    "have": 105,
     "need": 60,
     "unit": "graded city-day units",
     "ready": true,
     "also": {
-     "have": 34,
+     "have": 35,
      "need": 20,
      "unit": "distinct days"
     }
@@ -362,7 +362,7 @@
    "name": "run_max/temp_now gap (H4a x H7)",
    "status": "open",
    "bar": {
-    "have": 145,
+    "have": 146,
     "need": 150,
     "unit": "samples in 'climbing_off'",
     "ready": false
@@ -379,7 +379,7 @@
     "unit": "distinct LAX marine-stratum days with a book",
     "ready": false,
     "also": {
-     "have": 37,
+     "have": 38,
      "need": 10,
      "unit": "NO_STRATUS control days with a book"
     }
@@ -391,12 +391,12 @@
    "name": "LAX temp-anchored marine regime beats the price",
    "status": "open",
    "bar": {
-    "have": 39,
+    "have": 41,
     "need": 60,
     "unit": "graded trades (model P - ask >= .15)",
     "ready": false,
     "also": {
-     "have": 19,
+     "have": 20,
      "need": 20,
      "unit": "distinct days"
     }

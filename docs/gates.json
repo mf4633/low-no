@@ -3,10 +3,10 @@
   "id": "H4a",
   "ready": true,
   "passed": false,
-  "n": 9027,
-  "brier_base": 0.1251,
-  "brier_shape": 0.1253,
-  "improvement_pct": -0.17
+  "n": 9066,
+  "brier_base": 0.1254,
+  "brier_shape": 0.1258,
+  "improvement_pct": -0.31
  },
  "H4b": {
   "id": "H4b",
@@ -34,16 +34,16 @@
  },
  "H7": {
   "id": "H7",
-  "pooled_n": 7917,
+  "pooled_n": 7950,
   "hourly": {
-   "n": 540,
-   "brier_base": 0.1537,
-   "brier_shape": 0.1579,
+   "n": 573,
+   "brier_base": 0.157,
+   "brier_shape": 0.1593,
    "improved": false
   },
   "control": {
    "n": 7377,
-   "brier_base": 0.1208,
+   "brier_base": 0.121,
    "brier_shape": 0.1206,
    "improved": true
   },
@@ -55,10 +55,10 @@
   "ready": false,
   "passed": false,
   "counts": {
-   "stalled_on": 2283,
-   "stalled_off": 1419,
-   "climbing_on": 2282,
-   "climbing_off": 145
+   "stalled_on": 2297,
+   "stalled_off": 1427,
+   "climbing_on": 2302,
+   "climbing_off": 146
   },
   "need_per_group": 150,
   "reason": "data bar not met (four groups, 150 each)"
@@ -68,53 +68,53 @@
   "ready": true,
   "passed": false,
   "boundary": {
-   "n": 923,
+   "n": 931,
    "mean": 8e-05,
    "ci": [
-    -0.00323,
-    0.00339
+    -0.0032,
+    0.00335
    ]
   },
   "tail": {
-   "n": 1793,
-   "mean": 3e-05,
+   "n": 1810,
+   "mean": 6e-05,
    "ci": [
-    -0.00162,
-    0.00168
+    -0.00157,
+    0.00169
    ]
   }
  },
  "H16": {
   "id": "H16",
-  "units": 317,
+  "units": 329,
   "need_units": 60,
-  "days": 50,
+  "days": 51,
   "need_days": 20,
-  "pending": 13,
+  "pending": 1,
   "cities": {
-   "ATL": 10,
-   "AUS": 14,
+   "ATL": 11,
+   "AUS": 15,
    "BOS": 14,
    "CHI": 8,
    "DAL": 16,
    "DC": 7,
-   "DEN": 16,
+   "DEN": 17,
    "EWR": 12,
-   "HOU": 22,
+   "HOU": 23,
    "LAS": 27,
    "LAX": 10,
    "MIA": 13,
-   "MSP": 13,
+   "MSP": 14,
    "MSY": 9,
    "NYC": 13,
-   "OKC": 17,
-   "PHL": 9,
-   "PHX": 24,
+   "OKC": 18,
+   "PHL": 10,
+   "PHX": 25,
    "SAN": 18,
-   "SAT": 15,
-   "SEA": 14,
-   "SFO": 9,
-   "TTN": 7
+   "SAT": 16,
+   "SEA": 15,
+   "SFO": 10,
+   "TTN": 8
   },
   "ready": true,
   "passed": false,
@@ -132,24 +132,24 @@
   },
   "context": {
    "current": {
-    "n": 317,
-    "mean_pnl_c": 0.28,
-    "lcb_c": -3.92,
-    "ucb_c": 4.48
+    "n": 329,
+    "mean_pnl_c": 0.21,
+    "lcb_c": -3.86,
+    "ucb_c": 4.29
    },
-   "hit": 0.3,
-   "mean_price": 28.2,
+   "hit": 0.295,
+   "mean_price": 27.8,
    "not_mode": {
-    "n": 224,
-    "mean_pnl_c": 0.59,
-    "lcb_c": -3.81,
-    "ucb_c": 4.99
+    "n": 234,
+    "mean_pnl_c": 0.13,
+    "lcb_c": -4.1,
+    "ucb_c": 4.36
    },
    "control_no_carry": {
-    "n": 316,
-    "mean_pnl_c": -6.54,
-    "lcb_c": -10.86,
-    "ucb_c": -2.23
+    "n": 328,
+    "mean_pnl_c": -6.41,
+    "lcb_c": -10.64,
+    "ucb_c": -2.19
    }
   }
  },
@@ -157,19 +157,19 @@
   "id": "H15",
   "marine_days": 8,
   "need_marine": 20,
-  "control_days": 37,
+  "control_days": 38,
   "need_control": 10,
   "context_days": 7,
-  "pending": 1,
+  "pending": 0,
   "ready": false,
   "passed": false,
   "reason": "data bar not met"
  },
  "H17": {
   "id": "H17",
-  "units": 39,
+  "units": 41,
   "need_units": 60,
-  "days": 19,
+  "days": 20,
   "need_days": 20,
   "ready": false,
   "passed": false,
@@ -177,11 +177,11 @@
  },
  "H18": {
   "id": "H18",
-  "units": 101,
+  "units": 105,
   "need_units": 60,
-  "days": 34,
+  "days": 35,
   "need_days": 20,
-  "pending": 6,
+  "pending": 2,
   "ready": true,
   "passed": false,
   "frozen": {
@@ -199,21 +199,21 @@
   },
   "context": {
    "current": {
-    "n": 101,
-    "days": 34,
-    "mean_pnl_c": 2.97,
-    "lcb_c": -3.99,
-    "ucb_c": 9.93
+    "n": 105,
+    "days": 35,
+    "mean_pnl_c": 2.5,
+    "lcb_c": -4.24,
+    "ucb_c": 9.25
    },
-   "hit": 0.475,
-   "mean_price": 42.9,
-   "settle_minus_proj": 0.23,
+   "hit": 0.476,
+   "mean_price": 43.4,
+   "settle_minus_proj": 0.28,
    "adjacent_15_45": {
-    "n": 25,
-    "days": 17,
-    "mean_pnl_c": -6.0,
-    "lcb_c": -23.29,
-    "ucb_c": 11.29
+    "n": 26,
+    "days": 18,
+    "mean_pnl_c": -6.38,
+    "lcb_c": -22.96,
+    "ucb_c": 10.19
    }
   }
  },
@@ -272,5 +272,5 @@
    "mean_price": 87.1
   }
  },
- "generated": "2026-12-03T04:23:25.282860Z"
+ "generated": "2026-12-03T09:10:39.917407Z"
 }
