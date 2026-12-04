@@ -8,7 +8,5 @@ attribution codes:
   DATA_GAP       obs/guidance unverifiable at scan time -- should have been PASS
   UNGRADED       no CLI found yet
 
-- **DEN** QUALIFIED @ 0.95 ceil 51 guide 57 -> CLI 55 :: **WIN**
-- **MSY** DEAD_SCAVENGE @ 0.95 ceil 66 guide 67 -> CLI 70 :: **WIN**
 
-**2/2 hit** (100%) vs 98.2% breakeven at 0.98
+no qualified flags today -- a complete and acceptable outcome
