@@ -1,18 +1,18 @@
 {
- "at": "2026-12-04T15:10:11.932945Z",
+ "at": "2026-12-04T16:08:11.052374Z",
  "traps": [
   {
    "city": "ATL",
    "ceiling": 67,
-   "price": 43,
-   "p_model": 0.9293,
-   "p_market": 0.43,
-   "edge_pts": 49.9,
+   "price": 50,
+   "p_model": 0.8618,
+   "p_market": 0.5,
+   "edge_pts": 36.2,
    "size_lcb": 0.0,
    "signals": [
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 50 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 36 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "UNFIT_DIST",
@@ -20,7 +20,7 @@
     },
     {
      "code": "GRAVEYARD",
-     "why": "43c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "50c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   }
