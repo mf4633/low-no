@@ -1,13 +1,13 @@
 {
- "at": "2026-12-04T23:23:38.379804Z",
+ "at": "2026-12-04T23:48:52.431195Z",
  "traps": [
   {
    "city": "CHI",
    "ceiling": 57,
-   "price": 27,
+   "price": 5,
    "p_model": 1.0,
-   "p_market": 0.27,
-   "edge_pts": 73.0,
+   "p_market": 0.05,
+   "edge_pts": 95.0,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,30 +16,7 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 73 pts. In this ledger the market won 7 of 8 such disputes."
-    },
-    {
-     "code": "GRAVEYARD",
-     "why": "27c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
-    }
-   ]
-  },
-  {
-   "city": "ATL",
-   "ceiling": 67,
-   "price": 3,
-   "p_model": 0.0343,
-   "p_market": 0.03,
-   "edge_pts": 0.4,
-   "size_lcb": 0.0,
-   "signals": [
-    {
-     "code": "UNFIT_DIST",
-     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
-    },
-    {
-     "code": "PAST_PEAK",
-     "why": "local hour 18:00 is past this station's measured convergence hour (15:00) with the running max still 2.6F short. The climb window has closed."
+     "why": "model and market differ by 95 pts. In this ledger the market won 7 of 8 such disputes."
     }
    ]
   }
