@@ -1,32 +1,13 @@
 {
- "at": "2026-12-05T16:08:27.193054Z",
+ "at": "2026-12-05T17:05:38.440914Z",
  "traps": [
-  {
-   "city": "MSP",
-   "ceiling": 43,
-   "price": 78,
-   "p_model": 0.9176,
-   "p_market": 0.78,
-   "edge_pts": 13.8,
-   "size_lcb": 0.2829,
-   "signals": [
-    {
-     "code": "BOUNDARY",
-     "why": "G=3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
-    },
-    {
-     "code": "GRAVEYARD",
-     "why": "78c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
-    }
-   ]
-  },
   {
    "city": "DEN",
    "ceiling": 36,
-   "price": 89,
-   "p_model": 0.9636,
-   "p_market": 0.89,
-   "edge_pts": 7.4,
+   "price": 87,
+   "p_model": 0.9586,
+   "p_market": 0.87,
+   "edge_pts": 8.9,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -39,17 +20,36 @@
     },
     {
      "code": "GRAVEYARD",
-     "why": "89c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "87c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+    }
+   ]
+  },
+  {
+   "city": "MSP",
+   "ceiling": 43,
+   "price": 87,
+   "p_model": 0.914,
+   "p_market": 0.87,
+   "edge_pts": 4.4,
+   "size_lcb": 0.1187,
+   "signals": [
+    {
+     "code": "BOUNDARY",
+     "why": "G=3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+    },
+    {
+     "code": "GRAVEYARD",
+     "why": "87c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   },
   {
    "city": "SAT",
    "ceiling": 80,
-   "price": 88,
-   "p_model": 0.8906,
-   "p_market": 0.88,
-   "edge_pts": 1.1,
+   "price": 87,
+   "p_model": 0.9011,
+   "p_market": 0.87,
+   "edge_pts": 3.1,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -58,7 +58,7 @@
     },
     {
      "code": "GRAVEYARD",
-     "why": "88c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "87c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   }
