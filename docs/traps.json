@@ -1,13 +1,13 @@
 {
- "at": "2026-12-05T21:16:48.402544Z",
+ "at": "2026-12-05T22:14:06.012237Z",
  "traps": [
   {
    "city": "DEN",
    "ceiling": 36,
    "price": 5,
-   "p_model": 0.7766,
+   "p_model": 0.6043,
    "p_market": 0.05,
-   "edge_pts": 72.7,
+   "edge_pts": 55.4,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,11 +16,15 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 73 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 55 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "UNFIT_DIST",
      "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
+    },
+    {
+     "code": "PAST_PEAK",
+     "why": "local hour 15:00 is past this station's measured convergence hour (15:00) with the running max still 0.4F short. The climb window has closed."
     }
    ]
   },
@@ -28,9 +32,9 @@
    "city": "PHL",
    "ceiling": 67,
    "price": 1,
-   "p_model": 0.4385,
+   "p_model": 0.3902,
    "p_market": 0.01,
-   "edge_pts": 42.9,
+   "edge_pts": 38.0,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -39,11 +43,11 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 43 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 38 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "PAST_PEAK",
-     "why": "local hour 16:00 is past this station's measured convergence hour (14:00) with the running max still 0.1F short. The climb window has closed."
+     "why": "local hour 17:00 is past this station's measured convergence hour (14:00) with the running max still 0.1F short. The climb window has closed."
     }
    ]
   }
