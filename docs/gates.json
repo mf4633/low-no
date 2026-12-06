@@ -3,48 +3,48 @@
   "id": "H4a",
   "ready": true,
   "passed": false,
-  "n": 9246,
-  "brier_base": 0.1246,
-  "brier_shape": 0.125,
-  "improvement_pct": -0.29
+  "n": 9315,
+  "brier_base": 0.1245,
+  "brier_shape": 0.1248,
+  "improvement_pct": -0.24
  },
  "H4b": {
   "id": "H4b",
   "ready": true,
   "passed": false,
-  "events": 2108,
+  "events": 2116,
   "days": 99,
-  "lag_corr": 0.008,
+  "lag_corr": 0.007,
   "lag_ci": [
-   -0.035,
-   0.051
+   -0.036,
+   0.05
   ]
  },
  "H6": {
   "id": "H6",
   "ready": true,
   "passed": false,
-  "events": 440,
+  "events": 444,
   "days": 58,
   "across_corr": 0.021,
   "across_ci": [
-   -0.073,
+   -0.072,
    0.114
   ]
  },
  "H7": {
   "id": "H7",
-  "pooled_n": 8136,
+  "pooled_n": 8202,
   "hourly": {
-   "n": 591,
-   "brier_base": 0.1553,
-   "brier_shape": 0.1576,
+   "n": 597,
+   "brier_base": 0.1544,
+   "brier_shape": 0.1568,
    "improved": false
   },
   "control": {
-   "n": 7545,
-   "brier_base": 0.1205,
-   "brier_shape": 0.12,
+   "n": 7605,
+   "brier_base": 0.1204,
+   "brier_shape": 0.1198,
    "improved": true
   },
   "ready": true,
@@ -55,9 +55,9 @@
   "ready": false,
   "passed": false,
   "counts": {
-   "stalled_on": 2351,
-   "stalled_off": 1449,
-   "climbing_on": 2328,
+   "stalled_on": 2361,
+   "stalled_off": 1456,
+   "climbing_on": 2335,
    "climbing_off": 146
   },
   "need_per_group": 150,
@@ -68,36 +68,36 @@
   "ready": true,
   "passed": false,
   "boundary": {
-   "n": 947,
-   "mean": 0.00026,
+   "n": 955,
+   "mean": 0.00072,
    "ci": [
-    -0.00296,
-    0.00349
+    -0.0025,
+    0.00395
    ]
   },
   "tail": {
-   "n": 1843,
-   "mean": 0.00029,
+   "n": 1859,
+   "mean": 0.00039,
    "ci": [
-    -0.00132,
-    0.0019
+    -0.0012,
+    0.00199
    ]
   }
  },
  "H16": {
   "id": "H16",
-  "units": 344,
+  "units": 353,
   "need_units": 60,
-  "days": 53,
+  "days": 54,
   "need_days": 20,
-  "pending": 7,
+  "pending": 0,
   "cities": {
-   "ATL": 12,
+   "ATL": 13,
    "AUS": 16,
    "BOS": 16,
-   "CHI": 8,
-   "DAL": 17,
-   "DC": 7,
+   "CHI": 9,
+   "DAL": 18,
+   "DC": 8,
    "DEN": 17,
    "EWR": 14,
    "HOU": 24,
@@ -106,15 +106,15 @@
    "MIA": 14,
    "MSP": 14,
    "MSY": 9,
-   "NYC": 14,
+   "NYC": 15,
    "OKC": 18,
-   "PHL": 10,
-   "PHX": 27,
-   "SAN": 19,
+   "PHL": 11,
+   "PHX": 28,
+   "SAN": 20,
    "SAT": 16,
    "SEA": 15,
    "SFO": 11,
-   "TTN": 8
+   "TTN": 9
   },
   "ready": true,
   "passed": false,
@@ -132,23 +132,23 @@
   },
   "context": {
    "current": {
-    "n": 344,
-    "mean_pnl_c": 1.36,
-    "lcb_c": -2.7,
-    "ucb_c": 5.41
+    "n": 353,
+    "mean_pnl_c": 1.01,
+    "lcb_c": -2.97,
+    "ucb_c": 4.99
    },
-   "hit": 0.314,
-   "mean_price": 28.5,
+   "hit": 0.312,
+   "mean_price": 28.6,
    "not_mode": {
-    "n": 241,
-    "mean_pnl_c": 1.43,
-    "lcb_c": -2.87,
-    "ucb_c": 5.73
+    "n": 247,
+    "mean_pnl_c": 0.96,
+    "lcb_c": -3.27,
+    "ucb_c": 5.18
    },
    "control_no_carry": {
-    "n": 343,
-    "mean_pnl_c": -6.63,
-    "lcb_c": -10.7,
+    "n": 351,
+    "mean_pnl_c": -6.58,
+    "lcb_c": -10.58,
     "ucb_c": -2.57
    }
   }
@@ -177,11 +177,11 @@
  },
  "H18": {
   "id": "H18",
-  "units": 120,
+  "units": 124,
   "need_units": 60,
-  "days": 37,
+  "days": 38,
   "need_days": 20,
-  "pending": 2,
+  "pending": 0,
   "ready": true,
   "passed": false,
   "frozen": {
@@ -199,21 +199,21 @@
   },
   "context": {
    "current": {
-    "n": 120,
-    "days": 37,
-    "mean_pnl_c": 1.13,
-    "lcb_c": -5.76,
-    "ucb_c": 8.03
+    "n": 124,
+    "days": 38,
+    "mean_pnl_c": 1.22,
+    "lcb_c": -5.46,
+    "ucb_c": 7.89
    },
-   "hit": 0.458,
-   "mean_price": 43.0,
-   "settle_minus_proj": 0.34,
+   "hit": 0.46,
+   "mean_price": 43.1,
+   "settle_minus_proj": 0.35,
    "adjacent_15_45": {
-    "n": 30,
-    "days": 19,
-    "mean_pnl_c": -5.9,
-    "lcb_c": -21.45,
-    "ucb_c": 9.65
+    "n": 31,
+    "days": 20,
+    "mean_pnl_c": -6.71,
+    "lcb_c": -21.74,
+    "ucb_c": 8.32
    }
   }
  },
@@ -272,5 +272,5 @@
    "mean_price": 87.2
   }
  },
- "generated": "2026-12-05T16:32:56.373661Z"
+ "generated": "2026-12-06T10:18:20.621774Z"
 }
