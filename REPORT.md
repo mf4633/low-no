@@ -8,6 +8,8 @@ attribution codes:
   DATA_GAP       obs/guidance unverifiable at scan time -- should have been PASS
   UNGRADED       no CLI found yet
 
-- **CHI** DEAD_SCAVENGE @ 0.69 ceil 51 guide 52 -> CLI None :: **UNGRADED**  _lake cap ONLY on E/NE flow days; W/SW = clean. Boundary maxes common -> tenths decode._
+- **CHI** DEAD_SCAVENGE @ 0.84 ceil 51 guide 52 -> CLI None :: **UNGRADED**  _lake cap ONLY on E/NE flow days; W/SW = clean. Boundary maxes common -> tenths decode._
+- **NYC** QUALIFIED @ 0.69 ceil 53 guide 57 -> CLI None :: **UNGRADED**  _park bowl: Td throttle, -3.5F vs EWR clear days, -2 cloudy. EWR leads by 2-3h; LGA = marine sentinel._
+- **EWR** QUALIFIED @ 0.97 ceil 52 guide 57 -> CLI None :: **UNGRADED**
 
 no qualified flags today -- a complete and acceptable outcome
