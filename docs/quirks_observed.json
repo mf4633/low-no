@@ -1,15 +1,7 @@
 {
- "generated": "2026-12-06T10:16:01.787738Z",
+ "generated": "2026-12-06T14:03:49.794226Z",
  "note": "guide_err = guide - CLI per settled city-day; hot/cool bust = |err| >= 3F; boundary = bottom-rung settle within 1F of ceiling. Earned data, not calibration.",
  "profiles": {
-  "EWR": {
-   "n_days": 102,
-   "bias": -0.29,
-   "sd": 2.24,
-   "hot_bust_days": 10,
-   "cool_bust_days": 17,
-   "boundary_days": 16
-  },
   "SAN": {
    "n_days": 106,
    "bias": 0.17,
@@ -18,13 +10,13 @@
    "cool_bust_days": 12,
    "boundary_days": 18
   },
-  "SEA": {
-   "n_days": 120,
-   "bias": -0.16,
-   "sd": 2.57,
-   "hot_bust_days": 17,
-   "cool_bust_days": 14,
-   "boundary_days": 15
+  "DAL": {
+   "n_days": 106,
+   "bias": -0.68,
+   "sd": 2.28,
+   "hot_bust_days": 8,
+   "cool_bust_days": 19,
+   "boundary_days": 14
   },
   "LAS": {
    "n_days": 106,
@@ -34,37 +26,45 @@
    "cool_bust_days": 5,
    "boundary_days": 7
   },
-  "SFO": {
-   "n_days": 120,
-   "bias": 0.36,
-   "sd": 3.02,
-   "hot_bust_days": 25,
-   "cool_bust_days": 15,
-   "boundary_days": 21
+  "MIA": {
+   "n_days": 117,
+   "bias": -0.5,
+   "sd": 1.67,
+   "hot_bust_days": 7,
+   "cool_bust_days": 8,
+   "boundary_days": 6
   },
-  "NYC": {
-   "n_days": 120,
-   "bias": 0.66,
-   "sd": 2.24,
-   "hot_bust_days": 21,
-   "cool_bust_days": 6,
-   "boundary_days": 42
+  "AUS": {
+   "n_days": 121,
+   "bias": -0.43,
+   "sd": 1.94,
+   "hot_bust_days": 10,
+   "cool_bust_days": 17,
+   "boundary_days": 14
   },
-  "HOU": {
+  "DEN": {
+   "n_days": 121,
+   "bias": -0.23,
+   "sd": 2.11,
+   "hot_bust_days": 10,
+   "cool_bust_days": 14,
+   "boundary_days": 11
+  },
+  "TTN": {
+   "n_days": 102,
+   "bias": -0.22,
+   "sd": 2.23,
+   "hot_bust_days": 8,
+   "cool_bust_days": 11,
+   "boundary_days": 13
+  },
+  "DC": {
    "n_days": 106,
    "bias": -0.26,
-   "sd": 2.25,
-   "hot_bust_days": 8,
-   "cool_bust_days": 13,
-   "boundary_days": 12
-  },
-  "PHL": {
-   "n_days": 121,
-   "bias": -0.67,
    "sd": 2.33,
    "hot_bust_days": 10,
-   "cool_bust_days": 18,
-   "boundary_days": 14
+   "cool_bust_days": 16,
+   "boundary_days": 13
   },
   "MSY": {
    "n_days": 106,
@@ -72,6 +72,14 @@
    "sd": 1.74,
    "hot_bust_days": 7,
    "cool_bust_days": 6,
+   "boundary_days": 14
+  },
+  "PHL": {
+   "n_days": 121,
+   "bias": -0.67,
+   "sd": 2.33,
+   "hot_bust_days": 10,
+   "cool_bust_days": 18,
    "boundary_days": 14
   },
   "OKC": {
@@ -82,6 +90,14 @@
    "cool_bust_days": 25,
    "boundary_days": 11
   },
+  "BOS": {
+   "n_days": 106,
+   "bias": -1.15,
+   "sd": 3.2,
+   "hot_bust_days": 12,
+   "cool_bust_days": 33,
+   "boundary_days": 15
+  },
   "ATL": {
    "n_days": 106,
    "bias": 0.08,
@@ -89,14 +105,6 @@
    "hot_bust_days": 10,
    "cool_bust_days": 11,
    "boundary_days": 18
-  },
-  "DC": {
-   "n_days": 106,
-   "bias": -0.26,
-   "sd": 2.33,
-   "hot_bust_days": 10,
-   "cool_bust_days": 16,
-   "boundary_days": 13
   },
   "CHI": {
    "n_days": 121,
@@ -106,37 +114,13 @@
    "cool_bust_days": 20,
    "boundary_days": 16
   },
-  "PHX": {
-   "n_days": 121,
-   "bias": -0.18,
-   "sd": 2.06,
-   "hot_bust_days": 5,
-   "cool_bust_days": 10,
-   "boundary_days": 6
-  },
-  "MSP": {
-   "n_days": 106,
-   "bias": -0.8,
-   "sd": 2.26,
-   "hot_bust_days": 8,
-   "cool_bust_days": 23,
-   "boundary_days": 16
-  },
-  "AUS": {
-   "n_days": 121,
-   "bias": -0.43,
-   "sd": 1.94,
+  "EWR": {
+   "n_days": 102,
+   "bias": -0.29,
+   "sd": 2.24,
    "hot_bust_days": 10,
    "cool_bust_days": 17,
-   "boundary_days": 14
-  },
-  "SAT": {
-   "n_days": 106,
-   "bias": -0.08,
-   "sd": 2.14,
-   "hot_bust_days": 11,
-   "cool_bust_days": 11,
-   "boundary_days": 20
+   "boundary_days": 16
   },
   "LAX": {
    "n_days": 121,
@@ -146,45 +130,61 @@
    "cool_bust_days": 50,
    "boundary_days": 9
   },
-  "DEN": {
-   "n_days": 121,
-   "bias": -0.23,
-   "sd": 2.11,
-   "hot_bust_days": 10,
-   "cool_bust_days": 14,
-   "boundary_days": 11
+  "SFO": {
+   "n_days": 120,
+   "bias": 0.36,
+   "sd": 3.02,
+   "hot_bust_days": 25,
+   "cool_bust_days": 15,
+   "boundary_days": 21
   },
-  "DAL": {
+  "SAT": {
    "n_days": 106,
-   "bias": -0.68,
-   "sd": 2.28,
+   "bias": -0.08,
+   "sd": 2.14,
+   "hot_bust_days": 11,
+   "cool_bust_days": 11,
+   "boundary_days": 20
+  },
+  "HOU": {
+   "n_days": 106,
+   "bias": -0.26,
+   "sd": 2.25,
    "hot_bust_days": 8,
-   "cool_bust_days": 19,
-   "boundary_days": 14
+   "cool_bust_days": 13,
+   "boundary_days": 12
   },
-  "MIA": {
-   "n_days": 117,
-   "bias": -0.5,
-   "sd": 1.67,
-   "hot_bust_days": 7,
-   "cool_bust_days": 8,
-   "boundary_days": 6
-  },
-  "BOS": {
+  "MSP": {
    "n_days": 106,
-   "bias": -1.15,
-   "sd": 3.2,
-   "hot_bust_days": 12,
-   "cool_bust_days": 33,
+   "bias": -0.8,
+   "sd": 2.26,
+   "hot_bust_days": 8,
+   "cool_bust_days": 23,
+   "boundary_days": 16
+  },
+  "SEA": {
+   "n_days": 120,
+   "bias": -0.16,
+   "sd": 2.57,
+   "hot_bust_days": 17,
+   "cool_bust_days": 14,
    "boundary_days": 15
   },
-  "TTN": {
-   "n_days": 102,
-   "bias": -0.22,
-   "sd": 2.23,
-   "hot_bust_days": 8,
-   "cool_bust_days": 11,
-   "boundary_days": 13
+  "PHX": {
+   "n_days": 121,
+   "bias": -0.18,
+   "sd": 2.06,
+   "hot_bust_days": 5,
+   "cool_bust_days": 10,
+   "boundary_days": 6
+  },
+  "NYC": {
+   "n_days": 120,
+   "bias": 0.66,
+   "sd": 2.24,
+   "hot_bust_days": 21,
+   "cool_bust_days": 6,
+   "boundary_days": 42
   }
  }
 }

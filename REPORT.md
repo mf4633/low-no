@@ -8,5 +8,6 @@ attribution codes:
   DATA_GAP       obs/guidance unverifiable at scan time -- should have been PASS
   UNGRADED       no CLI found yet
 
+- **CHI** DEAD_SCAVENGE @ 0.69 ceil 51 guide 52 -> CLI None :: **UNGRADED**  _lake cap ONLY on E/NE flow days; W/SW = clean. Boundary maxes common -> tenths decode._
 
 no qualified flags today -- a complete and acceptable outcome
