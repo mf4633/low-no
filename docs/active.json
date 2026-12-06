@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T15:09:49.640863Z",
+ "at": "2026-12-06T16:07:14.122064Z",
  "tracked": [
   {
    "city": "CHI",
@@ -12,20 +12,184 @@
    "gap_to_clear": -0.8,
    "already_cleared": true,
    "guide": 52,
-   "pop": 100,
-   "no_ask": 0.63,
-   "local_hour": 9,
+   "pop": 97,
+   "no_ask": 0.84,
+   "local_hour": 10,
    "obs_trace": [
     {
-     "ts": "2026-12-06T14:53:00Z",
+     "ts": "2026-12-06T15:53:00Z",
      "f": null
     },
     {
-     "ts": "2026-12-06T14:48:00Z",
+     "ts": "2026-12-06T15:50:00+00:00",
      "f": null
     },
     {
-     "ts": "2026-12-06T13:53:00+00:00",
+     "ts": "2026-12-06T15:45:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T15:40:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T15:39:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T15:35:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T15:30:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T15:25:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T14:53:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T14:48:00+00:00",
+     "f": null
+    }
+   ],
+   "remaining_climb": {
+    "q10": 1.1,
+    "q50": 6.0,
+    "q90": 12.0
+   },
+   "projected_max": {
+    "q10": 52.9,
+    "q50": 57.8,
+    "q90": 63.8
+   },
+   "p_exceed_empirical": 1.0,
+   "emp_n": null,
+   "convergence_hour": 14,
+   "past_convergence": false,
+   "note": "still unresolved -- climb window open"
+  },
+  {
+   "city": "NYC",
+   "station": "KNYC",
+   "ticker": "KXHIGHNY-26DEC06-T54",
+   "verdict": "QUALIFIED",
+   "qualified": true,
+   "ceiling": 53,
+   "run_max": 48.02,
+   "gap_to_clear": 5.0,
+   "already_cleared": false,
+   "guide": 57,
+   "pop": 6,
+   "no_ask": 0.69,
+   "local_hour": 11,
+   "obs_trace": [
+    {
+     "ts": "2026-12-06T15:51:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T14:51:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T14:08:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T13:51:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T13:20:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T12:51:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T12:49:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T11:51:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T10:51:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T09:51:00+00:00",
+     "f": null
+    }
+   ],
+   "remaining_climb": {
+    "q10": 1.0,
+    "q50": 5.0,
+    "q90": 8.9
+   },
+   "projected_max": {
+    "q10": 49.0,
+    "q50": 53.0,
+    "q90": 56.9
+   },
+   "p_exceed_empirical": 0.526,
+   "emp_n": 190,
+   "convergence_hour": 15,
+   "past_convergence": false,
+   "note": "still unresolved -- climb window open"
+  },
+  {
+   "city": "EWR",
+   "station": "KEWR",
+   "ticker": "KXHIGHTEWR-26DEC06-T53",
+   "verdict": "QUALIFIED",
+   "qualified": true,
+   "ceiling": 52,
+   "run_max": 48.92,
+   "gap_to_clear": 3.1,
+   "already_cleared": false,
+   "guide": 57,
+   "pop": 10,
+   "no_ask": 0.97,
+   "local_hour": 11,
+   "obs_trace": [
+    {
+     "ts": "2026-12-06T15:51:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T15:50:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T15:45:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T15:40:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T15:35:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T14:51:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T13:55:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T13:51:00+00:00",
      "f": null
     },
     {
@@ -35,40 +199,20 @@
     {
      "ts": "2026-12-06T13:00:00+00:00",
      "f": null
-    },
-    {
-     "ts": "2026-12-06T12:55:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-06T12:53:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-06T12:15:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-06T12:10:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-06T12:05:00+00:00",
-     "f": null
     }
    ],
    "remaining_climb": {
-    "q10": 2.2,
-    "q50": 8.2,
-    "q90": 14.8
+    "q10": 1.2,
+    "q50": 4.6,
+    "q90": 9.4
    },
    "projected_max": {
-    "q10": 54.0,
-    "q50": 60.0,
-    "q90": 66.6
+    "q10": 50.1,
+    "q50": 53.5,
+    "q90": 58.3
    },
-   "p_exceed_empirical": 1.0,
-   "emp_n": null,
+   "p_exceed_empirical": 0.744,
+   "emp_n": 166,
    "convergence_hour": 14,
    "past_convergence": false,
    "note": "still unresolved -- climb window open"
