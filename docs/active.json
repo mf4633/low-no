@@ -1,5 +1,78 @@
 {
- "at": "2026-12-05T23:13:12.806065Z",
- "tracked": [],
+ "at": "2026-12-06T13:14:32.457206Z",
+ "tracked": [
+  {
+   "city": "CHI",
+   "station": "KMDW",
+   "ticker": "KXHIGHCHI-26DEC06-T52",
+   "verdict": "DEAD_SCAVENGE",
+   "qualified": true,
+   "ceiling": 51,
+   "run_max": 51.8,
+   "gap_to_clear": -0.8,
+   "already_cleared": true,
+   "guide": 52,
+   "pop": 100,
+   "no_ask": 0.69,
+   "local_hour": 7,
+   "obs_trace": [
+    {
+     "ts": "2026-12-06T12:55:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T12:53:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T12:15:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T12:10:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T12:05:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T12:00:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T11:53:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T10:53:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T10:50:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-06T10:42:00+00:00",
+     "f": null
+    }
+   ],
+   "remaining_climb": {
+    "q10": 2.0,
+    "q50": 10.6,
+    "q90": 16.6
+   },
+   "projected_max": {
+    "q10": 53.8,
+    "q50": 62.4,
+    "q90": 68.4
+   },
+   "p_exceed_empirical": 1.0,
+   "emp_n": null,
+   "convergence_hour": 14,
+   "past_convergence": false,
+   "note": "still unresolved -- climb window open"
+  }
+ ],
  "note": "Projection is the EMPIRICAL remaining-climb range at this station and local hour, added to the running max. q10/q50/q90, not a point forecast. NO pays only if the max EXCEEDS the ceiling."
 }
