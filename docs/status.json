@@ -1,6 +1,6 @@
 {
  "schema": "lowno.status/1",
- "generated": "2026-12-06T16:30:34.081066Z",
+ "generated": "2026-12-07T11:29:33.342056Z",
  "repo": "mf4633/low-no",
  "constitution": {
   "paper_only": true,
@@ -11,11 +11,11 @@
   "interlock_line_printed": true
  },
  "data": {
-  "logged_days": 121,
+  "logged_days": 122,
   "first_day": "2026-08-07",
-  "last_day": "2026-12-05",
-  "rung_observations": 182342,
-  "independent_units": 2723,
+  "last_day": "2026-12-06",
+  "rung_observations": 183722,
+  "independent_units": 2739,
   "stations_us": 23,
   "stations_world_listed": 20,
   "stations_world_live": 0,
@@ -142,13 +142,13 @@
    "2026-12-03": 11,
    "2026-12-04": 9,
    "2026-12-05": 9,
-   "2026-12-06": 4
+   "2026-12-06": 9
   }
  },
  "integrity": {
   "cli_window_days": 7,
-  "settlements_cached": 2662,
-  "settlements_verified": 2482,
+  "settlements_cached": 2685,
+  "settlements_verified": 2505,
   "settlements_unconfirmable": 180,
   "note": "unconfirmable = older than the CLI window; cannot be re-derived"
  },
@@ -171,17 +171,17 @@
    "name": "market prices off the stale print",
    "status": "open",
    "bar": {
-    "have": 444,
+    "have": 460,
     "need": 200,
     "unit": "print transitions",
     "ready": true,
     "also": {
-     "have": 58,
+     "have": 60,
      "need": 20,
      "unit": "distinct days"
     }
    },
-   "note": "58/20 distinct days; poll data starts 2026-08-31, NYC/DEN only"
+   "note": "60/20 distinct days; poll data starts 2026-08-31, NYC/DEN only"
   },
   {
    "id": "H7",
@@ -217,12 +217,12 @@
    "name": "morning off-curve bucket underpriced",
    "status": "open",
    "bar": {
-    "have": 353,
+    "have": 357,
     "need": 60,
     "unit": "graded city-day units",
     "ready": true,
     "also": {
-     "have": 54,
+     "have": 55,
      "need": 20,
      "unit": "distinct days"
     }
@@ -268,12 +268,12 @@
    "name": "growing warm overshoot bucket underpriced",
    "status": "open",
    "bar": {
-    "have": 124,
+    "have": 125,
     "need": 60,
     "unit": "graded city-day units",
     "ready": true,
     "also": {
-     "have": 38,
+     "have": 39,
      "need": 20,
      "unit": "distinct days"
     }
