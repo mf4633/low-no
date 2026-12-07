@@ -1,25 +1,5 @@
 {
- "at": "2026-12-07T17:10:19.321135Z",
- "traps": [
-  {
-   "city": "AUS",
-   "ceiling": 57,
-   "price": 89,
-   "p_model": 0.9301,
-   "p_market": 0.89,
-   "edge_pts": 4.0,
-   "size_lcb": 0.1159,
-   "signals": [
-    {
-     "code": "BOUNDARY",
-     "why": "G=3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
-    },
-    {
-     "code": "GRAVEYARD",
-     "why": "89c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
-    }
-   ]
-  }
- ],
+ "at": "2026-12-07T18:08:19.208856Z",
+ "traps": [],
  "note": "Rungs with POSITIVE model edge that carry at least one measured trap signal. The board sorts by edge; the largest edges are systematically the worst bets, because a big model-market gap at a station the model barely knows is a statement about the model."
 }
