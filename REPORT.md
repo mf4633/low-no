@@ -8,5 +8,7 @@ attribution codes:
   DATA_GAP       obs/guidance unverifiable at scan time -- should have been PASS
   UNGRADED       no CLI found yet
 
+- **AUS** QUALIFIED @ 0.27 ceil 55 guide 60 -> CLI None :: **UNGRADED**
+- **HOU** QUALIFIED @ 0.97 ceil 57 guide 61 -> CLI None :: **UNGRADED**
 
 no qualified flags today -- a complete and acceptable outcome

@@ -49803,10 +49803,523 @@
   },
   {
    "date": "2026-12-08",
-   "flags": []
+   "flags": [
+    {
+     "date": "2026-12-08",
+     "city": "AUS",
+     "station": "KAUS",
+     "verdict": "QUALIFIED",
+     "detail": {
+      "ticker": "KXHIGHAUS-26DEC08-T56",
+      "ceiling": 55,
+      "no_ask": 0.27,
+      "quote_src": "native",
+      "yes_bid": 73,
+      "run_max": 50.0,
+      "guide": 60,
+      "pop": 20,
+      "G": 5,
+      "net_cents": 71.0,
+      "size": {
+       "cap": 0.05,
+       "max_position_frac": 0.05,
+       "kelly_source": "prob.evaluate_ladder (model p); gate does not estimate p",
+       "note": "PAPER ONLY. Cap is unconditional and binds on every flag while no band's Wilson LCB clears its fee breakeven."
+      },
+      "upstream": {
+       "city": "AUS",
+       "status": "calm_or_unknown",
+       "note": "no defined flow; upstream signal is meaningless"
+      },
+      "stall": null,
+      "sky": {
+       "cover": "BKN",
+       "base_ft": 10000,
+       "layers": [
+        {
+         "amount": "FEW",
+         "base_ft": 8000
+        },
+        {
+         "amount": "BKN",
+         "base_ft": 10000
+        },
+        {
+         "amount": "BKN",
+         "base_ft": 12000
+        }
+       ],
+       "note": "obscuring cover only matters at BKN/OVC; FEW/SCT trims little insolation. High BKN (>20000ft) is cirrus -- a modest trim, not a cap."
+      },
+      "obs_feed": {
+       "nws_latest": "2026-12-08T17:10:00+00:00",
+       "awc_latest": "2026-12-08T17:53:00Z",
+       "used": "2026-12-08T17:53:00Z",
+       "used_src": "awc"
+      },
+      "run_max_detail": {
+       "run_max": 50.0,
+       "source": "metar",
+       "n_metar": 10,
+       "n_obs": 42
+      },
+      "forecasts": {
+       "nws_grid": 60.0,
+       "om_best": 51.8,
+       "om_ecmwf": 52.3,
+       "om_gfs": 51.8,
+       "om_icon": 53.1,
+       "om_metno": 52.5
+      },
+      "airmass": {
+       "t850_max_f": 49.6,
+       "z500_max_m": 5815,
+       "soil_m3m3": 0.252,
+       "curve": {
+        "0": 41.4,
+        "1": 40.5,
+        "2": 39.6,
+        "3": 38.8,
+        "4": 38.7,
+        "5": 36.8,
+        "6": 36.4,
+        "7": 36.0,
+        "8": 39.7,
+        "9": 44.3,
+        "10": 47.6,
+        "11": 48.5,
+        "12": 48.3,
+        "13": 48.5,
+        "14": 51.0,
+        "15": 51.7,
+        "16": 51.7,
+        "17": 51.2,
+        "18": 50.6,
+        "19": 50.3,
+        "20": 50.2,
+        "21": 50.2,
+        "22": 49.9,
+        "23": 49.9
+       },
+       "curve_max_f": 51.7
+      },
+      "temp_now": 50.0,
+      "curve_pred_now": 48.3,
+      "curve_dev": 1.7,
+      "depth": {
+       "src": "from_yes_bids",
+       "best_no_ask": 27,
+       "depth_at_best": 3,
+       "depth_le_max": 4333,
+       "notional_le_max": 3155.94,
+       "levels": [
+        [
+         27,
+         3
+        ],
+        [
+         28,
+         10
+        ],
+        [
+         29,
+         19
+        ],
+        [
+         30,
+         13
+        ],
+        [
+         31,
+         10
+        ],
+        [
+         32,
+         85
+        ],
+        [
+         34,
+         50
+        ],
+        [
+         35,
+         20
+        ]
+       ],
+       "yes_best_ask": 77,
+       "yes_ctr_le_10c": 0,
+       "yes_usd_le_10c": 0.0
+      },
+      "evidence": {
+       "obs_tail": [
+        {
+         "ts": "2026-12-08T17:53:00Z",
+         "tC": 10.0
+        },
+        {
+         "ts": "2026-12-08T17:10:00+00:00",
+         "tC": 9
+        },
+        {
+         "ts": "2026-12-08T17:05:00+00:00",
+         "tC": 9
+        },
+        {
+         "ts": "2026-12-08T17:00:00+00:00",
+         "tC": 9
+        },
+        {
+         "ts": "2026-12-08T16:55:00+00:00",
+         "tC": 9
+        },
+        {
+         "ts": "2026-12-08T16:53:00Z",
+         "tC": 8.9
+        },
+        {
+         "ts": "2026-12-08T16:15:00+00:00",
+         "tC": 8
+        },
+        {
+         "ts": "2026-12-08T16:10:00+00:00",
+         "tC": 8
+        },
+        {
+         "ts": "2026-12-08T16:05:00+00:00",
+         "tC": 8
+        },
+        {
+         "ts": "2026-12-08T15:53:00Z",
+         "tC": 8.3
+        }
+       ],
+       "ladder": [
+        {
+         "ticker": "KXHIGHAUS-26DEC08-T63",
+         "cap": null,
+         "floor": 64,
+         "no_ask": 100,
+         "yes_bid": null
+        },
+        {
+         "ticker": "KXHIGHAUS-26DEC08-T56",
+         "cap": 55,
+         "floor": null,
+         "no_ask": 27,
+         "yes_bid": 73
+        },
+        {
+         "ticker": "KXHIGHAUS-26DEC08-B62.5",
+         "cap": 63,
+         "floor": 62,
+         "no_ask": 100,
+         "yes_bid": null
+        },
+        {
+         "ticker": "KXHIGHAUS-26DEC08-B60.5",
+         "cap": 61,
+         "floor": 60,
+         "no_ask": 100,
+         "yes_bid": null
+        },
+        {
+         "ticker": "KXHIGHAUS-26DEC08-B58.5",
+         "cap": 59,
+         "floor": 58,
+         "no_ask": 99,
+         "yes_bid": 1
+        },
+        {
+         "ticker": "KXHIGHAUS-26DEC08-B56.5",
+         "cap": 57,
+         "floor": 56,
+         "no_ask": 83,
+         "yes_bid": 17
+        }
+       ],
+       "wx": "Mostly Cloudy"
+      },
+      "model": {
+       "p_exceed_cap": 0.7136,
+       "p_source": "blend(w_emp=0.96)",
+       "p_empirical": 0.7028,
+       "emp_n": 210,
+       "sigma": 1.72,
+       "size_frac": 0.05
+      }
+     },
+     "advisor": {
+      "verdict": "OVERRIDE_TO_PASS",
+      "confidence": 0.82,
+      "p_exceed": 0.38,
+      "reasoning": "December Austin post-frontal cold: current 50\u00b0F (10\u00b0C) at 17:53Z with run_max 50\u00b0F. NWS grid=60\u00b0F but all model ensemble members cluster 51.8\u201353.1\u00b0F. Curve_max peaks at 51.7\u00b0F. The day is past its heating window (11\u201316 CST = 17\u201322Z); current obs already match or exceed curve_pred. Multilayer BKN deck (8k\u201312k ft) suppresses late recovery. Must exceed 55\u00b0F \u2014 gap is 5\u00b0F from run_max with diminishing solar heating. Ladder confirms: B56.5 YES bid=17, implying only ~17% chance of clearing 56\u00b0F, let alone 55\u00b0F threshold. Market prices ~27% for NO win; physics supports lower. Cool suppressed day, not a heat exceedance.",
+      "watch": "17:53Z temp jumped to 50\u00b0F from 48.3\u00b0F \u2014 if next METAR prints 52\u00b0F+ with deck dissolving, reassess; otherwise no path to 56\u00b0F."
+     },
+     "settle": null,
+     "attribution": "UNGRADED"
+    },
+    {
+     "date": "2026-12-08",
+     "city": "HOU",
+     "station": "KHOU",
+     "verdict": "QUALIFIED",
+     "detail": {
+      "ticker": "KXHIGHTHOU-26DEC08-T58",
+      "ceiling": 57,
+      "no_ask": 0.97,
+      "quote_src": "native",
+      "yes_bid": 3,
+      "run_max": 55.94,
+      "guide": 61,
+      "pop": 16,
+      "G": 4,
+      "net_cents": 2.0,
+      "size": {
+       "cap": 0.05,
+       "max_position_frac": 0.05,
+       "kelly_source": "prob.evaluate_ladder (model p); gate does not estimate p",
+       "note": "PAPER ONLY. Cap is unconditional and binds on every flag while no band's Wilson LCB clears its fee breakeven."
+      },
+      "upstream": {
+       "city": "HOU",
+       "status": "ok",
+       "upwind_bearing": 110,
+       "target_temp_f": 55.4,
+       "target_dew_f": 44.6,
+       "wind_mps": 7.416,
+       "upstream": [
+        {
+         "station": "KGLS",
+         "ts": "2026-12-08T16:55:00+00:00",
+         "temp_f": 55.4,
+         "dew_f": 46.4,
+         "wind_dir": 40,
+         "wind_mps": 16.668,
+         "km": 57.5,
+         "bearing": 135.1,
+         "name": "Galveston, Scholes Field"
+        },
+        {
+         "station": "KBPT",
+         "ts": "2026-12-08T16:55:00+00:00",
+         "temp_f": 55.4,
+         "dew_f": 42.8,
+         "wind_dir": 70,
+         "wind_mps": 14.832,
+         "km": 126.1,
+         "bearing": 73.6,
+         "name": "Beaumont/Port Arthur Southeast Texas Regional Airport"
+        }
+       ],
+       "max_upstream_temp_f": 55.4,
+       "advection_potential_f": 0.0,
+       "dew_differential_f": 1.8,
+       "note": "advection_potential is headroom IF the air arrived unmodified. At light wind, transport over 100km takes many hours -- read this as a regional airmass ceiling, not a forecast. A POSITIVE dew_differential means the incoming air is MOISTER, which lowers the wet-bulb ceiling regardless of how warm it is."
+      },
+      "stall": null,
+      "sky": {
+       "cover": "CLR",
+       "base_ft": 12500,
+       "layers": [
+        {
+         "amount": "CLR",
+         "base_ft": 12500
+        }
+       ],
+       "note": "obscuring cover only matters at BKN/OVC; FEW/SCT trims little insolation. High BKN (>20000ft) is cirrus -- a modest trim, not a cap."
+      },
+      "obs_feed": {
+       "nws_latest": "2026-12-08T16:55:00+00:00",
+       "awc_latest": "2026-12-08T16:53:00Z",
+       "used": "2026-12-08T16:55:00+00:00",
+       "used_src": "nws"
+      },
+      "run_max_detail": {
+       "run_max": 55.94,
+       "source": "metar",
+       "n_metar": 10,
+       "n_obs": 39
+      },
+      "sst": {
+       "buoy": "42035",
+       "sst_f": 64.8,
+       "obs_utc": "2026-12-08T16:40"
+      },
+      "forecasts": {
+       "nws_grid": 61.0,
+       "om_best": 59.1,
+       "om_ecmwf": 56.8,
+       "om_gfs": 59.1,
+       "om_icon": 56.0,
+       "om_metno": 56.8
+      },
+      "airmass": {
+       "t850_max_f": 53.7,
+       "z500_max_m": 5838,
+       "soil_m3m3": 0.411,
+       "curve": {
+        "0": 51.3,
+        "1": 49.8,
+        "2": 48.7,
+        "3": 48.1,
+        "4": 48.0,
+        "5": 46.5,
+        "6": 47.3,
+        "7": 48.2,
+        "8": 48.3,
+        "9": 51.2,
+        "10": 52.8,
+        "11": 55.6,
+        "12": 57.8,
+        "13": 58.7,
+        "14": 59.0,
+        "15": 58.9,
+        "16": 58.7,
+        "17": 57.9,
+        "18": 55.2,
+        "19": 54.5,
+        "20": 53.8,
+        "21": 52.6,
+        "22": 51.8,
+        "23": 51.1
+       },
+       "curve_max_f": 59.0
+      },
+      "temp_now": 55.4,
+      "curve_pred_now": 55.6,
+      "curve_dev": -0.2,
+      "depth": {
+       "src": "from_yes_bids",
+       "best_no_ask": 97,
+       "depth_at_best": 5,
+       "depth_le_max": 12,
+       "notional_le_max": 11.71,
+       "levels": [
+        [
+         97,
+         5
+        ],
+        [
+         98,
+         7
+        ]
+       ],
+       "yes_best_ask": 4,
+       "yes_ctr_le_10c": 286,
+       "yes_usd_le_10c": 22.98
+      },
+      "evidence": {
+       "obs_tail": [
+        {
+         "ts": "2026-12-08T16:55:00+00:00",
+         "tC": 13
+        },
+        {
+         "ts": "2026-12-08T16:53:00Z",
+         "tC": 13.3
+        },
+        {
+         "ts": "2026-12-08T16:15:00+00:00",
+         "tC": 12
+        },
+        {
+         "ts": "2026-12-08T16:10:00+00:00",
+         "tC": 12
+        },
+        {
+         "ts": "2026-12-08T16:05:00+00:00",
+         "tC": 12
+        },
+        {
+         "ts": "2026-12-08T15:53:00Z",
+         "tC": 12.2
+        },
+        {
+         "ts": "2026-12-08T15:00:00+00:00",
+         "tC": 11
+        },
+        {
+         "ts": "2026-12-08T14:53:00+00:00",
+         "tC": null
+        },
+        {
+         "ts": "2026-12-08T14:00:00+00:00",
+         "tC": 9
+        },
+        {
+         "ts": "2026-12-08T13:53:00+00:00",
+         "tC": 9.4
+        }
+       ],
+       "ladder": [
+        {
+         "ticker": "KXHIGHTHOU-26DEC08-T65",
+         "cap": null,
+         "floor": 66,
+         "no_ask": 100,
+         "yes_bid": null
+        },
+        {
+         "ticker": "KXHIGHTHOU-26DEC08-T58",
+         "cap": 57,
+         "floor": null,
+         "no_ask": 97,
+         "yes_bid": 3
+        },
+        {
+         "ticker": "KXHIGHTHOU-26DEC08-B64.5",
+         "cap": 65,
+         "floor": 64,
+         "no_ask": 100,
+         "yes_bid": null
+        },
+        {
+         "ticker": "KXHIGHTHOU-26DEC08-B62.5",
+         "cap": 63,
+         "floor": 62,
+         "no_ask": 100,
+         "yes_bid": null
+        },
+        {
+         "ticker": "KXHIGHTHOU-26DEC08-B60.5",
+         "cap": 61,
+         "floor": 60,
+         "no_ask": 54,
+         "yes_bid": 46
+        },
+        {
+         "ticker": "KXHIGHTHOU-26DEC08-B58.5",
+         "cap": 59,
+         "floor": 58,
+         "no_ask": 58,
+         "yes_bid": 42
+        }
+       ],
+       "wx": "Clear"
+      },
+      "model": {
+       "p_exceed_cap": 0.9162,
+       "p_source": "blend(w_emp=0.97)",
+       "p_empirical": 0.9139,
+       "emp_n": 242,
+       "sigma": 1.82,
+       "size_frac": 0.0
+      }
+     },
+     "advisor": {
+      "verdict": "OVERRIDE_TO_PASS",
+      "confidence": 0.72,
+      "p_exceed": 0.62,
+      "reasoning": "Cap is 57F. Current temp 55.4F at 16:55Z with run_max 55.94F. Forecast spread is wide: NWS grid=61F (bullish), but ECMWF=56.8F, ICON=56.0F, metno=56.8F \u2014 ensemble median ~57-58F, barely clearing cap. Airmass curve peaks 59.0F at hour 14 (local early afternoon), but actual pace is tracking curve closely. Upstream advection potential=0.0F; incoming airmass is not warmer. December shortwave window is narrow; CLR sky helps but solar angle is low. B58.5 at 42/44 implies ~42% market probability of exceeding 58F, meaning sub-57 scenarios hold real weight. Model p=0.92 appears aggressive vs ensemble disagreement. Risk/reward at 97c ask is thin (3c gain) and model confidence isn't supported by forecast consensus. Too close to call safely; pass.",
+      "watch": "16:55Z\u219217:53Z METAR temp: if KHOU prints 14C+ and trend is still rising by 18Z local, NWS grid guidance gains credibility and risk shifts bullish"
+     },
+     "settle": null,
+     "attribution": "UNGRADED"
+    }
+   ]
   }
  ],
- "generated": "2026-12-08T15:55:10.923104Z",
+ "generated": "2026-12-08T19:32:48.316497Z",
  "advisor_version": 2,
  "advisor_v2_since": "2026-08-11",
  "cap_fix_since": "2026-08-24",
