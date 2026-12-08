@@ -1,13 +1,32 @@
 {
- "at": "2026-12-08T16:15:19.363611Z",
+ "at": "2026-12-08T17:15:36.442906Z",
  "traps": [
+  {
+   "city": "AUS",
+   "ceiling": 55,
+   "price": 27,
+   "p_model": 0.8386,
+   "p_market": 0.27,
+   "edge_pts": 56.9,
+   "size_lcb": 0.0,
+   "signals": [
+    {
+     "code": "DIVERGENCE",
+     "why": "model and market differ by 57 pts. In this ledger the market won 7 of 8 such disputes."
+    },
+    {
+     "code": "GRAVEYARD",
+     "why": "27c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+    }
+   ]
+  },
   {
    "city": "SAT",
    "ceiling": 57,
-   "price": 25,
-   "p_model": 0.7527,
-   "p_market": 0.25,
-   "edge_pts": 50.3,
+   "price": 37,
+   "p_model": 0.5815,
+   "p_market": 0.37,
+   "edge_pts": 21.1,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,34 +35,11 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 50 pts. In this ledger the market won 7 of 8 such disputes."
-    },
-    {
-     "code": "UNFIT_DIST",
-     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
+     "why": "model and market differ by 21 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "GRAVEYARD",
-     "why": "25c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
-    }
-   ]
-  },
-  {
-   "city": "AUS",
-   "ceiling": 55,
-   "price": 39,
-   "p_model": 0.848,
-   "p_market": 0.39,
-   "edge_pts": 45.8,
-   "size_lcb": 0.0,
-   "signals": [
-    {
-     "code": "DIVERGENCE",
-     "why": "model and market differ by 46 pts. In this ledger the market won 7 of 8 such disputes."
-    },
-    {
-     "code": "GRAVEYARD",
-     "why": "39c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "37c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   }
