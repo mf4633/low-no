@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T08:07:14.178423Z",
+ "at": "2026-12-08T09:08:24.681989Z",
  "traps": [
   {
    "city": "SAT",
@@ -27,38 +27,19 @@
   {
    "city": "AUS",
    "ceiling": 55,
-   "price": 50,
-   "p_model": 0.8602,
-   "p_market": 0.5,
-   "edge_pts": 36.0,
+   "price": 55,
+   "p_model": 0.7675,
+   "p_market": 0.55,
+   "edge_pts": 21.8,
    "size_lcb": 0.0,
    "signals": [
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 36 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 22 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "GRAVEYARD",
-     "why": "50c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
-    }
-   ]
-  },
-  {
-   "city": "HOU",
-   "ceiling": 57,
-   "price": 70,
-   "p_model": 0.8548,
-   "p_market": 0.7,
-   "edge_pts": 15.5,
-   "size_lcb": 0.0,
-   "signals": [
-    {
-     "code": "DIVERGENCE",
-     "why": "model and market differ by 15 pts. In this ledger the market won 7 of 8 such disputes."
-    },
-    {
-     "code": "GRAVEYARD",
-     "why": "70c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "55c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   }
