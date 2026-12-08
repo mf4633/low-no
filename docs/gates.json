@@ -3,21 +3,21 @@
   "id": "H4a",
   "ready": true,
   "passed": false,
-  "n": 9354,
-  "brier_base": 0.1249,
-  "brier_shape": 0.1252,
-  "improvement_pct": -0.24
+  "n": 9375,
+  "brier_base": 0.1251,
+  "brier_shape": 0.1254,
+  "improvement_pct": -0.23
  },
  "H4b": {
   "id": "H4b",
   "ready": true,
   "passed": false,
-  "events": 2126,
-  "days": 101,
+  "events": 2133,
+  "days": 102,
   "lag_corr": 0.006,
   "lag_ci": [
-   -0.036,
-   0.049
+   -0.037,
+   0.048
   ]
  },
  "H6": {
@@ -34,7 +34,7 @@
  },
  "H7": {
   "id": "H7",
-  "pooled_n": 8202,
+  "pooled_n": 8217,
   "hourly": {
    "n": 597,
    "brier_base": 0.1552,
@@ -42,9 +42,9 @@
    "improved": false
   },
   "control": {
-   "n": 7605,
-   "brier_base": 0.1205,
-   "brier_shape": 0.1199,
+   "n": 7620,
+   "brier_base": 0.1206,
+   "brier_shape": 0.1202,
    "improved": true
   },
   "ready": true,
@@ -55,9 +55,9 @@
   "ready": false,
   "passed": false,
   "counts": {
-   "stalled_on": 2373,
-   "stalled_off": 1465,
-   "climbing_on": 2337,
+   "stalled_on": 2374,
+   "stalled_off": 1471,
+   "climbing_on": 2338,
    "climbing_off": 146
   },
   "need_per_group": 150,
@@ -68,53 +68,53 @@
   "ready": true,
   "passed": false,
   "boundary": {
-   "n": 960,
-   "mean": 0.00067,
+   "n": 968,
+   "mean": 0.00061,
    "ci": [
-    -0.00255,
-    0.00389
+    -0.00258,
+    0.0038
    ]
   },
   "tail": {
-   "n": 1867,
-   "mean": 0.00028,
+   "n": 1878,
+   "mean": 0.00044,
    "ci": [
-    -0.00131,
-    0.00188
+    -0.00114,
+    0.00201
    ]
   }
  },
  "H16": {
   "id": "H16",
-  "units": 357,
+  "units": 367,
   "need_units": 60,
-  "days": 55,
+  "days": 56,
   "need_days": 20,
-  "pending": 10,
+  "pending": 0,
   "cities": {
-   "ATL": 14,
+   "ATL": 15,
    "AUS": 16,
    "BOS": 16,
    "CHI": 9,
    "DAL": 18,
-   "DC": 8,
+   "DC": 9,
    "DEN": 18,
-   "EWR": 14,
+   "EWR": 15,
    "HOU": 24,
    "LAS": 27,
    "LAX": 11,
    "MIA": 14,
-   "MSP": 14,
+   "MSP": 15,
    "MSY": 9,
-   "NYC": 15,
-   "OKC": 18,
-   "PHL": 11,
-   "PHX": 28,
+   "NYC": 16,
+   "OKC": 19,
+   "PHL": 12,
+   "PHX": 29,
    "SAN": 20,
    "SAT": 17,
    "SEA": 16,
-   "SFO": 11,
-   "TTN": 9
+   "SFO": 12,
+   "TTN": 10
   },
   "ready": true,
   "passed": false,
@@ -132,24 +132,24 @@
   },
   "context": {
    "current": {
-    "n": 357,
-    "mean_pnl_c": 1.06,
-    "lcb_c": -2.87,
-    "ucb_c": 5.0
+    "n": 367,
+    "mean_pnl_c": 0.89,
+    "lcb_c": -2.95,
+    "ucb_c": 4.73
    },
-   "hit": 0.311,
-   "mean_price": 28.5,
+   "hit": 0.305,
+   "mean_price": 28.1,
    "not_mode": {
-    "n": 250,
-    "mean_pnl_c": 0.91,
-    "lcb_c": -3.27,
-    "ucb_c": 5.08
+    "n": 259,
+    "mean_pnl_c": 0.58,
+    "lcb_c": -3.46,
+    "ucb_c": 4.63
    },
    "control_no_carry": {
-    "n": 355,
-    "mean_pnl_c": -6.49,
-    "lcb_c": -10.46,
-    "ucb_c": -2.53
+    "n": 364,
+    "mean_pnl_c": -6.45,
+    "lcb_c": -10.32,
+    "ucb_c": -2.58
    }
   }
  },
@@ -177,11 +177,11 @@
  },
  "H18": {
   "id": "H18",
-  "units": 125,
+  "units": 131,
   "need_units": 60,
-  "days": 39,
+  "days": 40,
   "need_days": 20,
-  "pending": 6,
+  "pending": 0,
   "ready": true,
   "passed": false,
   "frozen": {
@@ -199,14 +199,14 @@
   },
   "context": {
    "current": {
-    "n": 125,
-    "days": 39,
-    "mean_pnl_c": 1.59,
-    "lcb_c": -5.08,
-    "ucb_c": 8.27
+    "n": 131,
+    "days": 40,
+    "mean_pnl_c": 1.35,
+    "lcb_c": -5.02,
+    "ucb_c": 7.73
    },
-   "hit": 0.464,
-   "mean_price": 43.1,
+   "hit": 0.458,
+   "mean_price": 42.8,
    "settle_minus_proj": 0.34,
    "adjacent_15_45": {
     "n": 31,
@@ -272,5 +272,5 @@
    "mean_price": 87.0
   }
  },
- "generated": "2026-12-07T20:54:34.666987Z"
+ "generated": "2026-12-08T13:14:36.776428Z"
 }
