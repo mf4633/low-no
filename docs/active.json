@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T17:15:39.436558Z",
+ "at": "2026-12-08T18:15:25.451010Z",
  "tracked": [
   {
    "city": "AUS",
@@ -8,14 +8,30 @@
    "verdict": "QUALIFIED",
    "qualified": true,
    "ceiling": 55,
-   "run_max": 48.2,
-   "gap_to_clear": 6.8,
+   "run_max": 50.0,
+   "gap_to_clear": 5.0,
    "already_cleared": false,
    "guide": 60,
    "pop": 20,
    "no_ask": 0.27,
-   "local_hour": 11,
+   "local_hour": 12,
    "obs_trace": [
+    {
+     "ts": "2026-12-08T17:53:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-12-08T17:10:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-08T17:05:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-08T17:00:00+00:00",
+     "f": null
+    },
     {
      "ts": "2026-12-08T16:55:00+00:00",
      "f": null
@@ -39,109 +55,21 @@
     {
      "ts": "2026-12-08T15:53:00Z",
      "f": null
-    },
-    {
-     "ts": "2026-12-08T15:00:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-08T14:53:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-08T14:00:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-08T13:53:00+00:00",
-     "f": null
     }
    ],
    "remaining_climb": {
-    "q10": 4.4,
-    "q50": 9.6,
-    "q90": 12.6
+    "q10": 3.0,
+    "q50": 6.0,
+    "q90": 8.8
    },
    "projected_max": {
-    "q10": 52.6,
-    "q50": 57.8,
-    "q90": 60.8
+    "q10": 53.0,
+    "q50": 56.0,
+    "q90": 58.8
    },
-   "p_exceed_empirical": 0.8339,
-   "emp_n": 269,
+   "p_exceed_empirical": 0.7028,
+   "emp_n": 210,
    "convergence_hour": 15,
-   "past_convergence": false,
-   "note": "still unresolved -- climb window open"
-  },
-  {
-   "city": "HOU",
-   "station": "KHOU",
-   "ticker": "KXHIGHTHOU-26DEC08-T58",
-   "verdict": "QUALIFIED",
-   "qualified": true,
-   "ceiling": 57,
-   "run_max": 55.94,
-   "gap_to_clear": 1.1,
-   "already_cleared": false,
-   "guide": 61,
-   "pop": 16,
-   "no_ask": 0.97,
-   "local_hour": 11,
-   "obs_trace": [
-    {
-     "ts": "2026-12-08T16:55:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-08T16:53:00Z",
-     "f": null
-    },
-    {
-     "ts": "2026-12-08T16:15:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-08T16:10:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-08T16:05:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-08T15:53:00Z",
-     "f": null
-    },
-    {
-     "ts": "2026-12-08T15:00:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-08T14:53:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-08T14:00:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-08T13:53:00+00:00",
-     "f": null
-    }
-   ],
-   "remaining_climb": {
-    "q10": 1.6,
-    "q50": 5.2,
-    "q90": 8.6
-   },
-   "projected_max": {
-    "q10": 57.5,
-    "q50": 61.1,
-    "q90": 64.5
-   },
-   "p_exceed_empirical": 0.9139,
-   "emp_n": 242,
-   "convergence_hour": 14,
    "past_convergence": false,
    "note": "still unresolved -- climb window open"
   }
