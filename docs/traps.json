@@ -1,13 +1,13 @@
 {
- "at": "2026-12-08T15:15:19.157854Z",
+ "at": "2026-12-08T16:15:19.363611Z",
  "traps": [
   {
    "city": "SAT",
    "ceiling": 57,
-   "price": 32,
-   "p_model": 0.8238,
-   "p_market": 0.32,
-   "edge_pts": 50.4,
+   "price": 25,
+   "p_model": 0.7527,
+   "p_market": 0.25,
+   "edge_pts": 50.3,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -19,46 +19,31 @@
      "why": "model and market differ by 50 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
+     "code": "UNFIT_DIST",
+     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
+    },
+    {
      "code": "GRAVEYARD",
-     "why": "32c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "25c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   },
   {
    "city": "AUS",
    "ceiling": 55,
-   "price": 44,
-   "p_model": 0.8755,
-   "p_market": 0.44,
-   "edge_pts": 43.5,
+   "price": 39,
+   "p_model": 0.848,
+   "p_market": 0.39,
+   "edge_pts": 45.8,
    "size_lcb": 0.0,
    "signals": [
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 44 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 46 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "GRAVEYARD",
-     "why": "44c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
-    }
-   ]
-  },
-  {
-   "city": "HOU",
-   "ceiling": 57,
-   "price": 69,
-   "p_model": 0.8692,
-   "p_market": 0.69,
-   "edge_pts": 17.9,
-   "size_lcb": 0.0,
-   "signals": [
-    {
-     "code": "DIVERGENCE",
-     "why": "model and market differ by 18 pts. In this ledger the market won 7 of 8 such disputes."
-    },
-    {
-     "code": "GRAVEYARD",
-     "why": "69c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "39c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   }
