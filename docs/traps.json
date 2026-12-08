@@ -1,5 +1,25 @@
 {
- "at": "2026-12-07T18:08:19.208856Z",
- "traps": [],
+ "at": "2026-12-08T02:58:58.293079Z",
+ "traps": [
+  {
+   "city": "AUS",
+   "ceiling": 57,
+   "price": 1,
+   "p_model": 1.0,
+   "p_market": 0.01,
+   "edge_pts": 99.0,
+   "size_lcb": 0.0,
+   "signals": [
+    {
+     "code": "BOUNDARY",
+     "why": "G=3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+    },
+    {
+     "code": "DIVERGENCE",
+     "why": "model and market differ by 99 pts. In this ledger the market won 7 of 8 such disputes."
+    }
+   ]
+  }
+ ],
  "note": "Rungs with POSITIVE model edge that carry at least one measured trap signal. The board sorts by edge; the largest edges are systematically the worst bets, because a big model-market gap at a station the model barely knows is a statement about the model."
 }
