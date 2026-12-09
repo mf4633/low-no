@@ -50055,8 +50055,8 @@
       "reasoning": "December Austin post-frontal cold: current 50\u00b0F (10\u00b0C) at 17:53Z with run_max 50\u00b0F. NWS grid=60\u00b0F but all model ensemble members cluster 51.8\u201353.1\u00b0F. Curve_max peaks at 51.7\u00b0F. The day is past its heating window (11\u201316 CST = 17\u201322Z); current obs already match or exceed curve_pred. Multilayer BKN deck (8k\u201312k ft) suppresses late recovery. Must exceed 55\u00b0F \u2014 gap is 5\u00b0F from run_max with diminishing solar heating. Ladder confirms: B56.5 YES bid=17, implying only ~17% chance of clearing 56\u00b0F, let alone 55\u00b0F threshold. Market prices ~27% for NO win; physics supports lower. Cool suppressed day, not a heat exceedance.",
       "watch": "17:53Z temp jumped to 50\u00b0F from 48.3\u00b0F \u2014 if next METAR prints 52\u00b0F+ with deck dissolving, reassess; otherwise no path to 56\u00b0F."
      },
-     "settle": null,
-     "attribution": "UNGRADED"
+     "settle": 54,
+     "attribution": "FORECAST_BUST"
     },
     {
      "date": "2026-12-08",
@@ -50313,13 +50313,17 @@
       "reasoning": "Cap is 57F. Current temp 55.4F at 16:55Z with run_max 55.94F. Forecast spread is wide: NWS grid=61F (bullish), but ECMWF=56.8F, ICON=56.0F, metno=56.8F \u2014 ensemble median ~57-58F, barely clearing cap. Airmass curve peaks 59.0F at hour 14 (local early afternoon), but actual pace is tracking curve closely. Upstream advection potential=0.0F; incoming airmass is not warmer. December shortwave window is narrow; CLR sky helps but solar angle is low. B58.5 at 42/44 implies ~42% market probability of exceeding 58F, meaning sub-57 scenarios hold real weight. Model p=0.92 appears aggressive vs ensemble disagreement. Risk/reward at 97c ask is thin (3c gain) and model confidence isn't supported by forecast consensus. Too close to call safely; pass.",
       "watch": "16:55Z\u219217:53Z METAR temp: if KHOU prints 14C+ and trend is still rising by 18Z local, NWS grid guidance gains credibility and risk shifts bullish"
      },
-     "settle": null,
-     "attribution": "UNGRADED"
+     "settle": 59,
+     "attribution": "WIN"
     }
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "flags": []
   }
  ],
- "generated": "2026-12-08T19:32:48.316497Z",
+ "generated": "2026-12-09T14:41:10.042649Z",
  "advisor_version": 2,
  "advisor_v2_since": "2026-08-11",
  "cap_fix_since": "2026-08-24",
