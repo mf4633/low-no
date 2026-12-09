@@ -8,7 +8,5 @@ attribution codes:
   DATA_GAP       obs/guidance unverifiable at scan time -- should have been PASS
   UNGRADED       no CLI found yet
 
-- **AUS** QUALIFIED @ 0.27 ceil 55 guide 60 -> CLI 54 :: **FORECAST_BUST**
-- **HOU** QUALIFIED @ 0.97 ceil 57 guide 61 -> CLI 59 :: **WIN**
 
-**1/2 hit** (50%) vs 98.2% breakeven at 0.98
+no qualified flags today -- a complete and acceptable outcome
