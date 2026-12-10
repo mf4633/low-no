@@ -1,13 +1,13 @@
 {
- "at": "2026-12-10T07:08:10.055161Z",
+ "at": "2026-12-10T08:08:04.043233Z",
  "traps": [
   {
    "city": "SFO",
    "ceiling": 57,
-   "price": 57,
+   "price": 70,
    "p_model": 0.8235,
-   "p_market": 0.57,
-   "edge_pts": 25.4,
+   "p_market": 0.7,
+   "edge_pts": 12.3,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -15,16 +15,12 @@
      "why": "G=3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
     },
     {
-     "code": "DIVERGENCE",
-     "why": "model and market differ by 25 pts. In this ledger the market won 7 of 8 such disputes."
-    },
-    {
      "code": "UNFIT_DIST",
      "why": "marine-layer station: bimodal burn-off, a Gaussian cannot price it. Every loss in this ledger has been one of these."
     },
     {
      "code": "GRAVEYARD",
-     "why": "57c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "70c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   }
