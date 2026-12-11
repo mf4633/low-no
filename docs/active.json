@@ -1,5 +1,78 @@
 {
- "at": "2026-12-11T18:47:56.025687Z",
- "tracked": [],
+ "at": "2026-12-11T19:47:56.404576Z",
+ "tracked": [
+  {
+   "city": "SAT",
+   "station": "KSAT",
+   "ticker": "KXHIGHTSATX-26DEC11-T65",
+   "verdict": "DEAD_SCAVENGE",
+   "qualified": true,
+   "ceiling": 64,
+   "run_max": 64.4,
+   "gap_to_clear": -0.4,
+   "already_cleared": true,
+   "guide": 68,
+   "pop": 11,
+   "no_ask": 0.98,
+   "local_hour": 13,
+   "obs_trace": [
+    {
+     "ts": "2026-12-11T18:51:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-11T18:20:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-11T18:15:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-11T18:10:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-11T18:05:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-11T18:00:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-11T17:51:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-11T17:45:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-11T17:00:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-11T16:55:00+00:00",
+     "f": null
+    }
+   ],
+   "remaining_climb": {
+    "q10": 1.0,
+    "q50": 4.0,
+    "q90": 6.8
+   },
+   "projected_max": {
+    "q10": 65.4,
+    "q50": 68.4,
+    "q90": 71.2
+   },
+   "p_exceed_empirical": 1.0,
+   "emp_n": null,
+   "convergence_hour": 15,
+   "past_convergence": false,
+   "note": "still unresolved -- climb window open"
+  }
+ ],
  "note": "Projection is the EMPIRICAL remaining-climb range at this station and local hour, added to the running max. q10/q50/q90, not a point forecast. NO pays only if the max EXCEEDS the ceiling."
 }
