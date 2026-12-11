@@ -1,5 +1,21 @@
 {
- "at": "2026-12-11T10:38:31.466177Z",
- "traps": [],
+ "at": "2026-12-11T11:38:44.651562Z",
+ "traps": [
+  {
+   "city": "PHL",
+   "ceiling": 46,
+   "price": 99,
+   "p_model": 1.0,
+   "p_market": 0.99,
+   "edge_pts": 1.0,
+   "size_lcb": 0.0,
+   "signals": [
+    {
+     "code": "UNFIT_DIST",
+     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
+    }
+   ]
+  }
+ ],
  "note": "Rungs with POSITIVE model edge that carry at least one measured trap signal. The board sorts by edge; the largest edges are systematically the worst bets, because a big model-market gap at a station the model barely knows is a statement about the model."
 }
