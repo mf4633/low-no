@@ -8,5 +8,6 @@ attribution codes:
   DATA_GAP       obs/guidance unverifiable at scan time -- should have been PASS
   UNGRADED       no CLI found yet
 
+- **SAT** DEAD_SCAVENGE @ 0.98 ceil 64 guide 68 -> CLI None :: **UNGRADED**
 
 no qualified flags today -- a complete and acceptable outcome

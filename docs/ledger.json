@@ -50328,10 +50328,246 @@
   },
   {
    "date": "2026-12-11",
-   "flags": []
+   "flags": [
+    {
+     "date": "2026-12-11",
+     "city": "SAT",
+     "station": "KSAT",
+     "verdict": "DEAD_SCAVENGE",
+     "detail": {
+      "ticker": "KXHIGHTSATX-26DEC11-T65",
+      "ceiling": 64,
+      "no_ask": 0.98,
+      "quote_src": "native",
+      "yes_bid": 2,
+      "run_max": 64.4,
+      "guide": 68,
+      "pop": 11,
+      "upstream": {
+       "city": "SAT",
+       "status": "ok",
+       "upwind_bearing": 170,
+       "target_temp_f": 61.0,
+       "target_dew_f": 32.0,
+       "wind_mps": 11.16,
+       "upstream": [
+        {
+         "station": "KPEZ",
+         "ts": "2026-12-11T18:55:00+00:00",
+         "temp_f": 64.9,
+         "dew_f": null,
+         "wind_dir": 190,
+         "wind_mps": 9.36,
+         "km": 64.4,
+         "bearing": 184.2,
+         "name": "Pleasanton Municipal Airport"
+        },
+        {
+         "station": "K2R9",
+         "ts": "2026-12-11T19:15:00+00:00",
+         "temp_f": 68.0,
+         "dew_f": 42.8,
+         "wind_dir": 130,
+         "wind_mps": 18.504,
+         "km": 98.2,
+         "bearing": 143.2,
+         "name": "Kenedy Regional Airport"
+        }
+       ],
+       "max_upstream_temp_f": 68.0,
+       "advection_potential_f": 7.0,
+       "dew_differential_f": 10.8,
+       "note": "advection_potential is headroom IF the air arrived unmodified. At light wind, transport over 100km takes many hours -- read this as a regional airmass ceiling, not a forecast. A POSITIVE dew_differential means the incoming air is MOISTER, which lowers the wet-bulb ceiling regardless of how warm it is."
+      },
+      "stall": null,
+      "sky": {
+       "cover": null,
+       "base_ft": null,
+       "layers": []
+      },
+      "obs_feed": {
+       "nws_latest": "2026-12-11T18:51:00+00:00",
+       "awc_latest": "2026-12-11T18:51:00Z",
+       "used": "2026-12-11T18:51:00+00:00",
+       "used_src": "nws"
+      },
+      "run_max_detail": {
+       "run_max": 64.4,
+       "source": "fivemin",
+       "n_metar": 13,
+       "n_obs": 39
+      },
+      "forecasts": {
+       "nws_grid": 68.0,
+       "om_best": 69.2,
+       "om_ecmwf": 64.1,
+       "om_gfs": 69.2,
+       "om_icon": 66.0,
+       "om_metno": 63.7
+      },
+      "airmass": {
+       "t850_max_f": 50.2,
+       "z500_max_m": 5797,
+       "soil_m3m3": 0.25,
+       "curve": {
+        "0": 42.0,
+        "1": 39.1,
+        "2": 39.1,
+        "3": 37.8,
+        "4": 37.4,
+        "5": 37.3,
+        "6": 35.8,
+        "7": 34.3,
+        "8": 35.7,
+        "9": 46.2,
+        "10": 54.2,
+        "11": 60.4,
+        "12": 63.9,
+        "13": 66.7,
+        "14": 68.8,
+        "15": 69.2,
+        "16": 68.6,
+        "17": 66.2,
+        "18": 61.6,
+        "19": 59.8,
+        "20": 59.8,
+        "21": 59.6,
+        "22": 56.8,
+        "23": 54.7
+       },
+       "curve_max_f": 69.2
+      },
+      "temp_now": 61.0,
+      "curve_pred_now": 66.7,
+      "curve_dev": -5.7,
+      "depth": {
+       "src": "from_yes_bids",
+       "best_no_ask": 98,
+       "depth_at_best": 40,
+       "depth_le_max": 40,
+       "notional_le_max": 39.2,
+       "levels": [
+        [
+         98,
+         40
+        ]
+       ],
+       "yes_best_ask": 3,
+       "yes_ctr_le_10c": 11,
+       "yes_usd_le_10c": 0.79
+      },
+      "evidence": {
+       "obs_tail": [
+        {
+         "ts": "2026-12-11T18:51:00+00:00",
+         "tC": 16.1
+        },
+        {
+         "ts": "2026-12-11T18:20:00+00:00",
+         "tC": 17
+        },
+        {
+         "ts": "2026-12-11T18:15:00+00:00",
+         "tC": 17
+        },
+        {
+         "ts": "2026-12-11T18:10:00+00:00",
+         "tC": 17
+        },
+        {
+         "ts": "2026-12-11T18:05:00+00:00",
+         "tC": 18
+        },
+        {
+         "ts": "2026-12-11T18:00:00+00:00",
+         "tC": 18
+        },
+        {
+         "ts": "2026-12-11T17:51:00+00:00",
+         "tC": 17.2
+        },
+        {
+         "ts": "2026-12-11T17:45:00+00:00",
+         "tC": 17
+        },
+        {
+         "ts": "2026-12-11T17:00:00+00:00",
+         "tC": 17
+        },
+        {
+         "ts": "2026-12-11T16:55:00+00:00",
+         "tC": 16
+        }
+       ],
+       "ladder": [
+        {
+         "ticker": "KXHIGHTSATX-26DEC11-T72",
+         "cap": null,
+         "floor": 73,
+         "no_ask": 100,
+         "yes_bid": null
+        },
+        {
+         "ticker": "KXHIGHTSATX-26DEC11-T65",
+         "cap": 64,
+         "floor": null,
+         "no_ask": 98,
+         "yes_bid": 2
+        },
+        {
+         "ticker": "KXHIGHTSATX-26DEC11-B71.5",
+         "cap": 72,
+         "floor": 71,
+         "no_ask": 100,
+         "yes_bid": null
+        },
+        {
+         "ticker": "KXHIGHTSATX-26DEC11-B69.5",
+         "cap": 70,
+         "floor": 69,
+         "no_ask": 95,
+         "yes_bid": 5
+        },
+        {
+         "ticker": "KXHIGHTSATX-26DEC11-B67.5",
+         "cap": 68,
+         "floor": 67,
+         "no_ask": 50,
+         "yes_bid": 50
+        },
+        {
+         "ticker": "KXHIGHTSATX-26DEC11-B65.5",
+         "cap": 66,
+         "floor": 65,
+         "no_ask": 74,
+         "yes_bid": 26
+        }
+       ],
+       "wx": ""
+      },
+      "model": {
+       "p_exceed_cap": 1.0,
+       "p_source": "blend(w_emp=0.0)",
+       "p_empirical": 1.0,
+       "emp_n": null,
+       "sigma": 1.82,
+       "size_frac": 0.05
+      }
+     },
+     "advisor": {
+      "verdict": "OVERRIDE_TO_PASS",
+      "confidence": 0.82,
+      "p_exceed": 0.55,
+      "reasoning": "Cap is 64F. Run_max already 64.4F \u2014 the day's high may already be banked AT the cap, not above it. Current temp 61F (18:51Z) with S/SSE wind 6kt and BKN110 cloud deck cooling trend: 18C\u219217C\u219216.1C over last hour. Diurnal peak has passed post-14:00 CST. ECMWF/METNO bracket 63.7-64.1F, well below NWS/GFS 68-69F. The tape is cooling, not rallying. Win requires exceeding 64F; run_max 64.4 is tantalizingly close but the market needs 65\u00b0F+ settle. Ladder shows B65.5 yes at 26\u00a2, suggesting market sees meaningful probability of 65-66F range \u2014 but cooling trend argues against additional heat. Insufficient confidence to CONCUR on a hot-day position when temps are falling.",
+      "watch": "Next METAR temp: any reading \u226518C (64.4F) would confirm the max is already beaten; a reading holding <17C confirms cooling lock"
+     },
+     "settle": null,
+     "attribution": "UNGRADED"
+    }
+   ]
   }
  ],
- "generated": "2026-12-11T18:00:01.389904Z",
+ "generated": "2026-12-11T21:24:35.385638Z",
  "advisor_version": 2,
  "advisor_v2_since": "2026-08-11",
  "cap_fix_since": "2026-08-24",
