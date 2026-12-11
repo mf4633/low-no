@@ -1,50 +1,50 @@
-settlements: 2754 cached, 0 new, 0 repaired, 0 quarantined, 180 unconfirmable (older than the 7-day CLI window)
+settlements: 2777 cached, 23 new, 0 repaired, 0 quarantined, 180 unconfirmable (older than the 7-day CLI window)
 forecaster       n  days   bias   mae  rmse   <=2F
-om_gfs       28623   110  -0.72  1.62  2.14    70%
-om_best      24252   110  -0.75  1.63  2.15    70%
-nws_grid     29884   110  -0.24  1.68  2.33    78%
-om_icon      28441   110  -1.21  1.91  2.42    62%
-om_metno     28222   110  -1.56  2.25  2.78    51%
-nbm_guide    30016   110  -0.34  1.91  2.85    75%
-om_ecmwf     28542   110  -1.33  2.66  3.38    45%
+om_gfs       29007   111  -0.73  1.63  2.15    70%
+om_best      24544   111  -0.76  1.64  2.16    70%
+nws_grid     30274   111  -0.25  1.69  2.33    78%
+om_icon      28820   111  -1.21  1.91  2.42    62%
+om_metno     28600   111  -1.58  2.26  2.79    50%
+nbm_guide    30405   111  -0.35  1.91  2.84    75%
+om_ecmwf     28923   111  -1.34  2.67  3.38    45%
 mean            42     1  -0.49  1.45  1.64    71%   unranked (<5 days)
 median          42     1  -0.66  1.44  1.64    76%   unranked (<5 days)
 spend: 654 calls, est $9.3195 spent, $-4.32 left (~-303 calls)
-rung-obs 188966 -> 2774 independent units over 125 days
+rung-obs 191312 -> 2785 independent units over 126 days
   band   n   w    hit   need    LCB UCBfix     pnl   verdict
   1-10 220   8     4%   5.6%     2%     7%    -2.0      open
  11-20 150  20    13%  15.7%     9%    20%    -2.4      open
- 21-30 149  32    21%  26.1%    16%    30%    -4.5      open
- 31-40 159  40    25%  36.5%    19%    34%   -11.1   RETIRED
- 41-50 142  51    36%  46.7%    28%    46%   -10.5   RETIRED
- 51-60 141  67    48%  57.1%    39%    58%    -9.4      open
- 61-70 181 109    60%  67.0%    53%    69%    -6.7      open
- 71-80 199 133    67%  77.3%    60%    75%   -10.3   RETIRED
- 81-90 335 273    81%  87.6%    77%    86%    -6.1   RETIRED
- 91-95 448 402    90%  94.3%    87%    93%    -4.5   RETIRED
+ 21-30 151  32    21%  26.1%    15%    30%    -4.8      open
+ 31-40 160  40    25%  36.5%    19%    34%   -11.3   RETIRED
+ 41-50 144  51    35%  46.7%    28%    45%   -11.0   RETIRED
+ 51-60 143  67    47%  57.1%    39%    58%   -10.1      open
+ 61-70 182 109    60%  67.0%    53%    68%    -7.0      open
+ 71-80 200 133    66%  77.3%    60%    75%   -10.6   RETIRED
+ 81-90 336 273    81%  87.6%    77%    86%    -6.3   RETIRED
+ 91-95 449 402    90%  94.3%    86%    93%    -4.7   RETIRED
  96-98 650 619    95%  98.2%    93%    97%    -2.9   RETIRED
   RETIRED at 95% (6 of 11 bands): 31-40, 41-50, 71-80, 81-90, 91-95, 96-98
   Retirement applies to the band traded UNCONDITIONALLY. Conditional rules inside a retired band are NOT retired by it.
 
 YES bands (real_ask = units priced from a logged yes_ask; the rest are 100 - no_ask, spread-blind and optimistic)
   band   n   w    hit   need    LCB     pnl real_ask  proven
-  1-10 2441  35     1%   2.5%     1%    -1.1     2427   False
- 11-20 372  44    12%  14.7%     9%    -2.8      369   False
- 21-30 226  60    27%  25.5%    21%     1.0      225   False
- 31-40 192  66    34%  36.1%    28%    -1.7      190   False
- 41-50 152  68    45%  46.5%    37%    -1.8      150   False
- 51-60 148  85    57%  56.5%    49%     0.9      147   False
- 61-70 159  99    62%  66.8%    55%    -4.4      155   False
- 71-80 170 113    66%  77.2%    59%   -10.5      169   False
- 81-90 191 146    76%  86.1%    70%    -9.7      188   False
+  1-10 2462  35     1%   2.5%     1%    -1.1     2448   False
+ 11-20 373  45    12%  14.7%     9%    -2.6      370   False
+ 21-30 227  61    27%  25.5%    22%     1.3      226   False
+ 31-40 193  67    35%  36.1%    28%    -1.4      191   False
+ 41-50 154  70    45%  46.5%    38%    -1.1      152   False
+ 51-60 150  87    58%  56.5%    50%     1.4      149   False
+ 61-70 160 100    62%  66.8%    55%    -4.2      156   False
+ 71-80 172 115    67%  77.2%    60%   -10.1      171   False
+ 81-90 192 147    77%  86.1%    70%    -9.6      189   False
  91-95 156 131    84%  94.0%    77%   -10.0      153   False
  96-98 142 127    89%  98.0%    83%    -8.5      140   False
-yes_spread over 188676 real-ask obs: mean 3.15c, max 100c
+yes_spread over 191022 real-ask obs: mean 3.16c, max 100c
 
-station guide bias (guide - CLI): {'LAX': -2.07, 'BOS': -1.12, 'DAL': -0.85, 'MSP': -0.77, 'CHI': -0.72, 'PHL': -0.7, 'OKC': -0.66, 'NYC': 0.65, 'MIA': -0.52, 'AUS': -0.37, 'SFO': 0.36, 'EWR': -0.31, 'DC': -0.27, 'DEN': -0.26, 'TTN': -0.26, 'HOU': -0.22, 'PHX': -0.2, 'SAN': 0.16, 'SEA': -0.15, 'LAS': -0.13, 'ATL': 0.05, 'MSY': 0.05, 'SAT': -0.05}
+station guide bias (guide - CLI): {'LAX': -2.11, 'BOS': -1.11, 'DAL': -0.85, 'MSP': -0.77, 'CHI': -0.75, 'PHL': -0.69, 'OKC': -0.66, 'NYC': 0.65, 'MIA': -0.52, 'SFO': 0.41, 'AUS': -0.37, 'EWR': -0.3, 'DEN': -0.29, 'DC': -0.29, 'TTN': -0.26, 'HOU': -0.23, 'PHX': -0.21, 'SEA': -0.18, 'SAN': 0.17, 'LAS': -0.13, 'SAT': -0.08, 'ATL': 0.03, 'MSY': 0.01}
 
                   rule   n   w    hit   LCB  meanP&L
-             frozen_G4 461 368    80%   76%     -3.2
+             frozen_G4 462 368    80%   76%    -3.32
         exclude_marine 389 311    80%   76%    -2.31
      floor96_ex_marine 559 532    95%   93%    -2.97
      conv_window_96_98  32  28    88%   72%   -10.31
@@ -53,7 +53,7 @@ station guide bias (guide - CLI): {'LAX': -2.07, 'BOS': -1.12, 'DAL': -0.85, 'MS
   corrected_G4_floor90 353 333    94%   91%    -2.33
           floor96_only 650 619    95%   93%    -2.92
       floor96_twosided 559 540    97%   95%    -1.53
-    frozen_G4_twosided 434 342    79%   75%    -3.25
+    frozen_G4_twosided 435 342    79%   74%    -3.38
  PREREG_yes10_hotbias3   0   0     --    0%       --
    yes10_hotbias3_live   0   0     --    0%       --
 
@@ -63,17 +63,17 @@ PREREG_yes10_hotbias3: CLOSED -- REFUTED 2026-08-27, n=0 (no station clears +3F 
 
 PAPER PILOT $100 @ 2026-08-26 (p_hyp 6.8%, half-Kelly, cap 5%): $100.00 after 0 trades (0 wins, 0 skipped), status ACTIVE; quit lines $40 / $5000
   HYPOTHESIS REFUTED 2026-08-27: hot-bias premise was a CLI parser artifact. Measured rate 3.1% vs breakeven 2.6% (LCB 1.5%). No station clears the bias gate, so the pilot correctly trades nothing. NO SEED. See CANDIDATE.md.
-  status.json written (lowno.status/1): 125 days, 3 hypothesis bar(s) still short
+  status.json written (lowno.status/1): 126 days, 3 hypothesis bar(s) still short
 
 HYPOTHESIS PROGRESS (data bars, not results)
-  H6    market prices off the stale print [####################] 472/200 print transitions  +62/20 distinct days; poll data starts 2026-08-31, NYC/DEN only
-  H7    shape on temperature (stratified) [####################] 7635/50 scored (control)  +the hourly pair is the binding leg; a verdict needs both strata, pooled is context
+  H6    market prices off the stale print [####################] 479/200 print transitions  +63/20 distinct days; poll data starts 2026-08-31, NYC/DEN only
+  H7    shape on temperature (stratified) [####################] 7698/50 scored (control)  +the hourly pair is the binding leg; a verdict needs both strata, pooled is context
   H8    run_max/temp_now gap (H4a x H7) [###################.] 146/150 samples in 'climbing_off'  +fills to the thinnest of four groups; H8b (joint cell) is registered but not expected to report before the stop
-  H16   morning off-curve bucket underpriced [####################] 377/60 graded city-day units  +registered 2026-10-06, forward-only from 10-07; first 10-12 local cycle, |dev|>=2F interpolated, YES on the full-carry bucket at the real ask. Verdict read ONCE at the bar. Needs morning scans (DISPATCH_PAT)
+  H16   morning off-curve bucket underpriced [####################] 384/60 graded city-day units  +registered 2026-10-06, forward-only from 10-07; first 10-12 local cycle, |dev|>=2F interpolated, YES on the full-carry bucket at the real ask. Verdict read ONCE at the bar. Needs morning scans (DISPATCH_PAT)
   H15   LAX marine-layer regime not in the price [########............] 8/20 distinct LAX marine-stratum days with a book  +registered 2026-09-12, full text docs/H15.md; harness h15_lax.py + test_h15_lax.py written 2026-10-14 BEFORE any H15 score was computed (rules in the H15.md addendum). Scored at 19Z (12 PDT) on the bottom-rung poll book in logs/poll_lax/; verdict read ONCE to docs/frozen/h15_verdict.json. At ~25% marine rate the bar lands ~early Dec, close to the 12-31 stop
-  H17   LAX temp-anchored marine regime beats the price [##############......] 43/60 graded trades (model P - ask >= .15)  +registered 2026-10-14, CANDIDATE.md HYPOTHESIS 17; forward-only from 10-15, retro gate on 8/10-9/11 in docs/frozen/h17_retro.json. data bar not met
-  H18   growing warm overshoot bucket underpriced [####################] 141/60 graded city-day units  +registered 2026-10-20, CANDIDATE.md HYPOTHESIS 18; forward-only from 10-21; warm only, dev2>=1.5 and grew >=1.0 over 45-120 min, 9-13 local; verdict read ONCE to docs/frozen/h18_verdict.json. Needs morning scans
-  H19   late day overpays for one more degree [####################] 210/60 graded rung units  +registered 2026-10-24, CANDIDATE.md HYPOTHESIS 19; forward-only from 10-25; 16-19 local, YES on the leader at 71-90c + NO on the bucket 1-2F above at 11-30c, hold; graded after the day by h19-collect.yml; verdict read ONCE to docs/frozen/h19_verdict.json
+  H17   LAX temp-anchored marine regime beats the price [###############.....] 45/60 graded trades (model P - ask >= .15)  +registered 2026-10-14, CANDIDATE.md HYPOTHESIS 17; forward-only from 10-15, retro gate on 8/10-9/11 in docs/frozen/h17_retro.json. data bar not met
+  H18   growing warm overshoot bucket underpriced [####################] 146/60 graded city-day units  +registered 2026-10-20, CANDIDATE.md HYPOTHESIS 18; forward-only from 10-21; warm only, dev2>=1.5 and grew >=1.0 over 45-120 min, 9-13 local; verdict read ONCE to docs/frozen/h18_verdict.json. Needs morning scans
+  H19   late day overpays for one more degree [####################] 212/60 graded rung units  +registered 2026-10-24, CANDIDATE.md HYPOTHESIS 19; forward-only from 10-25; 16-19 local, YES on the leader at 71-90c + NO on the bucket 1-2F above at 11-30c, hold; graded after the day by h19-collect.yml; verdict read ONCE to docs/frozen/h19_verdict.json
   H1    hot-bias (REFUTED 2026-08-27) [####################] 0/0 closed  +do not revive
   H2    early exit (REFUTED 2026-08-27) [####################] 0/0 closed  +expectancy set at entry
   H3    settlement gap (NOT SUPPORTED) [####################] 0/0 closed  +real but priced

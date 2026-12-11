@@ -1,6 +1,6 @@
 {
  "schema": "lowno.status/1",
- "generated": "2026-12-11T00:22:10.094509Z",
+ "generated": "2026-12-11T18:15:30.905869Z",
  "repo": "mf4633/low-no",
  "constitution": {
   "paper_only": true,
@@ -11,11 +11,11 @@
   "interlock_line_printed": true
  },
  "data": {
-  "logged_days": 125,
+  "logged_days": 126,
   "first_day": "2026-08-07",
-  "last_day": "2026-12-09",
-  "rung_observations": 188966,
-  "independent_units": 2774,
+  "last_day": "2026-12-10",
+  "rung_observations": 191312,
+  "independent_units": 2785,
   "stations_us": 23,
   "stations_world_listed": 20,
   "stations_world_live": 0,
@@ -146,13 +146,14 @@
    "2026-12-07": 9,
    "2026-12-08": 19,
    "2026-12-09": 10,
-   "2026-12-10": 15
+   "2026-12-10": 15,
+   "2026-12-11": 12
   }
  },
  "integrity": {
   "cli_window_days": 7,
-  "settlements_cached": 2754,
-  "settlements_verified": 2574,
+  "settlements_cached": 2777,
+  "settlements_verified": 2597,
   "settlements_unconfirmable": 180,
   "note": "unconfirmable = older than the CLI window; cannot be re-derived"
  },
@@ -175,24 +176,24 @@
    "name": "market prices off the stale print",
    "status": "open",
    "bar": {
-    "have": 472,
+    "have": 479,
     "need": 200,
     "unit": "print transitions",
     "ready": true,
     "also": {
-     "have": 62,
+     "have": 63,
      "need": 20,
      "unit": "distinct days"
     }
    },
-   "note": "62/20 distinct days; poll data starts 2026-08-31, NYC/DEN only"
+   "note": "63/20 distinct days; poll data starts 2026-08-31, NYC/DEN only"
   },
   {
    "id": "H7",
    "name": "shape on temperature (stratified)",
    "status": "open",
    "bar": {
-    "have": 7635,
+    "have": 7698,
     "need": 50,
     "unit": "scored (control)",
     "ready": true,
@@ -221,12 +222,12 @@
    "name": "morning off-curve bucket underpriced",
    "status": "open",
    "bar": {
-    "have": 377,
+    "have": 384,
     "need": 60,
     "unit": "graded city-day units",
     "ready": true,
     "also": {
-     "have": 58,
+     "have": 59,
      "need": 20,
      "unit": "distinct days"
     }
@@ -255,12 +256,12 @@
    "name": "LAX temp-anchored marine regime beats the price",
    "status": "open",
    "bar": {
-    "have": 43,
+    "have": 45,
     "need": 60,
     "unit": "graded trades (model P - ask >= .15)",
     "ready": false,
     "also": {
-     "have": 21,
+     "have": 22,
      "need": 20,
      "unit": "distinct days"
     }
@@ -272,12 +273,12 @@
    "name": "growing warm overshoot bucket underpriced",
    "status": "open",
    "bar": {
-    "have": 141,
+    "have": 146,
     "need": 60,
     "unit": "graded city-day units",
     "ready": true,
     "also": {
-     "have": 42,
+     "have": 43,
      "need": 20,
      "unit": "distinct days"
     }
@@ -289,12 +290,12 @@
    "name": "late day overpays for one more degree",
    "status": "open",
    "bar": {
-    "have": 210,
+    "have": 212,
     "need": 60,
     "unit": "graded rung units",
     "ready": true,
     "also": {
-     "have": 36,
+     "have": 37,
      "need": 20,
      "unit": "distinct days"
     }
@@ -399,12 +400,12 @@
    "name": "LAX temp-anchored marine regime beats the price",
    "status": "open",
    "bar": {
-    "have": 43,
+    "have": 45,
     "need": 60,
     "unit": "graded trades (model P - ask >= .15)",
     "ready": false,
     "also": {
-     "have": 21,
+     "have": 22,
      "need": 20,
      "unit": "distinct days"
     }
