@@ -1,5 +1,21 @@
 {
- "at": "2026-12-11T20:49:26.083860Z",
- "traps": [],
+ "at": "2026-12-11T21:49:37.008551Z",
+ "traps": [
+  {
+   "city": "LAS",
+   "ceiling": 57,
+   "price": 95,
+   "p_model": 1.0,
+   "p_market": 0.95,
+   "edge_pts": 5.0,
+   "size_lcb": 0.133,
+   "signals": [
+    {
+     "code": "BOUNDARY",
+     "why": "G=2F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+    }
+   ]
+  }
+ ],
  "note": "Rungs with POSITIVE model edge that carry at least one measured trap signal. The board sorts by edge; the largest edges are systematically the worst bets, because a big model-market gap at a station the model barely knows is a statement about the model."
 }
