@@ -50563,11 +50563,269 @@
      },
      "settle": null,
      "attribution": "UNGRADED"
+    },
+    {
+     "date": "2026-12-11",
+     "city": "LAS",
+     "station": "KLAS",
+     "verdict": "DEAD_SCAVENGE",
+     "detail": {
+      "ticker": "KXHIGHTLV-26DEC11-T58",
+      "ceiling": 57,
+      "no_ask": 0.95,
+      "quote_src": "native",
+      "yes_bid": 5,
+      "run_max": 57.2,
+      "guide": 59,
+      "pop": 0,
+      "upstream": {
+       "city": "LAS",
+       "status": "ok",
+       "upwind_bearing": 160,
+       "target_temp_f": 57.2,
+       "target_dew_f": 28.4,
+       "wind_mps": 5.544,
+       "upstream": [
+        {
+         "station": "KIFP",
+         "ts": "2026-12-11T19:49:00+00:00",
+         "temp_f": 57.2,
+         "dew_f": 37.4,
+         "wind_dir": 330,
+         "wind_mps": 14.76,
+         "km": 115.4,
+         "bearing": 151.6,
+         "name": "Bullhead City, Laughlin/Bullhead International Airport"
+        },
+        {
+         "station": "KIGM",
+         "ts": "2026-12-11T21:30:00+00:00",
+         "temp_f": 60.8,
+         "dew_f": 21.2,
+         "wind_dir": 230,
+         "wind_mps": 27.792,
+         "km": 143.3,
+         "bearing": 128.8,
+         "name": "Kingman, Kingman Airport"
+        },
+        {
+         "station": "MDHC1",
+         "ts": "2026-12-11T20:51:00+00:00",
+         "temp_f": 50.0,
+         "dew_f": 13.7,
+         "wind_dir": 290,
+         "wind_mps": 33.804,
+         "km": 107.8,
+         "bearing": 192.1,
+         "name": "MID HILLS"
+        }
+       ],
+       "max_upstream_temp_f": 60.8,
+       "advection_potential_f": 3.6,
+       "dew_differential_f": 9.0,
+       "note": "advection_potential is headroom IF the air arrived unmodified. At light wind, transport over 100km takes many hours -- read this as a regional airmass ceiling, not a forecast. A POSITIVE dew_differential means the incoming air is MOISTER, which lowers the wet-bulb ceiling regardless of how warm it is."
+      },
+      "stall": null,
+      "sky": {
+       "cover": null,
+       "base_ft": null,
+       "layers": []
+      },
+      "obs_feed": {
+       "nws_latest": "2026-12-11T21:30:00+00:00",
+       "awc_latest": "2026-12-11T20:56:00Z",
+       "used": "2026-12-11T21:30:00+00:00",
+       "used_src": "nws"
+      },
+      "run_max_detail": {
+       "run_max": 57.2,
+       "source": "fivemin",
+       "n_metar": 11,
+       "n_obs": 43
+      },
+      "forecasts": {
+       "nws_grid": 59.0,
+       "om_best": 57.9,
+       "om_ecmwf": 58.9,
+       "om_gfs": 57.9,
+       "om_icon": 58.4,
+       "om_metno": 58.7
+      },
+      "airmass": {
+       "t850_max_f": 49.6,
+       "z500_max_m": 5740,
+       "soil_m3m3": 0.172,
+       "curve": {
+        "0": 42.6,
+        "1": 40.8,
+        "2": 40.4,
+        "3": 39.8,
+        "4": 40.2,
+        "5": 40.6,
+        "6": 38.8,
+        "7": 39.0,
+        "8": 41.5,
+        "9": 45.6,
+        "10": 48.3,
+        "11": 51.6,
+        "12": 54.5,
+        "13": 56.4,
+        "14": 57.5,
+        "15": 57.8,
+        "16": 55.2,
+        "17": 50.0,
+        "18": 47.4,
+        "19": 46.0,
+        "20": 45.2,
+        "21": 44.4,
+        "22": 42.8,
+        "23": 41.3
+       },
+       "curve_max_f": 57.8
+      },
+      "temp_now": 57.2,
+      "curve_pred_now": 56.4,
+      "curve_dev": 0.8,
+      "depth": {
+       "src": "from_yes_bids",
+       "best_no_ask": 95,
+       "depth_at_best": 1,
+       "depth_le_max": 64,
+       "notional_le_max": 62.45,
+       "levels": [
+        [
+         95,
+         1
+        ],
+        [
+         96,
+         1
+        ],
+        [
+         97,
+         22
+        ],
+        [
+         98,
+         40
+        ]
+       ],
+       "yes_best_ask": 9,
+       "yes_ctr_le_10c": 29,
+       "yes_usd_le_10c": 2.73
+      },
+      "evidence": {
+       "obs_tail": [
+        {
+         "ts": "2026-12-11T21:30:00+00:00",
+         "tC": 14
+        },
+        {
+         "ts": "2026-12-11T21:25:00+00:00",
+         "tC": 14
+        },
+        {
+         "ts": "2026-12-11T21:05:00+00:00",
+         "tC": 13
+        },
+        {
+         "ts": "2026-12-11T21:00:00+00:00",
+         "tC": 13
+        },
+        {
+         "ts": "2026-12-11T20:56:00Z",
+         "tC": 13.3
+        },
+        {
+         "ts": "2026-12-11T20:55:00+00:00",
+         "tC": 13
+        },
+        {
+         "ts": "2026-12-11T20:50:00+00:00",
+         "tC": 13
+        },
+        {
+         "ts": "2026-12-11T20:45:00+00:00",
+         "tC": 13
+        },
+        {
+         "ts": "2026-12-11T19:56:00+00:00",
+         "tC": 12.2
+        },
+        {
+         "ts": "2026-12-11T19:55:00+00:00",
+         "tC": 12
+        }
+       ],
+       "ladder": [
+        {
+         "ticker": "KXHIGHTLV-26DEC11-T65",
+         "cap": null,
+         "floor": 66,
+         "no_ask": 100,
+         "yes_bid": null
+        },
+        {
+         "ticker": "KXHIGHTLV-26DEC11-T58",
+         "cap": 57,
+         "floor": null,
+         "no_ask": 95,
+         "yes_bid": 5
+        },
+        {
+         "ticker": "KXHIGHTLV-26DEC11-B64.5",
+         "cap": 65,
+         "floor": 64,
+         "no_ask": 100,
+         "yes_bid": null
+        },
+        {
+         "ticker": "KXHIGHTLV-26DEC11-B62.5",
+         "cap": 63,
+         "floor": 62,
+         "no_ask": 100,
+         "yes_bid": null
+        },
+        {
+         "ticker": "KXHIGHTLV-26DEC11-B60.5",
+         "cap": 61,
+         "floor": 60,
+         "no_ask": 95,
+         "yes_bid": 5
+        },
+        {
+         "ticker": "KXHIGHTLV-26DEC11-B58.5",
+         "cap": 59,
+         "floor": 58,
+         "no_ask": 19,
+         "yes_bid": 81
+        }
+       ],
+       "wx": ""
+      },
+      "model": {
+       "p_exceed_cap": 1.0,
+       "p_source": "blend(w_emp=0.0)",
+       "p_empirical": 1.0,
+       "emp_n": null,
+       "sigma": 1.52,
+       "size_frac": 0.05
+      }
+     },
+     "advisor": {
+      "verdict": "CONCUR",
+      "confidence": 0.72,
+      "p_exceed": 0.82,
+      "reasoning": "Current KLAS temp 14\u00b0C (57.2\u00b0F) already equals the 57\u00b0F ceiling at 21:30Z, with the diurnal curve peaking at hour 15-16 local (23:00-00:00Z). Run_max is 57.2\u00b0F \u2014 already at the cap. The curve model peaks at 57.8\u00b0F (hour 15). NWS grid forecasts 59\u00b0F, ECMWF 58.9\u00b0F, metno 58.7\u00b0F \u2014 all above 57\u00b0F. Market prices 58-59F bucket at 81\u00a2 YES, confirming consensus well above cap. Afternoon warming still possible before sunset. Gate G = 59 - 57 = +2F (below +4 threshold), but observed temps already breaching cap with hours remaining strongly supports NO win.",
+      "watch": "Next hourly obs: if temp drops below 56.5\u00b0F and holds, the day may have already peaked at exactly the cap boundary \u2014 check run_max for settlement"
+     },
+     "settle": 59,
+     "attribution": "WIN"
     }
    ]
   }
  ],
- "generated": "2026-12-11T21:24:35.385638Z",
+ "generated": "2026-12-12T00:31:38.323323Z",
  "advisor_version": 2,
  "advisor_v2_since": "2026-08-11",
  "cap_fix_since": "2026-08-24",

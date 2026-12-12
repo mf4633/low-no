@@ -1,4 +1,4 @@
-# low-no scorecard -- 2026-12-11
+# low-no scorecard -- 2026-12-12
 
 attribution codes:
   WIN            settled above ceiling; gate did its job
@@ -9,5 +9,6 @@ attribution codes:
   UNGRADED       no CLI found yet
 
 - **SAT** DEAD_SCAVENGE @ 0.98 ceil 64 guide 68 -> CLI None :: **UNGRADED**
+- **LAS** DEAD_SCAVENGE @ 0.95 ceil 57 guide 59 -> CLI 59 :: **WIN**
 
-no qualified flags today -- a complete and acceptable outcome
+**1/1 hit** (100%) vs 98.2% breakeven at 0.98
