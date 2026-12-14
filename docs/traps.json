@@ -1,13 +1,13 @@
 {
- "at": "2026-12-14T07:11:18.335962Z",
+ "at": "2026-12-14T08:07:51.122655Z",
  "traps": [
   {
    "city": "HOU",
    "ceiling": 56,
-   "price": 5,
-   "p_model": 0.6452,
-   "p_market": 0.05,
-   "edge_pts": 59.5,
+   "price": 6,
+   "p_model": 0.6137,
+   "p_market": 0.06,
+   "edge_pts": 55.4,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,17 +16,17 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 60 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 55 pts. In this ledger the market won 7 of 8 such disputes."
     }
    ]
   },
   {
    "city": "CHI",
    "ceiling": 36,
-   "price": 91,
-   "p_model": 0.9553,
-   "p_market": 0.91,
-   "edge_pts": 4.5,
+   "price": 81,
+   "p_model": 0.941,
+   "p_market": 0.81,
+   "edge_pts": 13.1,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -36,16 +36,35 @@
     {
      "code": "UNFIT_DIST",
      "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
+    },
+    {
+     "code": "GRAVEYARD",
+     "why": "81c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+    }
+   ]
+  },
+  {
+   "city": "ATL",
+   "ceiling": 63,
+   "price": 92,
+   "p_model": 0.9587,
+   "p_market": 0.92,
+   "edge_pts": 3.9,
+   "size_lcb": 0.0,
+   "signals": [
+    {
+     "code": "UNFIT_DIST",
+     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
     }
    ]
   },
   {
    "city": "LAX",
    "ceiling": 69,
-   "price": 98,
+   "price": 99,
    "p_model": 0.9998,
-   "p_market": 0.98,
-   "edge_pts": 2.0,
+   "p_market": 0.99,
+   "edge_pts": 1.0,
    "size_lcb": 0.0,
    "signals": [
     {
