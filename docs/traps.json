@@ -1,13 +1,13 @@
 {
- "at": "2026-12-14T11:09:44.244525Z",
+ "at": "2026-12-14T12:10:18.056334Z",
  "traps": [
   {
    "city": "HOU",
    "ceiling": 56,
-   "price": 7,
-   "p_model": 0.5301,
-   "p_market": 0.07,
-   "edge_pts": 46.0,
+   "price": 8,
+   "p_model": 0.8839,
+   "p_market": 0.08,
+   "edge_pts": 80.4,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,7 +16,7 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 46 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 80 pts. In this ledger the market won 7 of 8 such disputes."
     }
    ]
   },
@@ -24,9 +24,9 @@
    "city": "CHI",
    "ceiling": 36,
    "price": 79,
-   "p_model": 0.9524,
+   "p_model": 0.955,
    "p_market": 0.79,
-   "edge_pts": 16.2,
+   "edge_pts": 16.5,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -44,21 +44,6 @@
     {
      "code": "GRAVEYARD",
      "why": "79c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
-    }
-   ]
-  },
-  {
-   "city": "ATL",
-   "ceiling": 63,
-   "price": 92,
-   "p_model": 0.9518,
-   "p_market": 0.92,
-   "edge_pts": 3.2,
-   "size_lcb": 0.0,
-   "signals": [
-    {
-     "code": "UNFIT_DIST",
-     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
     }
    ]
   }
