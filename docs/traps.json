@@ -1,13 +1,13 @@
 {
- "at": "2026-12-14T05:17:22.797328Z",
+ "at": "2026-12-14T06:14:33.865484Z",
  "traps": [
   {
    "city": "CHI",
    "ceiling": 36,
-   "price": 85,
+   "price": 86,
    "p_model": 0.9969,
-   "p_market": 0.85,
-   "edge_pts": 14.7,
+   "p_market": 0.86,
+   "edge_pts": 13.7,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,37 +16,22 @@
     },
     {
      "code": "GRAVEYARD",
-     "why": "85c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "86c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   },
   {
    "city": "LAX",
    "ceiling": 69,
-   "price": 97,
+   "price": 98,
    "p_model": 0.9998,
-   "p_market": 0.97,
-   "edge_pts": 3.0,
+   "p_market": 0.98,
+   "edge_pts": 2.0,
    "size_lcb": 0.0,
    "signals": [
     {
      "code": "UNFIT_DIST",
      "why": "marine-layer station: bimodal burn-off, a Gaussian cannot price it. Every loss in this ledger has been one of these."
-    }
-   ]
-  },
-  {
-   "city": "NYC",
-   "ceiling": 60,
-   "price": 96,
-   "p_model": 0.9717,
-   "p_market": 0.96,
-   "edge_pts": 1.2,
-   "size_lcb": 0.0,
-   "signals": [
-    {
-     "code": "UNFIT_DIST",
-     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
     }
    ]
   }
