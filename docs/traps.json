@@ -1,48 +1,18 @@
 {
- "at": "2026-12-15T12:51:09.345077Z",
+ "at": "2026-12-15T13:52:29.645892Z",
  "traps": [
   {
    "city": "SFO",
    "ceiling": 56,
-   "price": 92,
-   "p_model": 0.9502,
-   "p_market": 0.92,
-   "edge_pts": 3.0,
+   "price": 93,
+   "p_model": 0.9453,
+   "p_market": 0.93,
+   "edge_pts": 1.5,
    "size_lcb": 0.0,
    "signals": [
     {
      "code": "UNFIT_DIST",
      "why": "marine-layer station: bimodal burn-off, a Gaussian cannot price it. Every loss in this ledger has been one of these."
-    }
-   ]
-  },
-  {
-   "city": "DC",
-   "ceiling": 63,
-   "price": 97,
-   "p_model": 0.9859,
-   "p_market": 0.97,
-   "edge_pts": 1.6,
-   "size_lcb": 0.0,
-   "signals": [
-    {
-     "code": "UNFIT_DIST",
-     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
-    }
-   ]
-  },
-  {
-   "city": "SEA",
-   "ceiling": 46,
-   "price": 99,
-   "p_model": 1.0,
-   "p_market": 0.99,
-   "edge_pts": 1.0,
-   "size_lcb": 0.0,
-   "signals": [
-    {
-     "code": "BOUNDARY",
-     "why": "G=2F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
     }
    ]
   }
