@@ -1,22 +1,33 @@
 {
- "at": "2026-12-14T19:24:23.401210Z",
+ "at": "2026-12-15T10:49:25.372150Z",
  "traps": [
   {
-   "city": "HOU",
-   "ceiling": 56,
-   "price": 1,
-   "p_model": 0.2668,
-   "p_market": 0.01,
-   "edge_pts": 25.7,
+   "city": "DC",
+   "ceiling": 63,
+   "price": 93,
+   "p_model": 0.9511,
+   "p_market": 0.93,
+   "edge_pts": 2.1,
+   "size_lcb": 0.0,
+   "signals": [
+    {
+     "code": "UNFIT_DIST",
+     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
+    }
+   ]
+  },
+  {
+   "city": "SEA",
+   "ceiling": 46,
+   "price": 99,
+   "p_model": 1.0,
+   "p_market": 0.99,
+   "edge_pts": 1.0,
    "size_lcb": 0.0,
    "signals": [
     {
      "code": "BOUNDARY",
-     "why": "G=-3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
-    },
-    {
-     "code": "DIVERGENCE",
-     "why": "model and market differ by 26 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "G=2F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
     }
    ]
   }
