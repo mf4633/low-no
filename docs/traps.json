@@ -1,18 +1,18 @@
 {
- "at": "2026-12-15T10:49:25.372150Z",
+ "at": "2026-12-15T11:49:55.692185Z",
  "traps": [
   {
-   "city": "DC",
-   "ceiling": 63,
-   "price": 93,
-   "p_model": 0.9511,
-   "p_market": 0.93,
-   "edge_pts": 2.1,
+   "city": "SFO",
+   "ceiling": 56,
+   "price": 92,
+   "p_model": 0.9436,
+   "p_market": 0.92,
+   "edge_pts": 2.4,
    "size_lcb": 0.0,
    "signals": [
     {
      "code": "UNFIT_DIST",
-     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
+     "why": "marine-layer station: bimodal burn-off, a Gaussian cannot price it. Every loss in this ledger has been one of these."
     }
    ]
   },
