@@ -1,13 +1,13 @@
 {
- "at": "2026-12-16T11:51:52.982729Z",
+ "at": "2026-12-16T12:53:16.417367Z",
  "traps": [
   {
    "city": "PHL",
    "ceiling": 51,
-   "price": 4,
+   "price": 3,
    "p_model": 1.0,
-   "p_market": 0.04,
-   "edge_pts": 96.0,
+   "p_market": 0.03,
+   "edge_pts": 97.0,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,7 +16,7 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 96 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 97 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "UNFIT_DIST",
@@ -27,10 +27,10 @@
   {
    "city": "TTN",
    "ceiling": 51,
-   "price": 26,
+   "price": 17,
    "p_model": 1.0,
-   "p_market": 0.26,
-   "edge_pts": 74.0,
+   "p_market": 0.17,
+   "edge_pts": 83.0,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -39,25 +39,21 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 74 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 83 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "UNFIT_DIST",
      "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
-    },
-    {
-     "code": "GRAVEYARD",
-     "why": "26c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   },
   {
    "city": "EWR",
    "ceiling": 56,
-   "price": 7,
-   "p_model": 0.5097,
-   "p_market": 0.07,
-   "edge_pts": 44.0,
+   "price": 1,
+   "p_model": 0.8264,
+   "p_market": 0.01,
+   "edge_pts": 81.6,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -66,7 +62,7 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 44 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 82 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "UNFIT_DIST",
@@ -77,10 +73,10 @@
   {
    "city": "NYC",
    "ceiling": 56,
-   "price": 89,
+   "price": 87,
    "p_model": 1.0,
-   "p_market": 0.89,
-   "edge_pts": 11.0,
+   "p_market": 0.87,
+   "edge_pts": 13.0,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -93,18 +89,18 @@
     },
     {
      "code": "GRAVEYARD",
-     "why": "89c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "87c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   },
   {
    "city": "DEN",
    "ceiling": 38,
-   "price": 87,
-   "p_model": 0.8976,
-   "p_market": 0.87,
-   "edge_pts": 2.8,
-   "size_lcb": 0.0,
+   "price": 88,
+   "p_model": 0.9604,
+   "p_market": 0.88,
+   "edge_pts": 8.0,
+   "size_lcb": 0.1324,
    "signals": [
     {
      "code": "BOUNDARY",
@@ -112,7 +108,7 @@
     },
     {
      "code": "GRAVEYARD",
-     "why": "87c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "88c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   }
