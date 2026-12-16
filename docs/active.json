@@ -1,74 +1,166 @@
 {
- "at": "2026-12-15T21:10:38.910368Z",
+ "at": "2026-12-16T06:33:44.599778Z",
  "tracked": [
   {
-   "city": "SFO",
-   "station": "KSFO",
-   "ticker": "KXHIGHTSFO-26DEC15-T57",
-   "verdict": "QUALIFIED",
+   "city": "NYC",
+   "station": "KNYC",
+   "ticker": "KXHIGHNY-26DEC16-T57",
+   "verdict": "DEAD_SCAVENGE",
    "qualified": true,
    "ceiling": 56,
-   "run_max": 53.96,
-   "gap_to_clear": 2.0,
-   "already_cleared": false,
-   "guide": 60,
-   "pop": 0,
-   "no_ask": 0.93,
-   "local_hour": 13,
+   "run_max": 57.02,
+   "gap_to_clear": -1.0,
+   "already_cleared": true,
+   "guide": 46,
+   "pop": 41,
+   "no_ask": 0.86,
+   "local_hour": 1,
    "obs_trace": [
     {
-     "ts": "2026-12-15T20:56:00Z",
+     "ts": "2026-12-16T05:51:00+00:00",
      "f": null
     },
     {
-     "ts": "2026-12-15T20:20:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-15T19:56:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-15T19:55:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-15T19:15:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-15T19:10:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-15T19:05:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-15T19:00:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-15T18:56:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-15T18:35:00+00:00",
+     "ts": "2026-12-16T05:11:00+00:00",
      "f": null
     }
    ],
    "remaining_climb": {
-    "q10": 0.0,
-    "q50": 1.4,
-    "q90": 7.8
+    "q10": 1.0,
+    "q50": 6.0,
+    "q90": 9.0
    },
    "projected_max": {
-    "q10": 54.0,
-    "q50": 55.4,
-    "q90": 61.8
+    "q10": 58.0,
+    "q50": 63.0,
+    "q90": 66.0
    },
-   "p_exceed_empirical": 0.3973,
-   "emp_n": 222,
+   "p_exceed_empirical": 1.0,
+   "emp_n": null,
+   "convergence_hour": 15,
+   "past_convergence": false,
+   "note": "still unresolved -- climb window open"
+  },
+  {
+   "city": "PHL",
+   "station": "KPHL",
+   "ticker": "KXHIGHPHIL-26DEC16-T52",
+   "verdict": "DEAD_SCAVENGE",
+   "qualified": true,
+   "ceiling": 51,
+   "run_max": 51.8,
+   "gap_to_clear": -0.8,
+   "already_cleared": true,
+   "guide": 44,
+   "pop": 20,
+   "no_ask": 0.27,
+   "local_hour": 1,
+   "obs_trace": [
+    {
+     "ts": "2026-12-16T06:03:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-16T05:54:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-16T05:30:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-16T05:15:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-16T05:10:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-16T05:00:00+00:00",
+     "f": null
+    }
+   ],
+   "remaining_climb": {
+    "q10": 0.4,
+    "q50": 7.2,
+    "q90": 17.2
+   },
+   "projected_max": {
+    "q10": 52.2,
+    "q50": 59.0,
+    "q90": 69.0
+   },
+   "p_exceed_empirical": 1.0,
+   "emp_n": null,
+   "convergence_hour": 14,
+   "past_convergence": false,
+   "note": "still unresolved -- climb window open"
+  },
+  {
+   "city": "TTN",
+   "station": "KTTN",
+   "ticker": "KXHIGHTTTN-26DEC16-T52",
+   "verdict": "DEAD_SCAVENGE",
+   "qualified": true,
+   "ceiling": 51,
+   "run_max": 51.8,
+   "gap_to_clear": -0.8,
+   "already_cleared": true,
+   "guide": 44,
+   "pop": 50,
+   "no_ask": 0.6,
+   "local_hour": 1,
+   "obs_trace": [
+    {
+     "ts": "2026-12-16T06:25:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-12-16T06:17:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-12-16T06:15:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-16T05:53:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-16T05:40:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-16T05:35:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-16T05:20:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-16T05:15:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-16T05:05:00+00:00",
+     "f": null
+    }
+   ],
+   "remaining_climb": {
+    "q10": 0.8,
+    "q50": 10.8,
+    "q90": 21.4
+   },
+   "projected_max": {
+    "q10": 52.6,
+    "q50": 62.6,
+    "q90": 73.2
+   },
+   "p_exceed_empirical": 1.0,
+   "emp_n": null,
    "convergence_hour": 14,
    "past_convergence": false,
    "note": "still unresolved -- climb window open"
