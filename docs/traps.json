@@ -1,13 +1,13 @@
 {
- "at": "2026-12-16T09:38:18.693646Z",
+ "at": "2026-12-16T10:40:54.281684Z",
  "traps": [
   {
    "city": "PHL",
    "ceiling": 51,
-   "price": 6,
+   "price": 5,
    "p_model": 1.0,
-   "p_market": 0.06,
-   "edge_pts": 94.0,
+   "p_market": 0.05,
+   "edge_pts": 95.0,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,7 +16,7 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 94 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 95 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "UNFIT_DIST",
@@ -27,10 +27,10 @@
   {
    "city": "TTN",
    "ceiling": 51,
-   "price": 28,
+   "price": 23,
    "p_model": 1.0,
-   "p_market": 0.28,
-   "edge_pts": 72.0,
+   "p_market": 0.23,
+   "edge_pts": 77.0,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -39,7 +39,7 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 72 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 77 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "UNFIT_DIST",
@@ -47,17 +47,17 @@
     },
     {
      "code": "GRAVEYARD",
-     "why": "28c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "23c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   },
   {
    "city": "EWR",
    "ceiling": 56,
-   "price": 9,
-   "p_model": 0.5174,
-   "p_market": 0.09,
-   "edge_pts": 42.7,
+   "price": 7,
+   "p_model": 0.4718,
+   "p_market": 0.07,
+   "edge_pts": 40.2,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -66,7 +66,7 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 43 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 40 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "UNFIT_DIST",
@@ -77,10 +77,10 @@
   {
    "city": "NYC",
    "ceiling": 56,
-   "price": 85,
+   "price": 80,
    "p_model": 1.0,
-   "p_market": 0.85,
-   "edge_pts": 15.0,
+   "p_market": 0.8,
+   "edge_pts": 20.0,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -89,7 +89,7 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 15 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 20 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "UNFIT_DIST",
@@ -97,7 +97,26 @@
     },
     {
      "code": "GRAVEYARD",
-     "why": "85c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "80c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+    }
+   ]
+  },
+  {
+   "city": "DEN",
+   "ceiling": 38,
+   "price": 88,
+   "p_model": 0.886,
+   "p_market": 0.88,
+   "edge_pts": 0.6,
+   "size_lcb": 0.0,
+   "signals": [
+    {
+     "code": "BOUNDARY",
+     "why": "G=1F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+    },
+    {
+     "code": "GRAVEYARD",
+     "why": "88c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   }
