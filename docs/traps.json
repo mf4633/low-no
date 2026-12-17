@@ -1,5 +1,29 @@
 {
- "at": "2026-12-17T16:10:19.496396Z",
- "traps": [],
+ "at": "2026-12-17T17:08:13.064231Z",
+ "traps": [
+  {
+   "city": "SFO",
+   "ceiling": 56,
+   "price": 89,
+   "p_model": 0.8979,
+   "p_market": 0.89,
+   "edge_pts": 0.8,
+   "size_lcb": 0.0,
+   "signals": [
+    {
+     "code": "BOUNDARY",
+     "why": "G=3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+    },
+    {
+     "code": "UNFIT_DIST",
+     "why": "marine-layer station: bimodal burn-off, a Gaussian cannot price it. Every loss in this ledger has been one of these."
+    },
+    {
+     "code": "GRAVEYARD",
+     "why": "89c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+    }
+   ]
+  }
+ ],
  "note": "Rungs with POSITIVE model edge that carry at least one measured trap signal. The board sorts by edge; the largest edges are systematically the worst bets, because a big model-market gap at a station the model barely knows is a statement about the model."
 }
