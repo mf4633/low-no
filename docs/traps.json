@@ -1,13 +1,13 @@
 {
- "at": "2026-12-20T19:10:18.829605Z",
+ "at": "2026-12-20T20:10:00.851761Z",
  "traps": [
   {
    "city": "HOU",
    "ceiling": 61,
-   "price": 41,
-   "p_model": 0.9113,
-   "p_market": 0.41,
-   "edge_pts": 50.1,
+   "price": 56,
+   "p_model": 0.7378,
+   "p_market": 0.56,
+   "edge_pts": 17.8,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,7 +16,7 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 50 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 18 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "UNFIT_DIST",
@@ -24,26 +24,11 @@
     },
     {
      "code": "GRAVEYARD",
-     "why": "41c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
-    }
-   ]
-  },
-  {
-   "city": "AUS",
-   "ceiling": 63,
-   "price": 81,
-   "p_model": 0.9561,
-   "p_market": 0.81,
-   "edge_pts": 14.6,
-   "size_lcb": 0.2859,
-   "signals": [
-    {
-     "code": "BOUNDARY",
-     "why": "G=2F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+     "why": "56c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     },
     {
-     "code": "GRAVEYARD",
-     "why": "81c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "code": "PAST_PEAK",
+     "why": "local hour 14:00 is past this station's measured convergence hour (14:00) with the running max still 0.0F short. The climb window has closed."
     }
    ]
   },
@@ -59,6 +44,25 @@
     {
      "code": "BOUNDARY",
      "why": "G=3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+    }
+   ]
+  },
+  {
+   "city": "SAN",
+   "ceiling": 69,
+   "price": 99,
+   "p_model": 1.0,
+   "p_market": 0.99,
+   "edge_pts": 1.0,
+   "size_lcb": 0.0,
+   "signals": [
+    {
+     "code": "BOUNDARY",
+     "why": "G=3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+    },
+    {
+     "code": "UNFIT_DIST",
+     "why": "marine-layer station: bimodal burn-off, a Gaussian cannot price it. Every loss in this ledger has been one of these."
     }
    ]
   }
