@@ -1,13 +1,32 @@
 {
- "at": "2026-12-22T22:05:33.137185Z",
+ "at": "2026-12-22T23:08:46.985826Z",
  "traps": [
+  {
+   "city": "SAT",
+   "ceiling": 71,
+   "price": 5,
+   "p_model": 1.0,
+   "p_market": 0.05,
+   "edge_pts": 95.0,
+   "size_lcb": 0.0,
+   "signals": [
+    {
+     "code": "BOUNDARY",
+     "why": "G=1F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+    },
+    {
+     "code": "DIVERGENCE",
+     "why": "model and market differ by 95 pts. In this ledger the market won 7 of 8 such disputes."
+    }
+   ]
+  },
   {
    "city": "DEN",
    "ceiling": 31,
-   "price": 3,
-   "p_model": 0.1359,
-   "p_market": 0.03,
-   "edge_pts": 10.6,
+   "price": 4,
+   "p_model": 0.0696,
+   "p_market": 0.04,
+   "edge_pts": 3.0,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -20,7 +39,7 @@
     },
     {
      "code": "PAST_PEAK",
-     "why": "local hour 15:00 is past this station's measured convergence hour (15:00) with the running max still 2.1F short. The climb window has closed."
+     "why": "local hour 16:00 is past this station's measured convergence hour (15:00) with the running max still 2.1F short. The climb window has closed."
     }
    ]
   }
