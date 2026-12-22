@@ -1,13 +1,13 @@
 {
- "at": "2026-12-22T16:24:50.173359Z",
+ "at": "2026-12-22T17:25:56.491098Z",
  "traps": [
   {
    "city": "DEN",
    "ceiling": 31,
    "price": 24,
-   "p_model": 0.9439,
+   "p_model": 0.9236,
    "p_market": 0.24,
-   "edge_pts": 70.4,
+   "edge_pts": 68.4,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,7 +16,7 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 70 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 68 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "UNFIT_DIST",
@@ -31,10 +31,10 @@
   {
    "city": "SAT",
    "ceiling": 71,
-   "price": 29,
-   "p_model": 0.7962,
-   "p_market": 0.29,
-   "edge_pts": 50.6,
+   "price": 26,
+   "p_model": 0.6731,
+   "p_market": 0.26,
+   "edge_pts": 41.3,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -43,21 +43,21 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 51 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 41 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "GRAVEYARD",
-     "why": "29c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "26c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   },
   {
    "city": "LAX",
    "ceiling": 60,
-   "price": 56,
-   "p_model": 0.919,
-   "p_market": 0.56,
-   "edge_pts": 35.9,
+   "price": 64,
+   "p_model": 0.7544,
+   "p_market": 0.64,
+   "edge_pts": 11.4,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -65,35 +65,12 @@
      "why": "G=3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
     },
     {
-     "code": "DIVERGENCE",
-     "why": "model and market differ by 36 pts. In this ledger the market won 7 of 8 such disputes."
-    },
-    {
      "code": "UNFIT_DIST",
      "why": "marine-layer station: bimodal burn-off, a Gaussian cannot price it. Every loss in this ledger has been one of these."
     },
     {
      "code": "GRAVEYARD",
-     "why": "56c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
-    }
-   ]
-  },
-  {
-   "city": "AUS",
-   "ceiling": 71,
-   "price": 82,
-   "p_model": 0.9094,
-   "p_market": 0.82,
-   "edge_pts": 8.9,
-   "size_lcb": 0.0,
-   "signals": [
-    {
-     "code": "UNFIT_DIST",
-     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
-    },
-    {
-     "code": "GRAVEYARD",
-     "why": "82c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "64c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   }
