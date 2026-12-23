@@ -1,21 +1,37 @@
 {
- "at": "2026-12-23T17:39:15.790263Z",
+ "at": "2026-12-23T18:41:54.274566Z",
  "tracked": [
   {
-   "city": "CHI",
-   "station": "KMDW",
-   "ticker": "KXHIGHCHI-26DEC23-T56",
+   "city": "DEN",
+   "station": "KDEN",
+   "ticker": "KXHIGHDEN-26DEC23-T22",
    "verdict": "DEAD_SCAVENGE",
    "qualified": true,
-   "ceiling": 55,
-   "run_max": 55.4,
-   "gap_to_clear": -0.4,
+   "ceiling": 21,
+   "run_max": 21.2,
+   "gap_to_clear": -0.2,
    "already_cleared": true,
-   "guide": 59,
-   "pop": 90,
+   "guide": 24,
+   "pop": 4,
    "no_ask": 0.98,
    "local_hour": 11,
    "obs_trace": [
+    {
+     "ts": "2026-12-23T18:00:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-23T17:53:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-23T17:20:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-23T17:15:00+00:00",
+     "f": null
+    },
     {
      "ts": "2026-12-23T16:55:00+00:00",
      "f": null
@@ -25,11 +41,7 @@
      "f": null
     },
     {
-     "ts": "2026-12-23T16:20:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-23T16:15:00+00:00",
+     "ts": "2026-12-23T16:50:00+00:00",
      "f": null
     },
     {
@@ -38,110 +50,98 @@
     },
     {
      "ts": "2026-12-23T16:05:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-23T16:00:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-23T15:55:00+00:00",
      "f": null
     },
     {
      "ts": "2026-12-23T15:53:00+00:00",
      "f": null
-    },
-    {
-     "ts": "2026-12-23T15:35:00+00:00",
-     "f": null
     }
    ],
    "remaining_climb": {
-    "q10": 0.8,
-    "q50": 3.8,
-    "q90": 8.0
+    "q10": 3.0,
+    "q50": 7.6,
+    "q90": 15.0
    },
    "projected_max": {
-    "q10": 56.2,
-    "q50": 59.2,
-    "q90": 63.4
+    "q10": 24.2,
+    "q50": 28.8,
+    "q90": 36.2
    },
    "p_exceed_empirical": 1.0,
    "emp_n": null,
-   "convergence_hour": 14,
+   "convergence_hour": 15,
    "past_convergence": false,
    "note": "still unresolved -- climb window open"
   },
   {
-   "city": "BOS",
-   "station": "KBOS",
-   "ticker": "KXHIGHTBOS-26DEC23-T51",
-   "verdict": "QUALIFIED",
+   "city": "ATL",
+   "station": "KATL",
+   "ticker": "KXHIGHTATL-26DEC23-T65",
+   "verdict": "DEAD_SCAVENGE",
    "qualified": true,
-   "ceiling": 50,
-   "run_max": 44.6,
-   "gap_to_clear": 5.4,
-   "already_cleared": false,
-   "guide": 56,
-   "pop": 2,
-   "no_ask": 0.69,
-   "local_hour": 12,
+   "ceiling": 64,
+   "run_max": 64.04,
+   "gap_to_clear": -0.0,
+   "already_cleared": true,
+   "guide": 67,
+   "pop": 100,
+   "no_ask": 0.96,
+   "local_hour": 13,
    "obs_trace": [
     {
-     "ts": "2026-12-23T16:54:00+00:00",
+     "ts": "2026-12-23T18:20:00Z",
      "f": null
     },
     {
-     "ts": "2026-12-23T16:20:00+00:00",
+     "ts": "2026-12-23T18:00:00+00:00",
      "f": null
     },
     {
-     "ts": "2026-12-23T16:15:00+00:00",
+     "ts": "2026-12-23T17:52:00+00:00",
      "f": null
     },
     {
-     "ts": "2026-12-23T16:10:00+00:00",
+     "ts": "2026-12-23T17:20:00+00:00",
      "f": null
     },
     {
-     "ts": "2026-12-23T16:05:00+00:00",
+     "ts": "2026-12-23T17:04:00+00:00",
      "f": null
     },
     {
-     "ts": "2026-12-23T15:54:00+00:00",
+     "ts": "2026-12-23T16:55:00+00:00",
      "f": null
     },
     {
-     "ts": "2026-12-23T15:15:00+00:00",
+     "ts": "2026-12-23T16:52:00+00:00",
      "f": null
     },
     {
-     "ts": "2026-12-23T15:10:00+00:00",
+     "ts": "2026-12-23T16:50:00+00:00",
      "f": null
     },
     {
-     "ts": "2026-12-23T14:54:00+00:00",
+     "ts": "2026-12-23T16:45:00+00:00",
      "f": null
     },
     {
-     "ts": "2026-12-23T14:25:00+00:00",
+     "ts": "2026-12-23T16:40:00+00:00",
      "f": null
     }
    ],
    "remaining_climb": {
-    "q10": -0.4,
-    "q50": 1.6,
-    "q90": 5.6
+    "q10": 1.0,
+    "q50": 3.0,
+    "q90": 5.8
    },
    "projected_max": {
-    "q10": 44.2,
-    "q50": 46.2,
-    "q90": 50.2
+    "q10": 65.0,
+    "q50": 67.0,
+    "q90": 69.8
    },
-   "p_exceed_empirical": 0.116,
-   "emp_n": 248,
-   "convergence_hour": 13,
+   "p_exceed_empirical": 1.0,
+   "emp_n": null,
+   "convergence_hour": 15,
    "past_convergence": false,
    "note": "still unresolved -- climb window open"
   }
