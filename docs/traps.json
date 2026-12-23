@@ -1,13 +1,13 @@
 {
- "at": "2026-12-23T15:33:42.671434Z",
+ "at": "2026-12-23T16:36:59.368604Z",
  "traps": [
   {
    "city": "OKC",
    "ceiling": 47,
    "price": 1,
-   "p_model": 0.9129,
+   "p_model": 0.9017,
    "p_market": 0.01,
-   "edge_pts": 90.3,
+   "edge_pts": 89.2,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,17 +16,17 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 90 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 89 pts. In this ledger the market won 7 of 8 such disputes."
     }
    ]
   },
   {
    "city": "PHX",
    "ceiling": 53,
-   "price": 70,
-   "p_model": 0.947,
-   "p_market": 0.7,
-   "edge_pts": 24.7,
+   "price": 66,
+   "p_model": 0.9308,
+   "p_market": 0.66,
+   "edge_pts": 27.1,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -35,68 +35,26 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 25 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 27 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "GRAVEYARD",
-     "why": "70c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "66c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   },
   {
    "city": "CHI",
    "ceiling": 55,
-   "price": 95,
+   "price": 97,
    "p_model": 1.0,
-   "p_market": 0.95,
-   "edge_pts": 5.0,
+   "p_market": 0.97,
+   "edge_pts": 3.0,
    "size_lcb": 0.0,
    "signals": [
     {
      "code": "UNFIT_DIST",
      "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
-    }
-   ]
-  },
-  {
-   "city": "DEN",
-   "ceiling": 21,
-   "price": 89,
-   "p_model": 0.928,
-   "p_market": 0.89,
-   "edge_pts": 3.8,
-   "size_lcb": 0.1294,
-   "signals": [
-    {
-     "code": "BOUNDARY",
-     "why": "G=3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
-    },
-    {
-     "code": "GRAVEYARD",
-     "why": "89c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
-    }
-   ]
-  },
-  {
-   "city": "ATL",
-   "ceiling": 64,
-   "price": 88,
-   "p_model": 0.9024,
-   "p_market": 0.88,
-   "edge_pts": 2.2,
-   "size_lcb": 0.0,
-   "signals": [
-    {
-     "code": "BOUNDARY",
-     "why": "G=3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
-    },
-    {
-     "code": "UNFIT_DIST",
-     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
-    },
-    {
-     "code": "GRAVEYARD",
-     "why": "88c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   }
