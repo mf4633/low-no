@@ -1,13 +1,13 @@
 {
- "at": "2026-12-23T19:36:07.864819Z",
+ "at": "2026-12-23T20:34:40.274608Z",
  "traps": [
   {
    "city": "OKC",
    "ceiling": 47,
    "price": 1,
-   "p_model": 0.5314,
+   "p_model": 0.2278,
    "p_market": 0.01,
-   "edge_pts": 52.1,
+   "edge_pts": 21.8,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,26 +16,7 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 52 pts. In this ledger the market won 7 of 8 such disputes."
-    }
-   ]
-  },
-  {
-   "city": "SFO",
-   "ceiling": 51,
-   "price": 99,
-   "p_model": 1.0,
-   "p_market": 0.99,
-   "edge_pts": 1.0,
-   "size_lcb": 0.0,
-   "signals": [
-    {
-     "code": "BOUNDARY",
-     "why": "G=2F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
-    },
-    {
-     "code": "UNFIT_DIST",
-     "why": "marine-layer station: bimodal burn-off, a Gaussian cannot price it. Every loss in this ledger has been one of these."
+     "why": "model and market differ by 22 pts. In this ledger the market won 7 of 8 such disputes."
     }
    ]
   }
