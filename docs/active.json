@@ -1,93 +1,41 @@
 {
- "at": "2026-12-24T20:35:52.791885Z",
+ "at": "2026-12-24T21:36:47.146708Z",
  "tracked": [
   {
-   "city": "SFO",
-   "station": "KSFO",
-   "ticker": "KXHIGHTSFO-26DEC24-T56",
-   "verdict": "QUALIFIED",
-   "qualified": true,
-   "ceiling": 55,
-   "run_max": 50.0,
-   "gap_to_clear": 5.0,
-   "already_cleared": false,
-   "guide": 59,
-   "pop": 4,
-   "no_ask": 0.7,
-   "local_hour": 12,
-   "obs_trace": [
-    {
-     "ts": "2026-12-24T20:05:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T20:00:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T19:56:00Z",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T19:50:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T19:45:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T19:30:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T19:25:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T19:20:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T19:15:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T19:00:00+00:00",
-     "f": null
-    }
-   ],
-   "remaining_climb": {
-    "q10": 0.6,
-    "q50": 3.2,
-    "q90": 10.8
-   },
-   "projected_max": {
-    "q10": 50.6,
-    "q50": 53.2,
-    "q90": 60.8
-   },
-   "p_exceed_empirical": 0.345,
-   "emp_n": 198,
-   "convergence_hour": 14,
-   "past_convergence": false,
-   "note": "still unresolved -- climb window open"
-  },
-  {
-   "city": "DAL",
-   "station": "KDFW",
-   "ticker": "KXHIGHTDAL-26DEC24-T47",
+   "city": "AUS",
+   "station": "KAUS",
+   "ticker": "KXHIGHAUS-26DEC24-T54",
    "verdict": "DEAD_SCAVENGE",
    "qualified": true,
-   "ceiling": 46,
-   "run_max": 46.4,
-   "gap_to_clear": -0.4,
+   "ceiling": 53,
+   "run_max": 53.6,
+   "gap_to_clear": -0.6,
    "already_cleared": true,
-   "guide": 44,
-   "pop": 2,
-   "no_ask": 0.21,
-   "local_hour": 14,
+   "guide": 54,
+   "pop": 0,
+   "no_ask": 0.93,
+   "local_hour": 15,
    "obs_trace": [
+    {
+     "ts": "2026-12-24T21:15:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T21:10:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T21:05:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T21:00:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T20:53:00Z",
+     "f": null
+    },
     {
      "ts": "2026-12-24T20:15:00+00:00",
      "f": null
@@ -105,45 +53,97 @@
      "f": null
     },
     {
-     "ts": "2026-12-24T19:53:00Z",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T19:50:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T19:45:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T19:30:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T19:25:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T19:20:00+00:00",
+     "ts": "2026-12-24T19:53:00+00:00",
      "f": null
     }
    ],
    "remaining_climb": {
-    "q10": 0.2,
-    "q50": 1.4,
-    "q90": 3.0
+    "q10": -0.4,
+    "q50": 0.8,
+    "q90": 2.6
    },
    "projected_max": {
-    "q10": 46.6,
-    "q50": 47.8,
-    "q90": 49.4
+    "q10": 53.2,
+    "q50": 54.4,
+    "q90": 56.2
    },
    "p_exceed_empirical": 1.0,
    "emp_n": null,
    "convergence_hour": 15,
-   "past_convergence": false,
-   "note": "still unresolved -- climb window open"
+   "past_convergence": true,
+   "note": "day effectively decided"
+  },
+  {
+   "city": "DAL",
+   "station": "KDFW",
+   "ticker": "KXHIGHTDAL-26DEC24-T47",
+   "verdict": "DEAD_SCAVENGE",
+   "qualified": true,
+   "ceiling": 46,
+   "run_max": 46.4,
+   "gap_to_clear": -0.4,
+   "already_cleared": true,
+   "guide": 44,
+   "pop": 2,
+   "no_ask": 0.08,
+   "local_hour": 15,
+   "obs_trace": [
+    {
+     "ts": "2026-12-24T21:15:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T21:10:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T21:05:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T21:00:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T20:53:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T20:15:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T20:10:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T20:05:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T20:00:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T19:53:00+00:00",
+     "f": null
+    }
+   ],
+   "remaining_climb": {
+    "q10": -0.4,
+    "q50": 0.6,
+    "q90": 1.6
+   },
+   "projected_max": {
+    "q10": 46.0,
+    "q50": 47.0,
+    "q90": 48.0
+   },
+   "p_exceed_empirical": 1.0,
+   "emp_n": null,
+   "convergence_hour": 15,
+   "past_convergence": true,
+   "note": "day effectively decided"
   }
  ],
  "note": "Projection is the EMPIRICAL remaining-climb range at this station and local hour, added to the running max. q10/q50/q90, not a point forecast. NO pays only if the max EXCEEDS the ceiling."
