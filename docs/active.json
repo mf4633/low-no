@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T19:34:35.463868Z",
+ "at": "2026-12-24T20:35:52.791885Z",
  "tracked": [
   {
    "city": "SFO",
@@ -8,68 +8,140 @@
    "verdict": "QUALIFIED",
    "qualified": true,
    "ceiling": 55,
-   "run_max": 48.2,
-   "gap_to_clear": 6.8,
+   "run_max": 50.0,
+   "gap_to_clear": 5.0,
    "already_cleared": false,
    "guide": 59,
    "pop": 4,
-   "no_ask": 0.93,
-   "local_hour": 11,
+   "no_ask": 0.7,
+   "local_hour": 12,
    "obs_trace": [
     {
+     "ts": "2026-12-24T20:05:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T20:00:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T19:56:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T19:50:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T19:45:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T19:30:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T19:25:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T19:20:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T19:15:00+00:00",
+     "f": null
+    },
+    {
      "ts": "2026-12-24T19:00:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T18:56:00Z",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T18:55:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T18:30:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T18:25:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T18:20:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T18:15:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T18:10:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T18:05:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-24T18:00:00+00:00",
      "f": null
     }
    ],
    "remaining_climb": {
-    "q10": 2.0,
-    "q50": 5.0,
-    "q90": 11.6
+    "q10": 0.6,
+    "q50": 3.2,
+    "q90": 10.8
    },
    "projected_max": {
-    "q10": 50.2,
+    "q10": 50.6,
     "q50": 53.2,
-    "q90": 59.8
+    "q90": 60.8
    },
-   "p_exceed_empirical": 0.319,
-   "emp_n": 208,
+   "p_exceed_empirical": 0.345,
+   "emp_n": 198,
    "convergence_hour": 14,
+   "past_convergence": false,
+   "note": "still unresolved -- climb window open"
+  },
+  {
+   "city": "DAL",
+   "station": "KDFW",
+   "ticker": "KXHIGHTDAL-26DEC24-T47",
+   "verdict": "DEAD_SCAVENGE",
+   "qualified": true,
+   "ceiling": 46,
+   "run_max": 46.4,
+   "gap_to_clear": -0.4,
+   "already_cleared": true,
+   "guide": 44,
+   "pop": 2,
+   "no_ask": 0.21,
+   "local_hour": 14,
+   "obs_trace": [
+    {
+     "ts": "2026-12-24T20:15:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T20:10:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T20:05:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T20:00:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T19:53:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T19:50:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T19:45:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T19:30:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T19:25:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T19:20:00+00:00",
+     "f": null
+    }
+   ],
+   "remaining_climb": {
+    "q10": 0.2,
+    "q50": 1.4,
+    "q90": 3.0
+   },
+   "projected_max": {
+    "q10": 46.6,
+    "q50": 47.8,
+    "q90": 49.4
+   },
+   "p_exceed_empirical": 1.0,
+   "emp_n": null,
+   "convergence_hour": 15,
    "past_convergence": false,
    "note": "still unresolved -- climb window open"
   }
