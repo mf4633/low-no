@@ -1,5 +1,78 @@
 {
- "at": "2026-12-24T18:03:54.863966Z",
- "tracked": [],
+ "at": "2026-12-24T19:34:35.463868Z",
+ "tracked": [
+  {
+   "city": "SFO",
+   "station": "KSFO",
+   "ticker": "KXHIGHTSFO-26DEC24-T56",
+   "verdict": "QUALIFIED",
+   "qualified": true,
+   "ceiling": 55,
+   "run_max": 48.2,
+   "gap_to_clear": 6.8,
+   "already_cleared": false,
+   "guide": 59,
+   "pop": 4,
+   "no_ask": 0.93,
+   "local_hour": 11,
+   "obs_trace": [
+    {
+     "ts": "2026-12-24T19:00:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T18:56:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T18:55:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T18:30:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T18:25:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T18:20:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T18:15:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T18:10:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T18:05:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-24T18:00:00+00:00",
+     "f": null
+    }
+   ],
+   "remaining_climb": {
+    "q10": 2.0,
+    "q50": 5.0,
+    "q90": 11.6
+   },
+   "projected_max": {
+    "q10": 50.2,
+    "q50": 53.2,
+    "q90": 59.8
+   },
+   "p_exceed_empirical": 0.319,
+   "emp_n": 208,
+   "convergence_hour": 14,
+   "past_convergence": false,
+   "note": "still unresolved -- climb window open"
+  }
+ ],
  "note": "Projection is the EMPIRICAL remaining-climb range at this station and local hour, added to the running max. q10/q50/q90, not a point forecast. NO pays only if the max EXCEEDS the ceiling."
 }
