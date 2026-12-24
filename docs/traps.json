@@ -1,22 +1,91 @@
 {
- "at": "2026-12-23T23:34:15.347163Z",
+ "at": "2026-12-24T13:15:23.843114Z",
  "traps": [
   {
-   "city": "OKC",
-   "ceiling": 47,
-   "price": 1,
-   "p_model": 0.0113,
-   "p_market": 0.01,
-   "edge_pts": 0.1,
-   "size_lcb": 0.0007,
+   "city": "CHI",
+   "ceiling": 29,
+   "price": 3,
+   "p_model": 0.8274,
+   "p_market": 0.03,
+   "edge_pts": 79.7,
+   "size_lcb": 0.0,
    "signals": [
     {
      "code": "BOUNDARY",
-     "why": "G=-10F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+     "why": "G=-3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
     },
     {
-     "code": "PAST_PEAK",
-     "why": "local hour 17:00 is past this station's measured convergence hour (15:00) with the running max still 2.4F short. The climb window has closed."
+     "code": "DIVERGENCE",
+     "why": "model and market differ by 80 pts. In this ledger the market won 7 of 8 such disputes."
+    },
+    {
+     "code": "UNFIT_DIST",
+     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
+    }
+   ]
+  },
+  {
+   "city": "MSP",
+   "ceiling": 16,
+   "price": 16,
+   "p_model": 0.9157,
+   "p_market": 0.16,
+   "edge_pts": 75.6,
+   "size_lcb": 0.0,
+   "signals": [
+    {
+     "code": "BOUNDARY",
+     "why": "G=1F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+    },
+    {
+     "code": "DIVERGENCE",
+     "why": "model and market differ by 76 pts. In this ledger the market won 7 of 8 such disputes."
+    },
+    {
+     "code": "UNFIT_DIST",
+     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
+    }
+   ]
+  },
+  {
+   "city": "DAL",
+   "ceiling": 46,
+   "price": 30,
+   "p_model": 0.8009,
+   "p_market": 0.3,
+   "edge_pts": 50.1,
+   "size_lcb": 0.0,
+   "signals": [
+    {
+     "code": "BOUNDARY",
+     "why": "G=1F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+    },
+    {
+     "code": "DIVERGENCE",
+     "why": "model and market differ by 50 pts. In this ledger the market won 7 of 8 such disputes."
+    },
+    {
+     "code": "GRAVEYARD",
+     "why": "30c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+    }
+   ]
+  },
+  {
+   "city": "OKC",
+   "ceiling": 41,
+   "price": 66,
+   "p_model": 0.72,
+   "p_market": 0.66,
+   "edge_pts": 6.0,
+   "size_lcb": 0.007,
+   "signals": [
+    {
+     "code": "BOUNDARY",
+     "why": "G=1F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+    },
+    {
+     "code": "GRAVEYARD",
+     "why": "66c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   }
