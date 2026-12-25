@@ -1,18 +1,22 @@
 {
- "at": "2026-12-25T17:16:01.345694Z",
+ "at": "2026-12-25T18:15:03.866548Z",
  "traps": [
   {
-   "city": "MIA",
+   "city": "LAX",
    "ceiling": 66,
-   "price": 6,
-   "p_model": 0.0938,
-   "p_market": 0.06,
-   "edge_pts": 3.4,
-   "size_lcb": 0.0072,
+   "price": 10,
+   "p_model": 0.1104,
+   "p_market": 0.1,
+   "edge_pts": 1.0,
+   "size_lcb": 0.0,
    "signals": [
     {
      "code": "BOUNDARY",
-     "why": "G=-3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+     "why": "G=2F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+    },
+    {
+     "code": "UNFIT_DIST",
+     "why": "marine-layer station: bimodal burn-off, a Gaussian cannot price it. Every loss in this ledger has been one of these."
     }
    ]
   }
