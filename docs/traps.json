@@ -1,13 +1,32 @@
 {
- "at": "2026-12-25T22:24:48.303869Z",
+ "at": "2026-12-25T23:25:41.250522Z",
  "traps": [
+  {
+   "city": "MIA",
+   "ceiling": 66,
+   "price": 1,
+   "p_model": 0.0657,
+   "p_market": 0.01,
+   "edge_pts": 5.6,
+   "size_lcb": 0.0179,
+   "signals": [
+    {
+     "code": "BOUNDARY",
+     "why": "G=-3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+    },
+    {
+     "code": "PAST_PEAK",
+     "why": "local hour 18:00 is past this station's measured convergence hour (13:00) with the running max still 3.4F short. The climb window has closed."
+    }
+   ]
+  },
   {
    "city": "LAX",
    "ceiling": 66,
    "price": 1,
-   "p_model": 0.051,
+   "p_model": 0.0295,
    "p_market": 0.01,
-   "edge_pts": 4.1,
+   "edge_pts": 1.9,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -20,26 +39,7 @@
     },
     {
      "code": "PAST_PEAK",
-     "why": "local hour 14:00 is past this station's measured convergence hour (12:00) with the running max still 1.6F short. The climb window has closed."
-    }
-   ]
-  },
-  {
-   "city": "MIA",
-   "ceiling": 66,
-   "price": 1,
-   "p_model": 0.0279,
-   "p_market": 0.01,
-   "edge_pts": 1.8,
-   "size_lcb": 0.0,
-   "signals": [
-    {
-     "code": "BOUNDARY",
-     "why": "G=-3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
-    },
-    {
-     "code": "PAST_PEAK",
-     "why": "local hour 17:00 is past this station's measured convergence hour (13:00) with the running max still 3.4F short. The climb window has closed."
+     "why": "local hour 15:00 is past this station's measured convergence hour (12:00) with the running max still 1.6F short. The climb window has closed."
     }
    ]
   }
