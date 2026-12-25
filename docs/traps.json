@@ -1,13 +1,13 @@
 {
- "at": "2026-12-25T18:15:03.866548Z",
+ "at": "2026-12-25T19:22:06.841307Z",
  "traps": [
   {
    "city": "LAX",
    "ceiling": 66,
-   "price": 10,
-   "p_model": 0.1104,
-   "p_market": 0.1,
-   "edge_pts": 1.0,
+   "price": 4,
+   "p_model": 0.2244,
+   "p_market": 0.04,
+   "edge_pts": 18.4,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -15,8 +15,31 @@
      "why": "G=2F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
     },
     {
+     "code": "DIVERGENCE",
+     "why": "model and market differ by 18 pts. In this ledger the market won 7 of 8 such disputes."
+    },
+    {
      "code": "UNFIT_DIST",
      "why": "marine-layer station: bimodal burn-off, a Gaussian cannot price it. Every loss in this ledger has been one of these."
+    }
+   ]
+  },
+  {
+   "city": "MIA",
+   "ceiling": 66,
+   "price": 1,
+   "p_model": 0.0179,
+   "p_market": 0.01,
+   "edge_pts": 0.8,
+   "size_lcb": 0.0,
+   "signals": [
+    {
+     "code": "BOUNDARY",
+     "why": "G=-3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+    },
+    {
+     "code": "PAST_PEAK",
+     "why": "local hour 14:00 is past this station's measured convergence hour (13:00) with the running max still 3.4F short. The climb window has closed."
     }
    ]
   }
