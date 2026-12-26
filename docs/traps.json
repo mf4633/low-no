@@ -1,13 +1,13 @@
 {
- "at": "2026-12-26T20:29:16.804183Z",
+ "at": "2026-12-26T21:29:34.243414Z",
  "traps": [
   {
    "city": "MSY",
    "ceiling": 60,
-   "price": 25,
+   "price": 2,
    "p_model": 1.0,
-   "p_market": 0.25,
-   "edge_pts": 75.0,
+   "p_market": 0.02,
+   "edge_pts": 98.0,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,26 +16,7 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 75 pts. In this ledger the market won 7 of 8 such disputes."
-    },
-    {
-     "code": "GRAVEYARD",
-     "why": "25c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
-    }
-   ]
-  },
-  {
-   "city": "DEN",
-   "ceiling": 43,
-   "price": 91,
-   "p_model": 0.9532,
-   "p_market": 0.91,
-   "edge_pts": 4.3,
-   "size_lcb": 0.0,
-   "signals": [
-    {
-     "code": "BOUNDARY",
-     "why": "G=1F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+     "why": "model and market differ by 98 pts. In this ledger the market won 7 of 8 such disputes."
     }
    ]
   }
