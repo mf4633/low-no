@@ -1,32 +1,13 @@
 {
- "at": "2026-12-25T23:32:31.783512Z",
+ "at": "2026-12-26T13:18:57.109557Z",
  "traps": [
   {
-   "city": "MIA",
-   "ceiling": 66,
-   "price": 1,
-   "p_model": 0.0657,
-   "p_market": 0.01,
-   "edge_pts": 5.6,
-   "size_lcb": 0.0179,
-   "signals": [
-    {
-     "code": "BOUNDARY",
-     "why": "G=-3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
-    },
-    {
-     "code": "PAST_PEAK",
-     "why": "local hour 18:00 is past this station's measured convergence hour (13:00) with the running max still 3.4F short. The climb window has closed."
-    }
-   ]
-  },
-  {
-   "city": "LAX",
-   "ceiling": 66,
-   "price": 1,
-   "p_model": 0.0295,
-   "p_market": 0.01,
-   "edge_pts": 1.9,
+   "city": "DEN",
+   "ceiling": 43,
+   "price": 63,
+   "p_model": 0.8889,
+   "p_market": 0.63,
+   "edge_pts": 25.9,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -34,12 +15,12 @@
      "why": "G=2F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
     },
     {
-     "code": "UNFIT_DIST",
-     "why": "marine-layer station: bimodal burn-off, a Gaussian cannot price it. Every loss in this ledger has been one of these."
+     "code": "DIVERGENCE",
+     "why": "model and market differ by 26 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
-     "code": "PAST_PEAK",
-     "why": "local hour 15:00 is past this station's measured convergence hour (12:00) with the running max still 1.6F short. The climb window has closed."
+     "code": "GRAVEYARD",
+     "why": "63c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   }
