@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T23:34:24.473019Z",
+ "at": "2026-12-27T23:41:41.830919Z",
  "traps": [
   {
    "city": "SFO",
@@ -28,11 +28,19 @@
    "city": "ATL",
    "ceiling": 46,
    "price": 2,
-   "p_model": 0.0328,
+   "p_model": 0.028,
    "p_market": 0.02,
-   "edge_pts": 1.3,
-   "size_lcb": 0.0063,
+   "edge_pts": 0.8,
+   "size_lcb": 0.0,
    "signals": [
+    {
+     "code": "BOUNDARY",
+     "why": "G=2F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+    },
+    {
+     "code": "UNFIT_DIST",
+     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
+    },
     {
      "code": "PAST_PEAK",
      "why": "local hour 18:00 is past this station's measured convergence hour (15:00) with the running max still 3.0F short. The climb window has closed."
