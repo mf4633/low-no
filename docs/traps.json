@@ -1,13 +1,13 @@
 {
- "at": "2026-12-27T18:30:15.882231Z",
+ "at": "2026-12-27T19:30:40.087044Z",
  "traps": [
   {
    "city": "ATL",
    "ceiling": 46,
-   "price": 3,
-   "p_model": 0.5156,
-   "p_market": 0.03,
-   "edge_pts": 48.6,
+   "price": 2,
+   "p_model": 0.1612,
+   "p_market": 0.02,
+   "edge_pts": 14.1,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -15,58 +15,8 @@
      "why": "G=-1F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
     },
     {
-     "code": "DIVERGENCE",
-     "why": "model and market differ by 49 pts. In this ledger the market won 7 of 8 such disputes."
-    },
-    {
      "code": "UNFIT_DIST",
      "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
-    }
-   ]
-  },
-  {
-   "city": "SFO",
-   "ceiling": 55,
-   "price": 51,
-   "p_model": 0.7009,
-   "p_market": 0.51,
-   "edge_pts": 19.1,
-   "size_lcb": 0.0,
-   "signals": [
-    {
-     "code": "BOUNDARY",
-     "why": "G=3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
-    },
-    {
-     "code": "DIVERGENCE",
-     "why": "model and market differ by 19 pts. In this ledger the market won 7 of 8 such disputes."
-    },
-    {
-     "code": "UNFIT_DIST",
-     "why": "marine-layer station: bimodal burn-off, a Gaussian cannot price it. Every loss in this ledger has been one of these."
-    },
-    {
-     "code": "GRAVEYARD",
-     "why": "51c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
-    }
-   ]
-  },
-  {
-   "city": "PHL",
-   "ceiling": 45,
-   "price": 67,
-   "p_model": 0.8391,
-   "p_market": 0.67,
-   "edge_pts": 16.9,
-   "size_lcb": 0.0,
-   "signals": [
-    {
-     "code": "DIVERGENCE",
-     "why": "model and market differ by 17 pts. In this ledger the market won 7 of 8 such disputes."
-    },
-    {
-     "code": "GRAVEYARD",
-     "why": "67c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   }
