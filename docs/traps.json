@@ -1,22 +1,26 @@
 {
- "at": "2026-12-27T19:30:40.087044Z",
+ "at": "2026-12-27T20:30:18.559106Z",
  "traps": [
   {
    "city": "ATL",
    "ceiling": 46,
-   "price": 2,
-   "p_model": 0.1612,
-   "p_market": 0.02,
-   "edge_pts": 14.1,
+   "price": 4,
+   "p_model": 0.0423,
+   "p_market": 0.04,
+   "edge_pts": 0.2,
    "size_lcb": 0.0,
    "signals": [
     {
      "code": "BOUNDARY",
-     "why": "G=-1F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+     "why": "G=2F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
     },
     {
      "code": "UNFIT_DIST",
      "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
+    },
+    {
+     "code": "PAST_PEAK",
+     "why": "local hour 15:00 is past this station's measured convergence hour (15:00) with the running max still 3.0F short. The climb window has closed."
     }
    ]
   }
