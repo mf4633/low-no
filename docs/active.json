@@ -1,5 +1,78 @@
 {
- "at": "2026-12-27T23:41:41.833953Z",
- "tracked": [],
+ "at": "2026-12-28T13:26:16.937808Z",
+ "tracked": [
+  {
+   "city": "PHL",
+   "station": "KPHL",
+   "ticker": "KXHIGHPHIL-26DEC28-T47",
+   "verdict": "DEAD_SCAVENGE",
+   "qualified": true,
+   "ceiling": 46,
+   "run_max": 46.4,
+   "gap_to_clear": -0.4,
+   "already_cleared": true,
+   "guide": 49,
+   "pop": 100,
+   "no_ask": 0.71,
+   "local_hour": 8,
+   "obs_trace": [
+    {
+     "ts": "2026-12-28T13:14:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-12-28T13:07:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-12-28T13:00:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-28T12:54:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-12-28T12:38:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-28T12:25:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-28T12:07:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-28T12:02:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-12-28T12:00:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-28T11:54:00+00:00",
+     "f": null
+    }
+   ],
+   "remaining_climb": {
+    "q10": 3.0,
+    "q50": 10.2,
+    "q90": 18.1
+   },
+   "projected_max": {
+    "q10": 49.4,
+    "q50": 56.6,
+    "q90": 64.5
+   },
+   "p_exceed_empirical": 1.0,
+   "emp_n": null,
+   "convergence_hour": 14,
+   "past_convergence": false,
+   "note": "still unresolved -- climb window open"
+  }
+ ],
  "note": "Projection is the EMPIRICAL remaining-climb range at this station and local hour, added to the running max. q10/q50/q90, not a point forecast. NO pays only if the max EXCEEDS the ceiling."
 }
