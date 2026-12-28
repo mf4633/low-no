@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T17:33:13.020739Z",
+ "at": "2026-12-28T18:36:29.120921Z",
  "tracked": [
   {
    "city": "MIA",
@@ -13,9 +13,13 @@
    "already_cleared": false,
    "guide": 73,
    "pop": 0,
-   "no_ask": 0.86,
-   "local_hour": 12,
+   "no_ask": 0.37,
+   "local_hour": 13,
    "obs_trace": [
+    {
+     "ts": "2026-12-28T17:53:00+00:00",
+     "f": null
+    },
     {
      "ts": "2026-12-28T17:05:00+00:00",
      "f": null
@@ -51,27 +55,23 @@
     {
      "ts": "2026-12-28T15:15:00+00:00",
      "f": null
-    },
-    {
-     "ts": "2026-12-28T14:55:00+00:00",
-     "f": null
     }
    ],
    "remaining_climb": {
-    "q10": -0.0,
-    "q50": 1.4,
-    "q90": 3.2
+    "q10": -0.2,
+    "q50": 0.8,
+    "q90": 2.1
    },
    "projected_max": {
-    "q10": 66.9,
-    "q50": 68.3,
-    "q90": 70.1
+    "q10": 66.7,
+    "q50": 67.7,
+    "q90": 69.0
    },
-   "p_exceed_empirical": 0.5693,
-   "emp_n": 265,
+   "p_exceed_empirical": 0.3458,
+   "emp_n": 212,
    "convergence_hour": 13,
-   "past_convergence": false,
-   "note": "still unresolved -- climb window open"
+   "past_convergence": true,
+   "note": "day effectively decided"
   },
   {
    "city": "PHL",
@@ -85,9 +85,29 @@
    "already_cleared": true,
    "guide": 49,
    "pop": 100,
-   "no_ask": 0.39,
-   "local_hour": 12,
+   "no_ask": 0.15,
+   "local_hour": 13,
    "obs_trace": [
+    {
+     "ts": "2026-12-28T18:23:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-12-28T18:01:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-28T17:54:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-28T17:48:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-28T17:32:00Z",
+     "f": null
+    },
     {
      "ts": "2026-12-28T17:25:00Z",
      "f": null
@@ -107,37 +127,17 @@
     {
      "ts": "2026-12-28T17:00:00+00:00",
      "f": null
-    },
-    {
-     "ts": "2026-12-28T16:54:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-28T16:29:00Z",
-     "f": null
-    },
-    {
-     "ts": "2026-12-28T16:12:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-28T16:06:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-28T16:00:00+00:00",
-     "f": null
     }
    ],
    "remaining_climb": {
-    "q10": 1.0,
-    "q50": 4.0,
-    "q90": 7.0
+    "q10": 0.0,
+    "q50": 2.1,
+    "q90": 4.6
    },
    "projected_max": {
-    "q10": 47.4,
-    "q50": 50.4,
-    "q90": 53.4
+    "q10": 46.4,
+    "q50": 48.5,
+    "q90": 51.0
    },
    "p_exceed_empirical": 1.0,
    "emp_n": null,
