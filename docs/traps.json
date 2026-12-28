@@ -1,13 +1,13 @@
 {
- "at": "2026-12-28T18:36:27.029028Z",
+ "at": "2026-12-28T23:20:11.628460Z",
  "traps": [
   {
    "city": "PHL",
    "ceiling": 46,
-   "price": 15,
+   "price": 8,
    "p_model": 1.0,
-   "p_market": 0.15,
-   "edge_pts": 85.0,
+   "p_market": 0.08,
+   "edge_pts": 92.0,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,7 +16,7 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 85 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 92 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "UNFIT_DIST",
@@ -27,33 +27,37 @@
   {
    "city": "NYC",
    "ceiling": 47,
-   "price": 16,
-   "p_model": 0.7718,
-   "p_market": 0.16,
-   "edge_pts": 61.2,
+   "price": 4,
+   "p_model": 0.4813,
+   "p_market": 0.04,
+   "edge_pts": 44.1,
    "size_lcb": 0.0,
    "signals": [
     {
      "code": "BOUNDARY",
-     "why": "G=0F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+     "why": "G=-1F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 61 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 44 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "UNFIT_DIST",
      "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
+    },
+    {
+     "code": "PAST_PEAK",
+     "why": "local hour 18:00 is past this station's measured convergence hour (15:00) with the running max still 1.0F short. The climb window has closed."
     }
    ]
   },
   {
    "city": "TTN",
    "ceiling": 45,
-   "price": 28,
-   "p_model": 0.8411,
-   "p_market": 0.28,
-   "edge_pts": 56.1,
+   "price": 3,
+   "p_model": 0.4551,
+   "p_market": 0.03,
+   "edge_pts": 42.5,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -62,25 +66,40 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 56 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 43 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
-     "code": "UNFIT_DIST",
-     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
+     "code": "PAST_PEAK",
+     "why": "local hour 18:00 is past this station's measured convergence hour (14:00) with the running max still 0.0F short. The climb window has closed."
+    }
+   ]
+  },
+  {
+   "city": "MIA",
+   "ceiling": 68,
+   "price": 1,
+   "p_model": 0.1694,
+   "p_market": 0.01,
+   "edge_pts": 15.9,
+   "size_lcb": 0.0,
+   "signals": [
+    {
+     "code": "DIVERGENCE",
+     "why": "model and market differ by 16 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
-     "code": "GRAVEYARD",
-     "why": "28c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "code": "PAST_PEAK",
+     "why": "local hour 18:00 is past this station's measured convergence hour (13:00) with the running max still 1.1F short. The climb window has closed."
     }
    ]
   },
   {
    "city": "EWR",
    "ceiling": 47,
-   "price": 7,
-   "p_model": 0.3867,
-   "p_market": 0.07,
-   "edge_pts": 31.7,
+   "price": 2,
+   "p_model": 0.0451,
+   "p_market": 0.02,
+   "edge_pts": 2.5,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -88,12 +107,12 @@
      "why": "G=0F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
     },
     {
-     "code": "DIVERGENCE",
-     "why": "model and market differ by 32 pts. In this ledger the market won 7 of 8 such disputes."
-    },
-    {
      "code": "UNFIT_DIST",
      "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
+    },
+    {
+     "code": "PAST_PEAK",
+     "why": "local hour 18:00 is past this station's measured convergence hour (14:00) with the running max still 2.0F short. The climb window has closed."
     }
    ]
   }
