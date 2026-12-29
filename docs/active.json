@@ -1,31 +1,43 @@
 {
- "at": "2026-12-29T20:46:55.838361Z",
+ "at": "2026-12-29T21:47:31.593159Z",
  "tracked": [
   {
-   "city": "LAX",
-   "station": "KLAX",
-   "ticker": "KXHIGHLAX-26DEC29-T62",
-   "verdict": "QUALIFIED",
+   "city": "AUS",
+   "station": "KAUS",
+   "ticker": "KXHIGHAUS-26DEC29-T58",
+   "verdict": "DEAD_SCAVENGE",
    "qualified": true,
-   "ceiling": 61,
-   "run_max": 60.980000000000004,
-   "gap_to_clear": 0.0,
-   "already_cleared": false,
-   "guide": 65,
-   "pop": 18,
-   "no_ask": 0.84,
-   "local_hour": 12,
+   "ceiling": 57,
+   "run_max": 57.2,
+   "gap_to_clear": -0.2,
+   "already_cleared": true,
+   "guide": 59,
+   "pop": 0,
+   "no_ask": 0.88,
+   "local_hour": 15,
    "obs_trace": [
     {
-     "ts": "2026-12-29T20:25:00Z",
+     "ts": "2026-12-29T21:05:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-29T21:00:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-29T20:55:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-29T20:53:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-12-29T20:35:00+00:00",
      "f": null
     },
     {
      "ts": "2026-12-29T19:53:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-29T19:42:00+00:00",
      "f": null
     },
     {
@@ -41,35 +53,23 @@
      "f": null
     },
     {
-     "ts": "2026-12-29T19:05:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-29T19:00:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-29T18:53:00+00:00",
-     "f": null
-    },
-    {
-     "ts": "2026-12-29T18:50:00+00:00",
+     "ts": "2026-12-29T19:15:00+00:00",
      "f": null
     }
    ],
    "remaining_climb": {
     "q10": -0.4,
     "q50": 0.8,
-    "q90": 2.8
+    "q90": 2.6
    },
    "projected_max": {
-    "q10": 60.6,
-    "q50": 61.8,
-    "q90": 63.8
+    "q10": 56.8,
+    "q50": 58.0,
+    "q90": 59.8
    },
-   "p_exceed_empirical": 0.7882,
-   "emp_n": 201,
-   "convergence_hour": 12,
+   "p_exceed_empirical": 1.0,
+   "emp_n": null,
+   "convergence_hour": 15,
    "past_convergence": true,
    "note": "day effectively decided"
   }

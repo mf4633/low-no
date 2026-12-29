@@ -1,13 +1,13 @@
 {
- "at": "2026-12-29T20:46:54.206772Z",
+ "at": "2026-12-29T21:47:29.809016Z",
  "traps": [
   {
    "city": "NYC",
    "ceiling": 45,
-   "price": 5,
-   "p_model": 0.8161,
-   "p_market": 0.05,
-   "edge_pts": 76.6,
+   "price": 1,
+   "p_model": 0.7084,
+   "p_market": 0.01,
+   "edge_pts": 69.8,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,34 +16,53 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 77 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 70 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "PAST_PEAK",
-     "why": "local hour 15:00 is past this station's measured convergence hour (15:00) with the running max still 0.0F short. The climb window has closed."
+     "why": "local hour 16:00 is past this station's measured convergence hour (15:00) with the running max still 0.0F short. The climb window has closed."
+    }
+   ]
+  },
+  {
+   "city": "LAX",
+   "ceiling": 61,
+   "price": 48,
+   "p_model": 0.6138,
+   "p_market": 0.48,
+   "edge_pts": 13.4,
+   "size_lcb": 0.0,
+   "signals": [
+    {
+     "code": "UNFIT_DIST",
+     "why": "marine-layer station: bimodal burn-off, a Gaussian cannot price it. Every loss in this ledger has been one of these."
+    },
+    {
+     "code": "GRAVEYARD",
+     "why": "48c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+    },
+    {
+     "code": "PAST_PEAK",
+     "why": "local hour 13:00 is past this station's measured convergence hour (12:00) with the running max still 0.0F short. The climb window has closed."
     }
    ]
   },
   {
    "city": "AUS",
    "ceiling": 57,
-   "price": 58,
-   "p_model": 0.7343,
-   "p_market": 0.58,
-   "edge_pts": 15.4,
-   "size_lcb": 0.0,
+   "price": 88,
+   "p_model": 1.0,
+   "p_market": 0.88,
+   "edge_pts": 12.0,
+   "size_lcb": 0.3399,
    "signals": [
     {
      "code": "BOUNDARY",
      "why": "G=2F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
     },
     {
-     "code": "DIVERGENCE",
-     "why": "model and market differ by 15 pts. In this ledger the market won 7 of 8 such disputes."
-    },
-    {
      "code": "GRAVEYARD",
-     "why": "58c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "88c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   },
@@ -51,9 +70,9 @@
    "city": "MIA",
    "ceiling": 65,
    "price": 1,
-   "p_model": 0.0183,
+   "p_model": 0.0273,
    "p_market": 0.01,
-   "edge_pts": 0.8,
+   "edge_pts": 1.7,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -62,7 +81,7 @@
     },
     {
      "code": "PAST_PEAK",
-     "why": "local hour 15:00 is past this station's measured convergence hour (13:00) with the running max still 4.0F short. The climb window has closed."
+     "why": "local hour 16:00 is past this station's measured convergence hour (13:00) with the running max still 2.4F short. The climb window has closed."
     }
    ]
   }
