@@ -1,5 +1,58 @@
 {
- "at": "2026-12-29T05:07:44.748656Z",
- "tracked": [],
+ "at": "2026-12-29T06:09:02.001466Z",
+ "tracked": [
+  {
+   "city": "TTN",
+   "station": "KTTN",
+   "ticker": "KXHIGHTTTN-26DEC29-T45",
+   "verdict": "DEAD_SCAVENGE",
+   "qualified": true,
+   "ceiling": 44,
+   "run_max": 44.06,
+   "gap_to_clear": -0.1,
+   "already_cleared": true,
+   "guide": 47,
+   "pop": 3,
+   "no_ask": 0.93,
+   "local_hour": 1,
+   "obs_trace": [
+    {
+     "ts": "2026-12-29T05:53:00Z",
+     "f": null
+    },
+    {
+     "ts": "2026-12-29T05:35:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-29T05:19:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-29T05:10:00+00:00",
+     "f": null
+    },
+    {
+     "ts": "2026-12-29T05:05:00+00:00",
+     "f": null
+    }
+   ],
+   "remaining_climb": {
+    "q10": 0.8,
+    "q50": 10.8,
+    "q90": 21.4
+   },
+   "projected_max": {
+    "q10": 44.9,
+    "q50": 54.9,
+    "q90": 65.5
+   },
+   "p_exceed_empirical": 1.0,
+   "emp_n": null,
+   "convergence_hour": 14,
+   "past_convergence": false,
+   "note": "still unresolved -- climb window open"
+  }
+ ],
  "note": "Projection is the EMPIRICAL remaining-climb range at this station and local hour, added to the running max. q10/q50/q90, not a point forecast. NO pays only if the max EXCEEDS the ceiling."
 }
