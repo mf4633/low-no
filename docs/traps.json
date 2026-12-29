@@ -1,13 +1,13 @@
 {
- "at": "2026-12-28T23:20:11.628460Z",
+ "at": "2026-12-29T01:03:04.803080Z",
  "traps": [
   {
    "city": "PHL",
    "ceiling": 46,
-   "price": 8,
+   "price": 3,
    "p_model": 1.0,
-   "p_market": 0.08,
-   "edge_pts": 92.0,
+   "p_market": 0.03,
+   "edge_pts": 97.0,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,38 +16,7 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 92 pts. In this ledger the market won 7 of 8 such disputes."
-    },
-    {
-     "code": "UNFIT_DIST",
-     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
-    }
-   ]
-  },
-  {
-   "city": "NYC",
-   "ceiling": 47,
-   "price": 4,
-   "p_model": 0.4813,
-   "p_market": 0.04,
-   "edge_pts": 44.1,
-   "size_lcb": 0.0,
-   "signals": [
-    {
-     "code": "BOUNDARY",
-     "why": "G=-1F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
-    },
-    {
-     "code": "DIVERGENCE",
-     "why": "model and market differ by 44 pts. In this ledger the market won 7 of 8 such disputes."
-    },
-    {
-     "code": "UNFIT_DIST",
-     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
-    },
-    {
-     "code": "PAST_PEAK",
-     "why": "local hour 18:00 is past this station's measured convergence hour (15:00) with the running max still 1.0F short. The climb window has closed."
+     "why": "model and market differ by 97 pts. In this ledger the market won 7 of 8 such disputes."
     }
    ]
   },
@@ -55,9 +24,9 @@
    "city": "TTN",
    "ceiling": 45,
    "price": 3,
-   "p_model": 0.4551,
+   "p_model": 0.7185,
    "p_market": 0.03,
-   "edge_pts": 42.5,
+   "edge_pts": 68.8,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -66,40 +35,21 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 43 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 69 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "PAST_PEAK",
-     "why": "local hour 18:00 is past this station's measured convergence hour (14:00) with the running max still 0.0F short. The climb window has closed."
+     "why": "local hour 20:00 is past this station's measured convergence hour (14:00) with the running max still 0.0F short. The climb window has closed."
     }
    ]
   },
   {
-   "city": "MIA",
-   "ceiling": 68,
-   "price": 1,
-   "p_model": 0.1694,
-   "p_market": 0.01,
-   "edge_pts": 15.9,
-   "size_lcb": 0.0,
-   "signals": [
-    {
-     "code": "DIVERGENCE",
-     "why": "model and market differ by 16 pts. In this ledger the market won 7 of 8 such disputes."
-    },
-    {
-     "code": "PAST_PEAK",
-     "why": "local hour 18:00 is past this station's measured convergence hour (13:00) with the running max still 1.1F short. The climb window has closed."
-    }
-   ]
-  },
-  {
-   "city": "EWR",
+   "city": "NYC",
    "ceiling": 47,
    "price": 2,
-   "p_model": 0.0451,
+   "p_model": 0.6605,
    "p_market": 0.02,
-   "edge_pts": 2.5,
+   "edge_pts": 64.0,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -107,12 +57,35 @@
      "why": "G=0F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
     },
     {
-     "code": "UNFIT_DIST",
-     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
+     "code": "DIVERGENCE",
+     "why": "model and market differ by 64 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "PAST_PEAK",
-     "why": "local hour 18:00 is past this station's measured convergence hour (14:00) with the running max still 2.0F short. The climb window has closed."
+     "why": "local hour 20:00 is past this station's measured convergence hour (15:00) with the running max still 1.0F short. The climb window has closed."
+    }
+   ]
+  },
+  {
+   "city": "MIA",
+   "ceiling": 68,
+   "price": 1,
+   "p_model": 0.1945,
+   "p_market": 0.01,
+   "edge_pts": 18.4,
+   "size_lcb": 0.0,
+   "signals": [
+    {
+     "code": "BOUNDARY",
+     "why": "G=-2F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+    },
+    {
+     "code": "DIVERGENCE",
+     "why": "model and market differ by 18 pts. In this ledger the market won 7 of 8 such disputes."
+    },
+    {
+     "code": "PAST_PEAK",
+     "why": "local hour 20:00 is past this station's measured convergence hour (13:00) with the running max still 1.1F short. The climb window has closed."
     }
    ]
   }
