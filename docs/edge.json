@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T02:05:47.849971Z",
+ "at": "2026-12-29T03:08:38.997241Z",
  "cities": [
   {
    "city": "AUS",
@@ -517,9 +517,9 @@
     "mode": "recency-pooled",
     "dist": "marine/unfit"
    },
-   "guide": 70,
+   "guide": 65,
    "run_max": 71.6,
-   "pop": 55,
+   "pop": 28,
    "rungs": [
     {
      "ticker": "KXHIGHLAX-26DEC28-T75",
@@ -528,15 +528,15 @@
      "kind": "top",
      "label": ">=76",
      "price": 100,
-     "p_no": 0.9913,
+     "p_no": 1.0,
      "p_mkt": 1.0,
-     "edge": -0.0087,
-     "ev_c": -0.9,
+     "edge": -0.0,
+     "ev_c": -0.0,
      "sigma": 1.47,
      "bias": -1.66,
      "dist": "marine/unfit+convective",
      "warn": [
-      "PoP 55 -- Gaussian unfit on storm days"
+      "PoP 28 -- Gaussian unfit on storm days"
      ],
      "p_empirical": null,
      "emp_n": null,
@@ -563,7 +563,7 @@
      "bias": -1.66,
      "dist": "marine/unfit+convective",
      "warn": [
-      "PoP 55 -- Gaussian unfit on storm days"
+      "PoP 28 -- Gaussian unfit on storm days"
      ],
      "p_empirical": 1.0,
      "emp_n": null,
@@ -582,16 +582,15 @@
      "kind": "range",
      "label": "74-75",
      "price": 100,
-     "p_no": 0.8047,
+     "p_no": 0.9958,
      "p_mkt": 1.0,
-     "edge": -0.1953,
-     "ev_c": -19.5,
+     "edge": -0.0042,
+     "ev_c": -0.4,
      "sigma": 1.47,
      "bias": -1.66,
      "dist": "marine/unfit+convective",
      "warn": [
-      "PoP 55 -- Gaussian unfit on storm days",
-      "model-market divergence >15pts -- market historically wins this regime"
+      "PoP 28 -- Gaussian unfit on storm days"
      ],
      "p_empirical": null,
      "emp_n": null,
@@ -610,15 +609,15 @@
      "kind": "range",
      "label": "72-73",
      "price": 100,
-     "p_no": 0.1516,
+     "p_no": 0.0,
      "p_mkt": 1.0,
-     "edge": -0.8484,
-     "ev_c": -84.8,
+     "edge": -1.0,
+     "ev_c": -100.0,
      "sigma": 1.47,
      "bias": -1.66,
      "dist": "marine/unfit+convective",
      "warn": [
-      "PoP 55 -- Gaussian unfit on storm days",
+      "PoP 28 -- Gaussian unfit on storm days",
       "model-market divergence >15pts -- market historically wins this regime"
      ],
      "p_empirical": null,
@@ -646,7 +645,7 @@
      "bias": -1.66,
      "dist": "marine/unfit+convective",
      "warn": [
-      "PoP 55 -- Gaussian unfit on storm days",
+      "PoP 28 -- Gaussian unfit on storm days",
       "model-market divergence >15pts -- market historically wins this regime"
      ],
      "p_empirical": null,
@@ -674,7 +673,7 @@
      "bias": -1.66,
      "dist": "marine/unfit+convective",
      "warn": [
-      "PoP 55 -- Gaussian unfit on storm days"
+      "PoP 28 -- Gaussian unfit on storm days"
      ],
      "p_empirical": null,
      "emp_n": null,
@@ -734,21 +733,21 @@
      "kind": "bottom",
      "label": "<=68",
      "price": 1,
-     "p_no": 0.1422,
+     "p_no": 0.133,
      "p_mkt": 0.01,
-     "edge": 0.1322,
-     "ev_c": 13.1,
+     "edge": 0.123,
+     "ev_c": 12.2,
      "sigma": 2.04,
      "bias": -0.44,
      "dist": "normal",
      "warn": [],
-     "p_empirical": 0.0455,
-     "emp_n": 20,
-     "emp_source": "cell:MIA|21",
-     "p_source": "blend(w_emp=0.71)",
-     "half_kelly": 0.0668,
-     "half_kelly_lcb": 0.0474,
-     "size_frac": 0.0474,
+     "p_empirical": 0.0417,
+     "emp_n": 22,
+     "emp_source": "cell:MIA|22",
+     "p_source": "blend(w_emp=0.73)",
+     "half_kelly": 0.0621,
+     "half_kelly_lcb": 0.0428,
+     "size_frac": 0.0428,
      "size_cap": 0.05,
      "cap_binding": false
     },
@@ -902,21 +901,21 @@
      "kind": "bottom",
      "label": "<=47",
      "price": 1,
-     "p_no": 0.5645,
+     "p_no": 0.469,
      "p_mkt": 0.01,
-     "edge": 0.5545,
-     "ev_c": 54.9,
+     "edge": 0.459,
+     "ev_c": 45.4,
      "sigma": 1.71,
      "bias": 0.26,
      "dist": "normal",
      "warn": [
       "model-market divergence >15pts -- market historically wins this regime"
      ],
-     "p_empirical": 0.5909,
-     "emp_n": 20,
-     "emp_source": "cell:NYC|21",
-     "p_source": "blend(w_emp=0.71)",
-     "half_kelly": 0.2801,
+     "p_empirical": 0.4583,
+     "emp_n": 22,
+     "emp_source": "cell:NYC|22",
+     "p_source": "blend(w_emp=0.73)",
+     "half_kelly": 0.2318,
      "half_kelly_lcb": 0.0,
      "size_frac": 0.05,
      "size_cap": 0.05,
@@ -1380,7 +1379,7 @@
    },
    "guide": 50,
    "run_max": 53.96,
-   "pop": 50,
+   "pop": 62,
    "rungs": [
     {
      "ticker": "KXHIGHTSEA-26DEC28-T53",
@@ -1397,7 +1396,7 @@
      "bias": -0.37,
      "dist": "normal+convective",
      "warn": [
-      "PoP 50 -- Gaussian unfit on storm days"
+      "PoP 62 -- Gaussian unfit on storm days"
      ],
      "p_empirical": null,
      "emp_n": null,
@@ -1424,7 +1423,7 @@
      "bias": -0.37,
      "dist": "normal+convective",
      "warn": [
-      "PoP 50 -- Gaussian unfit on storm days"
+      "PoP 62 -- Gaussian unfit on storm days"
      ],
      "p_empirical": 1.0,
      "emp_n": null,
@@ -1451,7 +1450,7 @@
      "bias": -0.37,
      "dist": "normal+convective",
      "warn": [
-      "PoP 50 -- Gaussian unfit on storm days"
+      "PoP 62 -- Gaussian unfit on storm days"
      ],
      "p_empirical": null,
      "emp_n": null,
@@ -1478,7 +1477,7 @@
      "bias": -0.37,
      "dist": "normal+convective",
      "warn": [
-      "PoP 50 -- Gaussian unfit on storm days"
+      "PoP 62 -- Gaussian unfit on storm days"
      ],
      "p_empirical": null,
      "emp_n": null,
@@ -1505,7 +1504,7 @@
      "bias": -0.37,
      "dist": "normal+convective",
      "warn": [
-      "PoP 50 -- Gaussian unfit on storm days"
+      "PoP 62 -- Gaussian unfit on storm days"
      ],
      "p_empirical": null,
      "emp_n": null,
@@ -1532,7 +1531,7 @@
      "bias": -0.37,
      "dist": "normal+convective",
      "warn": [
-      "PoP 50 -- Gaussian unfit on storm days"
+      "PoP 62 -- Gaussian unfit on storm days"
      ],
      "p_empirical": null,
      "emp_n": null,
@@ -1558,7 +1557,7 @@
    },
    "guide": 58,
    "run_max": 55.4,
-   "pop": 91,
+   "pop": 100,
    "rungs": [
     {
      "ticker": "KXHIGHTSFO-26DEC28-T62",
@@ -1575,7 +1574,7 @@
      "bias": 0.37,
      "dist": "marine/unfit+convective",
      "warn": [
-      "PoP 91 -- Gaussian unfit on storm days"
+      "PoP 100 -- Gaussian unfit on storm days"
      ],
      "p_empirical": null,
      "emp_n": null,
@@ -1602,7 +1601,7 @@
      "bias": 0.37,
      "dist": "marine/unfit+convective",
      "warn": [
-      "PoP 91 -- Gaussian unfit on storm days"
+      "PoP 100 -- Gaussian unfit on storm days"
      ],
      "p_empirical": 1.0,
      "emp_n": null,
@@ -1629,7 +1628,7 @@
      "bias": 0.37,
      "dist": "marine/unfit+convective",
      "warn": [
-      "PoP 91 -- Gaussian unfit on storm days"
+      "PoP 100 -- Gaussian unfit on storm days"
      ],
      "p_empirical": null,
      "emp_n": null,
@@ -1656,7 +1655,7 @@
      "bias": 0.37,
      "dist": "marine/unfit+convective",
      "warn": [
-      "PoP 91 -- Gaussian unfit on storm days",
+      "PoP 100 -- Gaussian unfit on storm days",
       "model-market divergence >15pts -- market historically wins this regime"
      ],
      "p_empirical": null,
@@ -1675,16 +1674,16 @@
      "floor": 57,
      "kind": "range",
      "label": "57-58",
-     "price": 99,
+     "price": 100,
      "p_no": 0.6225,
-     "p_mkt": 0.99,
-     "edge": -0.3675,
-     "ev_c": -37.4,
+     "p_mkt": 1.0,
+     "edge": -0.3775,
+     "ev_c": -37.8,
      "sigma": 2.54,
      "bias": 0.37,
      "dist": "marine/unfit+convective",
      "warn": [
-      "PoP 91 -- Gaussian unfit on storm days",
+      "PoP 100 -- Gaussian unfit on storm days",
       "model-market divergence >15pts -- market historically wins this regime"
      ],
      "p_empirical": null,
@@ -1703,23 +1702,23 @@
      "floor": 55,
      "kind": "range",
      "label": "55-56",
-     "price": 2,
+     "price": 3,
      "p_no": 0.7293,
-     "p_mkt": 0.02,
-     "edge": 0.7093,
-     "ev_c": 70.2,
+     "p_mkt": 0.03,
+     "edge": 0.6993,
+     "ev_c": 69.2,
      "sigma": 2.54,
      "bias": 0.37,
      "dist": "marine/unfit+convective",
      "warn": [
-      "PoP 91 -- Gaussian unfit on storm days",
+      "PoP 100 -- Gaussian unfit on storm days",
       "model-market divergence >15pts -- market historically wins this regime"
      ],
      "p_empirical": null,
      "emp_n": null,
      "emp_source": null,
      "p_source": "gaussian_only",
-     "half_kelly": 0.3619,
+     "half_kelly": 0.3605,
      "half_kelly_lcb": 0.0,
      "size_frac": 0.05,
      "size_cap": 0.05,
@@ -1908,7 +1907,7 @@
     "dist": "normal"
    },
    "guide": 49,
-   "run_max": 48.92,
+   "run_max": 50.0,
    "pop": 40,
    "rungs": [
     {
@@ -1944,22 +1943,21 @@
      "floor": null,
      "kind": "bottom",
      "label": "<=49",
-     "price": 73,
-     "p_no": 0.4606,
-     "p_mkt": 0.73,
-     "edge": -0.2694,
-     "ev_c": -27.9,
+     "price": 100,
+     "p_no": 1.0,
+     "p_mkt": 1.0,
+     "edge": 0.0,
+     "ev_c": 0.0,
      "sigma": 1.83,
      "bias": -0.69,
      "dist": "normal+convective",
      "warn": [
-      "PoP 40 -- Gaussian unfit on storm days",
-      "model-market divergence >15pts -- market historically wins this regime"
+      "PoP 40 -- Gaussian unfit on storm days"
      ],
-     "p_empirical": 0.3182,
-     "emp_n": 20,
-     "emp_source": "cell:BOS|21",
-     "p_source": "blend(w_emp=0.71)",
+     "p_empirical": 1.0,
+     "emp_n": null,
+     "emp_source": "already_exceeded",
+     "p_source": "blend(w_emp=0.0)",
      "half_kelly": 0.0,
      "half_kelly_lcb": 0.0,
      "size_frac": 0.0,
@@ -1973,10 +1971,10 @@
      "kind": "range",
      "label": "56-57",
      "price": 100,
-     "p_no": 0.9989,
+     "p_no": 0.9983,
      "p_mkt": 1.0,
-     "edge": -0.0011,
-     "ev_c": -0.1,
+     "edge": -0.0017,
+     "ev_c": -0.2,
      "sigma": 1.83,
      "bias": -0.69,
      "dist": "normal+convective",
@@ -2000,10 +1998,10 @@
      "kind": "range",
      "label": "54-55",
      "price": 100,
-     "p_no": 0.973,
+     "p_no": 0.9586,
      "p_mkt": 1.0,
-     "edge": -0.027,
-     "ev_c": -2.7,
+     "edge": -0.0414,
+     "ev_c": -4.1,
      "sigma": 1.83,
      "bias": -0.69,
      "dist": "normal+convective",
@@ -2026,11 +2024,11 @@
      "floor": 52,
      "kind": "range",
      "label": "52-53",
-     "price": 99,
-     "p_no": 0.7849,
-     "p_mkt": 0.99,
-     "edge": -0.2051,
-     "ev_c": -21.3,
+     "price": 93,
+     "p_no": 0.6704,
+     "p_mkt": 0.93,
+     "edge": -0.2596,
+     "ev_c": -26.6,
      "sigma": 1.83,
      "bias": -0.69,
      "dist": "normal+convective",
@@ -2054,11 +2052,11 @@
      "floor": 50,
      "kind": "range",
      "label": "50-51",
-     "price": 33,
-     "p_no": 0.4268,
-     "p_mkt": 0.33,
-     "edge": 0.0968,
-     "ev_c": 8.8,
+     "price": 13,
+     "p_no": 0.1218,
+     "p_mkt": 0.13,
+     "edge": -0.0082,
+     "ev_c": -0.9,
      "sigma": 1.83,
      "bias": -0.69,
      "dist": "normal+convective",
@@ -2069,9 +2067,9 @@
      "emp_n": null,
      "emp_source": null,
      "p_source": "gaussian_only",
-     "half_kelly": 0.0723,
+     "half_kelly": 0.0,
      "half_kelly_lcb": 0.0,
-     "size_frac": 0.0419,
+     "size_frac": 0.0,
      "size_cap": 0.05,
      "cap_binding": false
     }
@@ -3665,21 +3663,21 @@
      "kind": "bottom",
      "label": "<=47",
      "price": 1,
-     "p_no": 0.2324,
+     "p_no": 0.2172,
      "p_mkt": 0.01,
-     "edge": 0.2224,
-     "ev_c": 22.0,
+     "edge": 0.2072,
+     "ev_c": 20.5,
      "sigma": 2.04,
      "bias": -0.38,
      "dist": "normal",
      "warn": [
       "model-market divergence >15pts -- market historically wins this regime"
      ],
-     "p_empirical": 0.0455,
-     "emp_n": 20,
-     "emp_source": "cell:EWR|21",
-     "p_source": "blend(w_emp=0.71)",
-     "half_kelly": 0.1123,
+     "p_empirical": 0.0417,
+     "emp_n": 22,
+     "emp_source": "cell:EWR|22",
+     "p_source": "blend(w_emp=0.73)",
+     "half_kelly": 0.1046,
      "half_kelly_lcb": 0.0,
      "size_frac": 0.05,
      "size_cap": 0.05,
@@ -3836,22 +3834,22 @@
      "floor": null,
      "kind": "bottom",
      "label": "<=45",
-     "price": 2,
-     "p_no": 0.6238,
-     "p_mkt": 0.02,
-     "edge": 0.6038,
-     "ev_c": 59.8,
+     "price": 1,
+     "p_no": 0.6462,
+     "p_mkt": 0.01,
+     "edge": 0.6362,
+     "ev_c": 63.0,
      "sigma": 2.04,
      "bias": -0.43,
      "dist": "normal",
      "warn": [
       "model-market divergence >15pts -- market historically wins this regime"
      ],
-     "p_empirical": 0.5,
-     "emp_n": 20,
-     "emp_source": "cell:TTN|21",
-     "p_source": "blend(w_emp=0.71)",
-     "half_kelly": 0.3081,
+     "p_empirical": 0.5417,
+     "emp_n": 22,
+     "emp_source": "cell:TTN|22",
+     "p_source": "blend(w_emp=0.73)",
+     "half_kelly": 0.3213,
      "half_kelly_lcb": 0.0,
      "size_frac": 0.05,
      "size_cap": 0.05,
