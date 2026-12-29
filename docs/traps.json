@@ -1,13 +1,13 @@
 {
- "at": "2026-12-29T13:22:26.832249Z",
+ "at": "2026-12-29T14:24:41.703917Z",
  "traps": [
   {
    "city": "NYC",
    "ceiling": 45,
-   "price": 59,
-   "p_model": 0.8709,
-   "p_market": 0.59,
-   "edge_pts": 28.1,
+   "price": 65,
+   "p_model": 0.8722,
+   "p_market": 0.65,
+   "edge_pts": 22.2,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,11 +16,26 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 28 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 22 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "GRAVEYARD",
-     "why": "59c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "65c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+    }
+   ]
+  },
+  {
+   "city": "TTN",
+   "ceiling": 44,
+   "price": 93,
+   "p_model": 1.0,
+   "p_market": 0.93,
+   "edge_pts": 7.0,
+   "size_lcb": 0.3282,
+   "signals": [
+    {
+     "code": "BOUNDARY",
+     "why": "G=3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
     }
    ]
   },
@@ -28,9 +43,9 @@
    "city": "MIA",
    "ceiling": 65,
    "price": 53,
-   "p_model": 0.6964,
+   "p_model": 0.549,
    "p_market": 0.53,
-   "edge_pts": 16.6,
+   "edge_pts": 1.9,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -38,31 +53,8 @@
      "why": "G=0F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
     },
     {
-     "code": "DIVERGENCE",
-     "why": "model and market differ by 17 pts. In this ledger the market won 7 of 8 such disputes."
-    },
-    {
      "code": "GRAVEYARD",
      "why": "53c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
-    }
-   ]
-  },
-  {
-   "city": "TTN",
-   "ceiling": 44,
-   "price": 90,
-   "p_model": 1.0,
-   "p_market": 0.9,
-   "edge_pts": 10.0,
-   "size_lcb": 0.3797,
-   "signals": [
-    {
-     "code": "BOUNDARY",
-     "why": "G=3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
-    },
-    {
-     "code": "GRAVEYARD",
-     "why": "90c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   }
