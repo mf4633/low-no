@@ -1,13 +1,13 @@
 {
- "at": "2026-12-31T21:37:04.801820Z",
+ "at": "2026-12-31T22:37:49.846357Z",
  "traps": [
   {
    "city": "MSP",
    "ceiling": 35,
-   "price": 13,
+   "price": 3,
    "p_model": 1.0,
-   "p_market": 0.13,
-   "edge_pts": 87.0,
+   "p_market": 0.03,
+   "edge_pts": 97.0,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,17 +16,17 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 87 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 97 pts. In this ledger the market won 7 of 8 such disputes."
     }
    ]
   },
   {
    "city": "DAL",
    "ceiling": 67,
-   "price": 17,
-   "p_model": 0.3809,
-   "p_market": 0.17,
-   "edge_pts": 21.1,
+   "price": 7,
+   "p_model": 0.4054,
+   "p_market": 0.07,
+   "edge_pts": 33.5,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -35,11 +35,11 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 21 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 34 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "PAST_PEAK",
-     "why": "local hour 15:00 is past this station's measured convergence hour (15:00) with the running max still 0.8F short. The climb window has closed."
+     "why": "local hour 16:00 is past this station's measured convergence hour (15:00) with the running max still 0.1F short. The climb window has closed."
     }
    ]
   }
