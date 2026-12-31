@@ -1,13 +1,13 @@
 {
- "at": "2026-12-31T16:20:02.177602Z",
+ "at": "2026-12-31T17:21:01.389550Z",
  "traps": [
   {
    "city": "MSP",
    "ceiling": 35,
-   "price": 38,
-   "p_model": 0.6838,
-   "p_market": 0.38,
-   "edge_pts": 30.4,
+   "price": 31,
+   "p_model": 0.6591,
+   "p_market": 0.31,
+   "edge_pts": 34.9,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,53 +16,22 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 30 pts. In this ledger the market won 7 of 8 such disputes."
+     "why": "model and market differ by 35 pts. In this ledger the market won 7 of 8 such disputes."
     },
     {
      "code": "GRAVEYARD",
-     "why": "38c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
-    }
-   ]
-  },
-  {
-   "city": "LAX",
-   "ceiling": 63,
-   "price": 81,
-   "p_model": 0.9951,
-   "p_market": 0.81,
-   "edge_pts": 18.5,
-   "size_lcb": 0.0,
-   "signals": [
-    {
-     "code": "BOUNDARY",
-     "why": "G=3F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
-    },
-    {
-     "code": "DIVERGENCE",
-     "why": "model and market differ by 19 pts. In this ledger the market won 7 of 8 such disputes."
-    },
-    {
-     "code": "UNFIT_DIST",
-     "why": "marine-layer station: bimodal burn-off, a Gaussian cannot price it. Every loss in this ledger has been one of these."
-    },
-    {
-     "code": "UNFIT_DIST",
-     "why": "PoP above threshold: convective days left-skew the max, which the Gaussian cannot represent."
-    },
-    {
-     "code": "GRAVEYARD",
-     "why": "81c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "31c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   },
   {
    "city": "DAL",
    "ceiling": 67,
-   "price": 37,
-   "p_model": 0.4815,
-   "p_market": 0.37,
-   "edge_pts": 11.2,
-   "size_lcb": 0.0405,
+   "price": 24,
+   "p_model": 0.3038,
+   "p_market": 0.24,
+   "edge_pts": 6.4,
+   "size_lcb": 0.0022,
    "signals": [
     {
      "code": "BOUNDARY",
@@ -70,7 +39,7 @@
     },
     {
      "code": "GRAVEYARD",
-     "why": "37c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
+     "why": "24c sits in the 20-90c range: 0 wins in 14 measured units below 50c, negative mean P&L in every band under 90c."
     }
    ]
   }
