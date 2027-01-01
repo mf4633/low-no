@@ -1,13 +1,13 @@
 {
- "at": "2027-01-01T20:51:00.242167Z",
+ "at": "2027-01-01T21:49:55.855046Z",
  "traps": [
   {
    "city": "MSP",
    "ceiling": 35,
-   "price": 3,
-   "p_model": 0.4743,
-   "p_market": 0.03,
-   "edge_pts": 44.4,
+   "price": 2,
+   "p_model": 0.1735,
+   "p_market": 0.02,
+   "edge_pts": 15.3,
    "size_lcb": 0.0,
    "signals": [
     {
@@ -16,22 +16,11 @@
     },
     {
      "code": "DIVERGENCE",
-     "why": "model and market differ by 44 pts. In this ledger the market won 7 of 8 such disputes."
-    }
-   ]
-  },
-  {
-   "city": "OKC",
-   "ceiling": 64,
-   "price": 99,
-   "p_model": 1.0,
-   "p_market": 0.99,
-   "edge_pts": 1.0,
-   "size_lcb": 0.0,
-   "signals": [
+     "why": "model and market differ by 15 pts. In this ledger the market won 7 of 8 such disputes."
+    },
     {
-     "code": "BOUNDARY",
-     "why": "G=1F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
+     "code": "PAST_PEAK",
+     "why": "local hour 15:00 is past this station's measured convergence hour (15:00) with the running max still 1.2F short. The climb window has closed."
     }
    ]
   }
