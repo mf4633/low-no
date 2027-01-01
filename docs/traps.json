@@ -1,26 +1,22 @@
 {
- "at": "2027-01-01T21:49:55.855046Z",
+ "at": "2027-01-01T22:48:52.159108Z",
  "traps": [
   {
    "city": "MSP",
    "ceiling": 35,
-   "price": 2,
-   "p_model": 0.1735,
-   "p_market": 0.02,
-   "edge_pts": 15.3,
-   "size_lcb": 0.0,
+   "price": 1,
+   "p_model": 0.0669,
+   "p_market": 0.01,
+   "edge_pts": 5.7,
+   "size_lcb": 0.0014,
    "signals": [
     {
      "code": "BOUNDARY",
      "why": "G=1F is inside guidance's own error bar (measured sigma 1.5-2.0F). The 'edge' is noise."
     },
     {
-     "code": "DIVERGENCE",
-     "why": "model and market differ by 15 pts. In this ledger the market won 7 of 8 such disputes."
-    },
-    {
      "code": "PAST_PEAK",
-     "why": "local hour 15:00 is past this station's measured convergence hour (15:00) with the running max still 1.2F short. The climb window has closed."
+     "why": "local hour 16:00 is past this station's measured convergence hour (15:00) with the running max still 1.2F short. The climb window has closed."
     }
    ]
   }
